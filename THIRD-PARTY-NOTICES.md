@@ -6,8 +6,8 @@ the works below. Notices are preserved as their licenses require.
 ## coss ui (component registry, `apps/ui/` of github.com/cosscom/ui, formerly cosscom/coss) — MIT
 
 Components in `src/components/`, and the vendored libs and hooks in `src/lib/` and `src/hooks/`, are **re-based on** the coss ui registry (MIT) at a single
-pinned revision: commit `b2336c45f2b7355c42678ce786b6f14d62b819be` of
-`apps/ui/registry/default/`, dated 2026-11-17, fetched 2026-11-21 from
+pinned revision: commit `11f4620946e5fb0e2c12a815388ccdf5b3120dd0` of
+`apps/ui/registry/default/`, dated 2026-11-24, fetched 2026-12-01 from
 `https://coss.com/ui/r/<name>.json`. The exact bytes each component was derived from are
 committed in this repository under `.coss-base/`, and `scripts/coss/coss-lock.json` records
 a SHA-256 per file, so the derivation is reproducible rather than asserted: every one of the
@@ -48,7 +48,7 @@ The agent skill in `.agents/skills/coss/` is coss documentation too: authored by
 `license: MIT` in its own frontmatter, vendored verbatim from `apps/ui/skills/coss/` at the
 same pinned revision. It is covered by this same MIT notice.
 
-At commit `b2336c45f2b7355c42678ce786b6f14d62b819be` the coss repository is MIT as a whole: its root `README.md` states
+At commit `11f4620946e5fb0e2c12a815388ccdf5b3120dd0` the coss repository is MIT as a whole: its root `README.md` states
 "This entire repository is licensed under the [MIT License](LICENSE)", and the root
 `LICENSE` is reproduced verbatim below. (At the first pin there was no `LICENSE` inside
 `apps/ui/`; the MIT designation was made by the root `README.md` and a `LICENSING.md`

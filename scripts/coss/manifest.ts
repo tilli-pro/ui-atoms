@@ -18,16 +18,20 @@
  * History: `8163481` (2026-09-16) was the first pin; `composer`, its libs and the `chat`
  * kit were then taken as post-pin items. The 2026-11 refresh moved the pin to `b2336c4`,
  * where those items are part of the tree and proven like everything else, so no entry
- * carries `postPin` today. Upstream develops against @base-ui/react 1.9.0 at this pin,
- * which is also what this package installs; XC-3 (the move to 1.8.0) set the peer floor.
+ * carries `postPin` today. The 2026-12 refresh moved it to `11f4620` (2026-11-24) for the
+ * composer suggestion fixes and the chat reaction-picker icon — the last commit the
+ * registry endpoint served on 2026-12-01; `main` was one commit ahead (`106c20b`, a
+ * calendar change not yet deployed), so the head could not be proven. Upstream develops
+ * against @base-ui/react 1.9.0 at this pin, which is also what this package installs;
+ * XC-3 (the move to 1.8.0) set the peer floor.
  */
 export const COSS = {
   registry: "https://coss.com/ui/r",
   repo: "https://github.com/cosscom/ui",
-  revision: "b2336c45f2b7355c42678ce786b6f14d62b819be",
-  revisionDate: "2026-11-17",
+  revision: "11f4620946e5fb0e2c12a815388ccdf5b3120dd0",
+  revisionDate: "2026-11-24",
   /** Date the bytes in `.coss-base/` were fetched; `coss-lock.json` is the record. */
-  fetchedAt: "2026-11-21",
+  fetchedAt: "2026-12-01",
   /** MIT, via the apps/ui carve-out documented in CONTRIBUTING.md and THIRD-PARTY-NOTICES.md. */
   license: "MIT",
 } as const;
