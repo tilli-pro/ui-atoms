@@ -1,9 +1,9 @@
 {
-  "revision": "b2336c45f2b7355c42678ce786b6f14d62b819be",
-  "revisionDate": "2026-11-17",
-  "revisionSource": "https://github.com/cosscom/ui/tree/b2336c45f2b7355c42678ce786b6f14d62b819be/apps/ui/registry/",
-  "fetchedAt": "2026-11-21",
-  "revisionVerifiedAt": "2026-11-21",
+  "revision": "11f4620946e5fb0e2c12a815388ccdf5b3120dd0",
+  "revisionDate": "2026-11-24",
+  "revisionSource": "https://github.com/cosscom/ui/tree/11f4620946e5fb0e2c12a815388ccdf5b3120dd0/apps/ui/registry/",
+  "fetchedAt": "2026-12-01",
+  "revisionVerifiedAt": "2026-12-01",
   "files": {
     "accordion": {
       "registry": "accordion",
@@ -369,7 +369,7 @@
       "registry": "chat",
       "path": "registry/default/chat/chat-reaction-picker.tsx",
       "base": "chat/chat-reaction-picker.tsx",
-      "sha256": "fc0007a133519f40f5e7d7559da04280f71b4fd50b5bc5a6e07fbb7cf8767e24",
+      "sha256": "7daa72c3ab548752e7df04f70a49afe159f49e2b4160443d0038526b5bc13be5",
       "dependencies": ["motion@14.0.0", "lucide-react", "@base-ui/react@1.8.0"],
       "registryDependencies": [
         "@coss/button",
@@ -589,7 +589,7 @@
       "registry": "composer",
       "path": "registry/default/ui/composer.tsx",
       "base": "composer.tsx",
-      "sha256": "74d988465d970c10ba24e210f92905791944d9a2ec249397e8b7ca5b16d67408",
+      "sha256": "9b1aeb1b321a19f80b4adbbd287e83c99e56eb7032363ac29380bca422d190f1",
       "dependencies": ["@base-ui/react"],
       "registryDependencies": ["@coss/composer-editor", "@coss/scroll-area"]
     },
@@ -951,7 +951,7 @@
       "registry": "composer-document",
       "path": "registry/default/lib/composer-document.ts",
       "base": "lib/composer-document.ts",
-      "sha256": "95cc5a3a602f37472d4bc3d2820c58c52f4f5893e3d1cfde2344f8b2a287f492",
+      "sha256": "3a2e2a3fe8137dc2c8bd555eac53aecf62bc268ecebc7f6a5163109f2ce81bc8",
       "dependencies": [],
       "registryDependencies": ["@coss/composer-query"]
     },
@@ -959,7 +959,7 @@
       "registry": "composer-query",
       "path": "registry/default/lib/composer-query.ts",
       "base": "lib/composer-query.ts",
-      "sha256": "35afd934063e1b7b7a6aa3611e006cc1740a0e732338a9bdaf94eaf8d08cacb7",
+      "sha256": "099ebb9cb6b43906f9c17616f8c57e7d946fef6096b0f7d579d12492d3a8eb99",
       "dependencies": [],
       "registryDependencies": []
     },
@@ -975,11 +975,12 @@
       "registry": "use-composer-editor",
       "path": "registry/default/hooks/use-composer-editor.ts",
       "base": "hooks/use-composer-editor.ts",
-      "sha256": "0d990ee73058159cd6e5ded9d612c780e82b721d399f873f650730bbec7b2509",
+      "sha256": "2e302f8506ad0f6c419dfd3c3cefdf2bb5ee8ec5bcf3c1d968ed18c50ab3160d",
       "dependencies": ["@base-ui/react"],
       "registryDependencies": [
         "@coss/composer-document",
-        "@coss/composer-clipboard"
+        "@coss/composer-clipboard",
+        "@coss/composer-query"
       ]
     }
   }

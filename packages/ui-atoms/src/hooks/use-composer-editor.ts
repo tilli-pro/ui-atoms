@@ -43,6 +43,7 @@ import {
   restoreSelection,
   writeValue,
 } from "../lib/composer-document.js";
+import { continuesPastQuery } from "../lib/composer-query.js";
 
 type ComposerChangeDetails = {
   reason: "input" | "selection" | "history" | "reset";
@@ -152,7 +153,9 @@ export function useComposerEditor({
   const open =
     !(isTextarea || isComposing || disabled || readOnly) &&
     Boolean(query) &&
-    hasVisibleItems(trigger, options);
+    (query?.spaceAfter
+      ? options.some((item) => continuesPastQuery(item.label, query.text))
+      : hasVisibleItems(trigger, options));
   const isEmpty = !getComposerText(value);
   const canSubmit =
     !(isComposing || disabled || readOnly || submitDisabled) &&
@@ -541,10 +544,12 @@ export function useComposerEditor({
         if (!(event.defaultPrevented || composing.current)) updateQuery();
       },
       onClick: updateQuery,
+      onFocus: updateQuery,
       onBlur: (event) => {
         lastSelection.current =
           readSelection(event.currentTarget) ?? lastSelection.current;
-        dismissSuggestions();
+        dismissedQuery.current = null;
+        setQuery(null);
       },
       onInput: () => {
         if (ignoreCompositionInput.current) return;

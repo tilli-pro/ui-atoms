@@ -9,8 +9,8 @@ metadata:
 
 ## Provenance
 
-- Vendored verbatim from `github.com/cosscom/ui` (MIT; `cosscom/coss` before the rename), path `apps/ui/skills/coss/`, at commit `b2336c45f2b7355c42678ce786b6f14d62b819be` — the same commit `@tilli.dev/ui-atoms` re-bases its components on, so the skill and the components describe one registry line.
-- Refreshed 2026-11-21 with the pin (previously `8163481`, vendored 2026-09-20).
+- Vendored verbatim from `github.com/cosscom/ui` (MIT; `cosscom/coss` before the rename), path `apps/ui/skills/coss/`, at commit `11f4620946e5fb0e2c12a815388ccdf5b3120dd0` — the same commit `@tilli.dev/ui-atoms` re-bases its components on, so the skill and the components describe one registry line.
+- Refreshed 2026-11-21 with the pin (previously `8163481`, vendored 2026-09-20). Re-pinned 2026-12-01 from `b2336c4`: `apps/ui/skills/coss/` is unchanged between the two commits, so only this section moved.
 - This section is the only local edit. When the pinned coss commit moves, re-vendor the whole folder from that commit.
 - Where the skill and the registry disagree, the registry JSON at `https://coss.com/ui/r/<name>.json` is authoritative.
 

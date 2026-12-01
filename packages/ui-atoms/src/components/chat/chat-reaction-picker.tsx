@@ -8,7 +8,7 @@
 
 import type { ComponentProps, ReactElement } from "react";
 import { useRef, useState } from "react";
-import { HeartIcon } from "lucide-react";
+import { SmilePlusIcon } from "lucide-react";
 import { Button } from "../button/index.js";
 import { Popover, PopoverPopup, PopoverTrigger } from "../popover/index.js";
 import { ToolbarButton } from "../toolbar/index.js";
@@ -66,7 +66,7 @@ export function ChatReactionPicker({
         <TooltipTrigger
           render={inToolbar ? <ToolbarButton render={trigger} /> : trigger}
         >
-          <HeartIcon aria-hidden="true" className="size-3.5" />
+          <SmilePlusIcon aria-hidden="true" className="size-3.5" />
         </TooltipTrigger>
         <TooltipPopup>{triggerTooltip}</TooltipPopup>
       </Tooltip>
