@@ -1,0 +1,31 @@
+{
+  "id": "preview-card",
+  "source": "coss",
+  "base": ".coss-base/preview-card.tsx",
+  "ours": "packages/ui-atoms/src/components/preview-card/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 6,
+    "moved": 0,
+    "text": "+34 -20"
+  },
+  "exports": {
+    "added": ["PreviewCardPopupPrimitive", "previewCardPopupVariants"],
+    "removed": ["PreviewCardPrimitive"]
+  },
+  "types": {
+    "added": [
+      "PreviewCardPopupPrimitiveProps",
+      "PreviewCardPopupProps",
+      "PreviewCardTriggerProps"
+    ]
+  },
+  "text": {
+    "added": 34,
+    "removed": 20,
+    "digest": "sha256:970d61294a645f85"
+  }
+}

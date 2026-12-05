@@ -28,9 +28,9 @@ under `.coss-base/`; this one is covered by this same MIT notice.
 Eight components have no upstream counterpart in either registry and are not derived from
 coss — `aspect-ratio`, `currency-input`, `form-root-error`, `number-ticker`,
 `spinning-text`, `stepper`, `timeline`, `tree`. Two are derived from shadcn/ui
-(`carousel`, `resizable`; see that section). Three more have a coss counterpart they are not
-derived from yet: `number-field`, `toolbar` and `segmented-control`; the coss
-file of each is committed under `.coss-base/` for reference only.
+(`carousel`, `resizable`; see that section). Two more have a coss counterpart they are not
+derived from yet: `number-field` and `toolbar`; the coss file of each is committed under
+`.coss-base/` for reference only.
 
 `composer` with its libs and hook (`src/lib/composer-*.ts`,
 `src/hooks/use-composer-editor.ts`) and the `chat` kit (`src/components/chat/`, one registry
@@ -38,11 +38,11 @@ item of 23 files) joined the coss registry after the first pin. At the current p
 part of the tree and verified against it like every other file; `chat` is locked one entry
 per served file under `.coss-base/chat/`.
 
-The `segmented-control` *component* is tilli's own. coss's item of the same name was a cva
-lib at the first pin and is a component at the current one
+The `segmented-control` component is derived from coss's item of the same name, which was a
+cva lib at the first pin and is a component at the current one
 (`registry/default/ui/segmented-control.tsx`, committed as `.coss-base/segmented-control.tsx`).
-`src/lib/segmented-control.ts` holds the four strings and records `tabs` takes from that
-file, and nothing else is derived from it.
+`tabs` takes four strings and records from that component file, as it does upstream. Through
+1.2.x the published `segmented-control` was tilli's own and unrelated to coss's.
 
 The agent skill in `.agents/skills/coss/` is coss documentation too: authored by cosscom,
 `license: MIT` in its own frontmatter, vendored verbatim from `apps/ui/skills/coss/` at the

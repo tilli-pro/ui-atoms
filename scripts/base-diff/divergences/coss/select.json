@@ -1,0 +1,149 @@
+{
+  "id": "select",
+  "source": "coss",
+  "base": ".coss-base/select.tsx",
+  "ours": "packages/ui-atoms/src/components/select/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 5,
+    "explained": 46,
+    "exports": 25,
+    "moved": 1,
+    "text": "+213 -79"
+  },
+  "exports": {
+    "added": [
+      "SelectItemPrimitive",
+      "SelectPopupPrimitive",
+      "SelectTriggerPrimitive",
+      "SelectValuePrimitive",
+      "selectGroupLabelVariants",
+      "selectItemVariants",
+      "selectLabelVariants",
+      "selectListVariants",
+      "selectPopupChromeVariants",
+      "selectPopupVariants",
+      "selectScrollArrowVariants",
+      "selectSeparatorVariants",
+      "selectValueVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "SelectGroupLabelProps",
+      "SelectGroupProps",
+      "SelectItemPrimitiveProps",
+      "SelectItemProps",
+      "SelectLabelProps",
+      "SelectPopupPrimitiveProps",
+      "SelectPopupProps",
+      "SelectSeparatorProps",
+      "SelectTriggerPrimitiveProps",
+      "SelectTriggerProps",
+      "SelectValuePrimitiveProps",
+      "SelectValueProps"
+    ]
+  },
+  "moved": {
+    "select-list": "select-popup > {}"
+  },
+  "slots": {
+    "select-button": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-10",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:min-h-8",
+          "sm:min-h-9",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "select-button > ChevronsUpDownIcon": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-4"],
+        "removed": ["size-4.5", "sm:size-4"]
+      }
+    },
+    "select-icon > ChevronsUpDownIcon": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-4"],
+        "removed": ["size-4.5", "sm:size-4"]
+      }
+    },
+    "select-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "select-label": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["text-sm/4"],
+        "removed": ["sm:text-sm/4", "text-base/4.5"]
+      }
+    },
+    "select-popup": {
+      "added": [
+        "data-ending-style:opacity-0",
+        "data-ending-style:scale-98",
+        "data-starting-style:opacity-0",
+        "data-starting-style:scale-98",
+        "transition-[scale,opacity]"
+      ]
+    },
+    "select-scroll-down-arrow > ChevronDownIcon": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-4"],
+        "removed": ["size-4.5", "sm:size-4"]
+      }
+    },
+    "select-scroll-up-arrow > ChevronUpIcon": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-4"],
+        "removed": ["size-4.5", "sm:size-4"]
+      }
+    },
+    "select-trigger": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-10",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:min-h-8",
+          "sm:min-h-9",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 213,
+    "removed": 79,
+    "digest": "sha256:ba3342099e9380de"
+  }
+}

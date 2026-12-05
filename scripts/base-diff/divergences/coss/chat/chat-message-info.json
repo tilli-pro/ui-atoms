@@ -1,0 +1,20 @@
+{
+  "id": "chat/chat-message-info",
+  "source": "coss",
+  "base": ".coss-base/chat/chat-message-info.tsx",
+  "ours": "packages/ui-atoms/src/components/chat/chat-message-info.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "wholesale",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+0 -0"
+  },
+  "text": {
+    "added": 0,
+    "removed": 0,
+    "digest": "sha256:e3b0c44298fc1c14"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "alert-dialog",
+  "source": "coss",
+  "base": ".coss-base/alert-dialog.tsx",
+  "ours": "packages/ui-atoms/src/components/alert-dialog/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 31,
+    "moved": 0,
+    "text": "+184 -67"
+  },
+  "exports": {
+    "added": [
+      "AlertDialogBackdropPrimitive",
+      "AlertDialogDescriptionPrimitive",
+      "AlertDialogFooterPrimitive",
+      "AlertDialogHeaderPrimitive",
+      "AlertDialogPopupPrimitive",
+      "AlertDialogTitlePrimitive",
+      "AlertDialogViewportPrimitive",
+      "alertDialogBackdropVariants",
+      "alertDialogDescriptionVariants",
+      "alertDialogFooterVariants",
+      "alertDialogHeaderVariants",
+      "alertDialogPopupVariants",
+      "alertDialogTitleVariants",
+      "alertDialogViewportVariants"
+    ],
+    "removed": ["AlertDialogPrimitive"]
+  },
+  "types": {
+    "added": [
+      "AlertDialogBackdropPrimitiveProps",
+      "AlertDialogBackdropProps",
+      "AlertDialogCloseProps",
+      "AlertDialogDescriptionPrimitiveProps",
+      "AlertDialogDescriptionProps",
+      "AlertDialogFooterPrimitiveProps",
+      "AlertDialogFooterProps",
+      "AlertDialogHeaderPrimitiveProps",
+      "AlertDialogHeaderProps",
+      "AlertDialogPopupPrimitiveProps",
+      "AlertDialogPopupProps",
+      "AlertDialogTitlePrimitiveProps",
+      "AlertDialogTitleProps",
+      "AlertDialogTriggerProps",
+      "AlertDialogViewportPrimitiveProps",
+      "AlertDialogViewportProps"
+    ]
+  },
+  "text": {
+    "added": 184,
+    "removed": 67,
+    "digest": "sha256:d6495499f194d0df"
+  }
+}

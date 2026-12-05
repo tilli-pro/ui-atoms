@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=518 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Accordion — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var w=Object.create;var a=Object.defineProperty;var x=Object.getOwnPropertyDescriptor;var h=Object.getOwnPropertyNames;var S=Object.getPrototypeOf,b=Object.prototype.hasOwnProperty;var m=(t,n)=>()=>{try{return n||t((n={exports:{}}).exports,n),n.exports}catch(r){throw n=0,r}},I=(t,n)=>{for(var r in n)a(t,r,{get:n[r],enumerable:!0})},P=(t,n,r,A)=>{if(n&&typeof n=="object"||typeof n=="function")for(let i of h(n))!b.call(t,i)&&i!==r&&a(t,i,{get:()=>n[i],enumerable:!(A=x(n,i))||A.enumerable});return t};var d=(t,n,r)=>(r=t!=null?w(S(t)):{},P(n||!t||!t.__esModule?a(r,"default",{value:t,enumerable:!0}):r,t));var p=m((k,u)=>{u.exports=window.UiAtoms});var s=m(c=>{var T=window.React;c.Fragment=T.Fragment;c.jsx=c.jsxs=c.jsxDEV=function(t,n,r){return T.createElement(t,r===void 0?n:Object.assign({},n,{key:r}))}});var l={};I(l,{Default:()=>E,DefaultOpen:()=>j,Disabled:()=>D,Interactive:()=>F,SingleOpen:()=>B,default:()=>C});var e=d(p(),1);var g=function(){throw new Error("play functions do not run here")},f={},v=function(){return{}},y=function(){};var o=d(s(),1),O={title:"Components/Accordion",component:e.Accordion,parameters:{layout:"centered"},tags:["autodocs"]},C=O,E={render:()=>(0,o.jsxs)(e.Accordion,{style:{width:"400px"},children:[(0,o.jsxs)(e.AccordionItem,{value:"item-1",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section One"}),(0,o.jsx)(e.AccordionPanel,{children:"Content for section one."})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-2",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Two"}),(0,o.jsx)(e.AccordionPanel,{children:"Content for section two."})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-3",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Three"}),(0,o.jsx)(e.AccordionPanel,{children:"Content for section three."})]})]})},j={render:()=>(0,o.jsxs)(e.Accordion,{defaultValue:["item-1"],style:{width:"400px"},children:[(0,o.jsxs)(e.AccordionItem,{value:"item-1",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section One (open by default)"}),(0,o.jsx)(e.AccordionPanel,{children:'This section starts open because defaultValue includes "item-1".'})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-2",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Two"}),(0,o.jsx)(e.AccordionPanel,{children:"Content for section two."})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-3",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Three"}),(0,o.jsx)(e.AccordionPanel,{children:"Content for section three."})]})]})},B={render:()=>(0,o.jsxs)(e.Accordion,{multiple:!1,style:{width:"400px"},children:[(0,o.jsxs)(e.AccordionItem,{value:"item-1",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section One"}),(0,o.jsx)(e.AccordionPanel,{children:"Only one section can be open at a time in single mode."})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-2",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Two"}),(0,o.jsx)(e.AccordionPanel,{children:"Opening this closes the previous one."})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-3",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Three"}),(0,o.jsx)(e.AccordionPanel,{children:"Content for section three."})]})]})},D={render:()=>(0,o.jsxs)(e.Accordion,{style:{width:"400px"},children:[(0,o.jsxs)(e.AccordionItem,{value:"item-1",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section One (enabled)"}),(0,o.jsx)(e.AccordionPanel,{children:"This section is interactive."})]}),(0,o.jsxs)(e.AccordionItem,{disabled:!0,value:"item-2",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Two (disabled)"}),(0,o.jsx)(e.AccordionPanel,{children:"This content is not accessible."})]}),(0,o.jsxs)(e.AccordionItem,{value:"item-3",children:[(0,o.jsx)(e.AccordionTrigger,{children:"Section Three (enabled)"}),(0,o.jsx)(e.AccordionPanel,{children:"This section is interactive."})]})]})},F={render:()=>(0,o.jsx)(e.Accordion,{children:(0,o.jsxs)(e.AccordionItem,{value:"one",children:[(0,o.jsx)(e.AccordionTrigger,{children:"One"}),(0,o.jsx)(e.AccordionPanel,{children:"Body one"})]})}),play:async({canvasElement:t})=>{let n=v(t);await f.click(n.getByRole("button",{name:"One"})),await y(()=>g(n.getByText("Body one")).toBeVisible())}};window.__dsStories={accordion:l};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"accordion","name":"Default"},{"file":"accordion","name":"DefaultOpen"},{"file":"accordion","name":"SingleOpen"},{"file":"accordion","name":"Disabled"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

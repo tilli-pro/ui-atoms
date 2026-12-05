@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ContextMenu — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var b=Object.create;var x=Object.defineProperty;var I=Object.getOwnPropertyDescriptor;var g=Object.getOwnPropertyNames;var S=Object.getPrototypeOf,k=Object.prototype.hasOwnProperty;var M=(n,o)=>()=>{try{return o||n((o={exports:{}}).exports,o),o.exports}catch(r){throw o=0,r}},R=(n,o)=>{for(var r in o)x(n,r,{get:o[r],enumerable:!0})},G=(n,o,r,d)=>{if(o&&typeof o=="object"||typeof o=="function")for(let u of g(o))!k.call(n,u)&&u!==r&&x(n,u,{get:()=>o[u],enumerable:!(d=I(o,u))||d.enumerable});return n};var s=(n,o,r)=>(r=n!=null?b(S(n)):{},G(o||!n||!n.__esModule?x(r,"default",{value:n,enumerable:!0}):r,n));var f=M((T,h)=>{h.exports=window.UiAtoms});var p=M(a=>{var v=window.React;a.Fragment=v.Fragment;a.jsx=a.jsxs=a.jsxDEV=function(n,o,r){return v.createElement(n,r===void 0?o:Object.assign({},o,{key:r}))}});var m={};R(m,{Default:()=>D,Interactive:()=>A,WithCheckboxItems:()=>E,WithRadioItems:()=>B,default:()=>j});var t=s(f(),1);var c=function(){throw new Error("play functions do not run here")};var l=function(){return{}},y=function(){},C={},w={};var e=s(p(),1),P={title:"Components/ContextMenu",component:t.ContextMenu,parameters:{layout:"centered"},tags:["autodocs"]},j=P;function i(){return(0,e.jsx)(t.ContextMenuTrigger,{className:"flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm",children:"Right-click here"})}var D={render:()=>(0,e.jsxs)(t.ContextMenu,{children:[(0,e.jsx)(i,{}),(0,e.jsxs)(t.ContextMenuPopup,{children:[(0,e.jsxs)(t.ContextMenuItem,{children:["Copy ",(0,e.jsx)(t.ContextMenuShortcut,{children:"⌘C"})]}),(0,e.jsxs)(t.ContextMenuItem,{children:["Paste ",(0,e.jsx)(t.ContextMenuShortcut,{children:"⌘V"})]}),(0,e.jsx)(t.ContextMenuSeparator,{}),(0,e.jsx)(t.ContextMenuItem,{variant:"destructive",children:"Delete"})]})]})},E={parameters:{docs:{description:{story:'A checkbox item shows a tick by default; `variant="switch"` swaps it for a switch-shaped indicator, whose thumb travels the other way under `dir="rtl"`.'}}},render:()=>(0,e.jsxs)(t.ContextMenu,{children:[(0,e.jsx)(i,{}),(0,e.jsxs)(t.ContextMenuPopup,{children:[(0,e.jsxs)(t.ContextMenuGroup,{children:[(0,e.jsx)(t.ContextMenuGroupLabel,{children:"Columns"}),(0,e.jsx)(t.ContextMenuCheckboxItem,{defaultChecked:!0,children:"Status"}),(0,e.jsx)(t.ContextMenuCheckboxItem,{children:"Due date"})]}),(0,e.jsx)(t.ContextMenuSeparator,{}),(0,e.jsx)(t.ContextMenuCheckboxItem,{defaultChecked:!0,variant:"switch",children:"Compact rows"}),(0,e.jsx)(t.ContextMenuCheckboxItem,{variant:"switch",children:"Show totals"})]})]})},B={render:()=>(0,e.jsxs)(t.ContextMenu,{children:[(0,e.jsx)(i,{}),(0,e.jsx)(t.ContextMenuPopup,{children:(0,e.jsxs)(t.ContextMenuGroup,{children:[(0,e.jsx)(t.ContextMenuGroupLabel,{children:"Sort by"}),(0,e.jsxs)(t.ContextMenuRadioGroup,{defaultValue:"date",children:[(0,e.jsx)(t.ContextMenuRadioItem,{value:"date",children:"Date"}),(0,e.jsx)(t.ContextMenuRadioItem,{value:"amount",children:"Amount"}),(0,e.jsx)(t.ContextMenuRadioItem,{value:"status",children:"Status"})]})]})})]})},A={render:()=>(0,e.jsxs)(t.ContextMenu,{children:[(0,e.jsx)(i,{}),(0,e.jsxs)(t.ContextMenuPopup,{children:[(0,e.jsx)(t.ContextMenuItem,{children:"Copy"}),(0,e.jsx)(t.ContextMenuItem,{children:"Paste"})]})]}),play:async({canvasElement:n})=>{await w.contextMenu(l(n).getByText("Right-click here")),await y(()=>c(C.getByRole("menu")).toBeVisible()),await c(C.getByRole("menuitem",{name:"Copy"})).toBeInTheDocument()}};window.__dsStories={"context-menu":m};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"context-menu","name":"Default"},{"file":"context-menu","name":"WithCheckboxItems"},{"file":"context-menu","name":"WithRadioItems"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.dispatchEvent(new MouseEvent("contextmenu", { bubbles: true, cancelable: true, clientX: 40, clientY: 40 }));
+  }, 150);
+})();
+</script>
+</body>
+</html>

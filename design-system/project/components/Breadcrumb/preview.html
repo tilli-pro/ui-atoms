@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=323 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Breadcrumb — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var g=Object.create;var o=Object.defineProperty;var y=Object.getOwnPropertyDescriptor;var L=Object.getOwnPropertyNames;var I=Object.getPrototypeOf,S=Object.prototype.hasOwnProperty;var s=(a,t)=>()=>{try{return t||a((t={exports:{}}).exports,t),t.exports}catch(m){throw t=0,m}},h=(a,t)=>{for(var m in t)o(a,m,{get:t[m],enumerable:!0})},k=(a,t,m,i)=>{if(t&&typeof t=="object"||typeof t=="function")for(let c of L(t))!S.call(a,c)&&c!==m&&o(a,c,{get:()=>t[c],enumerable:!(i=y(t,c))||i.enumerable});return a};var d=(a,t,m)=>(m=a!=null?g(I(a)):{},k(t||!a||!a.__esModule?o(m,"default",{value:a,enumerable:!0}):m,a));var f=s((A,B)=>{B.exports=window.UiAtoms});var n=s(u=>{var p=window.React;u.Fragment=p.Fragment;u.jsx=u.jsxs=u.jsxDEV=function(a,t,m){return p.createElement(a,m===void 0?t:Object.assign({},t,{key:m}))}});var b={};h(b,{Default:()=>x,LongPath:()=>j,WithEllipsis:()=>P,default:()=>w});var r=d(f(),1),e=d(n(),1),l={title:"Components/Breadcrumb",component:r.Breadcrumb,parameters:{layout:"centered"},tags:["autodocs"]},w=l,x={render:()=>(0,e.jsx)(r.Breadcrumb,{children:(0,e.jsxs)(r.BreadcrumbList,{children:[(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/",children:"Home"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/settings",children:"Settings"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbPage,{children:"Profile"})})]})})},P={render:()=>(0,e.jsx)(r.Breadcrumb,{children:(0,e.jsxs)(r.BreadcrumbList,{children:[(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/",children:"Home"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbEllipsis,{})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbPage,{children:"Current"})})]})})},j={render:()=>(0,e.jsx)(r.Breadcrumb,{children:(0,e.jsxs)(r.BreadcrumbList,{children:[(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/",children:"Home"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/account",children:"Account"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/account/settings",children:"Settings"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/account/settings/security",children:"Security"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbLink,{href:"/account/settings/security/two-factor",children:"Two-Factor Auth"})}),(0,e.jsx)(r.BreadcrumbSeparator,{}),(0,e.jsx)(r.BreadcrumbItem,{children:(0,e.jsx)(r.BreadcrumbPage,{children:"Setup"})})]})})};window.__dsStories={breadcrumb:b};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"breadcrumb","name":"Default"},{"file":"breadcrumb","name":"WithEllipsis"},{"file":"breadcrumb","name":"LongPath"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

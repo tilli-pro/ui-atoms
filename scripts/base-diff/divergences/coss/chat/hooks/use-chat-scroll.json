@@ -1,0 +1,20 @@
+{
+  "id": "chat/hooks/use-chat-scroll",
+  "source": "coss",
+  "base": ".coss-base/chat/hooks/use-chat-scroll.ts",
+  "ours": "packages/ui-atoms/src/components/chat/hooks/use-chat-scroll.ts",
+  "disposition": "take-upstream-wholesale",
+  "shape": "wholesale",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+0 -0"
+  },
+  "text": {
+    "added": 0,
+    "removed": 0,
+    "digest": "sha256:e3b0c44298fc1c14"
+  }
+}

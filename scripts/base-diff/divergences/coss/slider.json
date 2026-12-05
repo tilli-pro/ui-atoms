@@ -1,0 +1,52 @@
+{
+  "id": "slider",
+  "source": "coss",
+  "base": ".coss-base/slider.tsx",
+  "ours": "packages/ui-atoms/src/components/slider/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 0,
+    "explained": 3,
+    "exports": 11,
+    "moved": 1,
+    "text": "+96 -29"
+  },
+  "exports": {
+    "added": [
+      "SliderValuePrimitive",
+      "sliderControlVariants",
+      "sliderIndicatorVariants",
+      "sliderThumbVariants",
+      "sliderTrackVariants",
+      "sliderValueVariants",
+      "sliderVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "SliderPrimitiveProps",
+      "SliderProps",
+      "SliderValuePrimitiveProps",
+      "SliderValueProps"
+    ]
+  },
+  "moved": {
+    "@Slider > Slider.Root": "@SliderPrimitive > Slider.Root"
+  },
+  "slots": {
+    "slider-thumb": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-4"],
+        "removed": ["size-5", "sm:size-4"]
+      }
+    }
+  },
+  "text": {
+    "added": 96,
+    "removed": 29,
+    "digest": "sha256:2e41793cd50caf8c"
+  }
+}

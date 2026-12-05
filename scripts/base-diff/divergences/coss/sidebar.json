@@ -1,0 +1,58 @@
+{
+  "id": "sidebar",
+  "source": "coss",
+  "base": ".coss-base/sidebar.tsx",
+  "ours": "packages/ui-atoms/src/components/sidebar/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["SBR-1", "SBR-2", "SBR-3", "SBR-4", "SBR-5", "SBR-6", "SBR-7"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 6,
+    "explained": 0,
+    "exports": 5,
+    "moved": 0,
+    "text": "+83 -35"
+  },
+  "exports": {
+    "added": [
+      "SIDEBAR_WIDTH",
+      "SIDEBAR_WIDTH_ICON",
+      "SIDEBAR_WIDTH_MOBILE",
+      "SidebarTriggerMobile",
+      "sidebarMenuButtonVariants"
+    ]
+  },
+  "slots": {
+    "sidebar-menu-button": {
+      "added": [
+        "hover:shadow-[0_0_0_1px_var(--sidebar-accent)]",
+        "shadow-[0_0_0_1px_var(--sidebar-border)]"
+      ],
+      "removed": [
+        "hover:shadow-[0_0_0_1px_hsl(var(--sidebar-accent))]",
+        "shadow-[0_0_0_1px_hsl(var(--sidebar-border))]"
+      ],
+      "variants": {
+        "variant=outline": {
+          "added": [
+            "hover:shadow-[0_0_0_1px_var(--sidebar-accent)]",
+            "shadow-[0_0_0_1px_var(--sidebar-border)]"
+          ],
+          "removed": [
+            "hover:shadow-[0_0_0_1px_hsl(var(--sidebar-accent))]",
+            "shadow-[0_0_0_1px_hsl(var(--sidebar-border))]"
+          ]
+        }
+      }
+    },
+    "sidebar-rail": {
+      "added": ["after:w-0.5"],
+      "removed": ["after:w-[2px]"]
+    }
+  },
+  "text": {
+    "added": 83,
+    "removed": 35,
+    "digest": "sha256:8a60266f396c7590"
+  }
+}

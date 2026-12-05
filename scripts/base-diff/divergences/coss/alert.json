@@ -1,0 +1,44 @@
+{
+  "id": "alert",
+  "source": "coss",
+  "base": ".coss-base/alert.tsx",
+  "ours": "packages/ui-atoms/src/components/alert/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 16,
+    "moved": 0,
+    "text": "+70 -33"
+  },
+  "exports": {
+    "added": [
+      "AlertActionPrimitive",
+      "AlertDescriptionPrimitive",
+      "AlertPrimitive",
+      "AlertTitlePrimitive",
+      "alertActionVariants",
+      "alertDescriptionVariants",
+      "alertTitleVariants",
+      "alertVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "AlertActionPrimitiveProps",
+      "AlertActionProps",
+      "AlertDescriptionPrimitiveProps",
+      "AlertDescriptionProps",
+      "AlertPrimitiveProps",
+      "AlertProps",
+      "AlertTitlePrimitiveProps",
+      "AlertTitleProps"
+    ]
+  },
+  "text": {
+    "added": 70,
+    "removed": 33,
+    "digest": "sha256:81d4cf9024a7c929"
+  }
+}

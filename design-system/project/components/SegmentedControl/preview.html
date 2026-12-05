@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=406 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>SegmentedControl — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var N=Object.create;var c=Object.defineProperty;var O=Object.getOwnPropertyDescriptor;var U=Object.getOwnPropertyNames;var z=Object.getPrototypeOf,B=Object.prototype.hasOwnProperty;var s=(o,t)=>()=>{try{return t||o((t={exports:{}}).exports,t),t.exports}catch(r){throw t=0,r}},F=(o,t)=>{for(var r in t)c(o,r,{get:t[r],enumerable:!0})},M=(o,t,r,l)=>{if(t&&typeof t=="object"||typeof t=="function")for(let d of U(t))!B.call(o,d)&&d!==r&&c(o,d,{get:()=>t[d],enumerable:!(l=O(t,d))||l.enumerable});return o};var a=(o,t,r)=>(r=o!=null?N(z(o)):{},M(t||!o||!o.__esModule?c(r,"default",{value:o,enumerable:!0}):r,o));var w=s((X,g)=>{g.exports=window.UiAtoms.BaseUI});var x=s((Y,y)=>{y.exports=window.UiAtoms});var b=s((Z,S)=>{S.exports=window.UiAtoms});var h=s(($,C)=>{C.exports=window.UiAtoms});var I=s((ee,k)=>{k.exports=window.UiAtoms});var p=s(m=>{var P=window.React;m.Fragment=P.Fragment;m.jsx=m.jsxs=m.jsxDEV=function(o,t,r){return P.createElement(o,r===void 0?t:Object.assign({},t,{key:r}))}});var v={};F(v,{ClearableFilter:()=>K,Default:()=>T,Disabled:()=>H,FullWidth:()=>q,Interactive:()=>L,Navigation:()=>J,Sizes:()=>_,default:()=>W});var j=a(w(),1),A=a(x(),1),n=a(b(),1),f=a(h(),1),D=a(I(),1);var u=function(){throw new Error("play functions do not run here")},R={},E=function(){return{}};var e=a(p(),1),V={title:"Components/SegmentedControl",component:n.SegmentedControl,parameters:{layout:"centered"},tags:["autodocs"]},W=V,G=[{label:"Day",value:"day"},{label:"Week",value:"week"},{label:"Month",value:"month"}];function i({disabled:o=!1,grow:t=!1,size:r="default"}){return(0,e.jsx)(n.SegmentedControl,{"aria-label":"Period",className:t?"w-full":void 0,render:(0,e.jsx)(A.RadioGroupPrimitive,{defaultValue:"day",disabled:o}),size:r,children:G.map(l=>(0,e.jsx)(n.SegmentedControlItem,{className:t?"grow":void 0,render:(0,e.jsx)(j.Radio.Root,{value:l.value}),children:l.label},l.value))})}var T={render:()=>(0,e.jsx)(i,{})},_={render:()=>(0,e.jsxs)("div",{className:"flex flex-col items-start gap-4",children:[(0,e.jsx)(i,{size:"sm"}),(0,e.jsx)(i,{}),(0,e.jsx)(i,{size:"lg"})]})},q={render:()=>(0,e.jsx)("div",{className:"w-72",children:(0,e.jsx)(i,{grow:!0})})},H={render:()=>(0,e.jsx)(i,{disabled:!0})},J={render:()=>(0,e.jsxs)(n.SegmentedControl,{"aria-label":"Project sections",render:(0,e.jsx)("nav",{}),children:[(0,e.jsx)(n.SegmentedControlItem,{render:(0,e.jsx)("a",{"aria-current":"page",href:"#overview"}),children:"Overview"}),(0,e.jsx)(n.SegmentedControlItem,{render:(0,e.jsx)("a",{href:"#activity"}),children:"Activity"})]})},K={render:()=>(0,e.jsxs)(n.SegmentedControl,{render:(0,e.jsx)(D.ToggleGroupPrimitive,{"aria-label":"Status",defaultValue:["open"]}),children:[(0,e.jsx)(n.SegmentedControlItem,{render:(0,e.jsx)(f.TogglePrimitive,{value:"open"}),children:"Open"}),(0,e.jsx)(n.SegmentedControlItem,{render:(0,e.jsx)(f.TogglePrimitive,{value:"closed"}),children:"Closed"})]})},L={render:()=>(0,e.jsx)(i,{}),play:async({canvasElement:o})=>{let t=E(o),r=t.getByRole("radio",{name:"Week"});await R.click(r),await u(r).toBeChecked(),await u(t.getByRole("radio",{name:"Day"})).not.toBeChecked()}};window.__dsStories={"segmented-control":v};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"segmented-control","name":"Default"},{"file":"segmented-control","name":"Sizes"},{"file":"segmented-control","name":"FullWidth"},{"file":"segmented-control","name":"Disabled"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

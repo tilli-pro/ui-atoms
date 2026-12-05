@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=427 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Switch — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var g=Object.create;var n=Object.defineProperty;var x=Object.getOwnPropertyDescriptor;var w=Object.getOwnPropertyNames;var S=Object.getPrototypeOf,k=Object.prototype.hasOwnProperty;var f=(i,t)=>()=>{try{return t||i((t={exports:{}}).exports,t),t.exports}catch(r){throw t=0,r}},C=(i,t)=>{for(var r in t)n(i,r,{get:t[r],enumerable:!0})},I=(i,t,r,p)=>{if(t&&typeof t=="object"||typeof t=="function")for(let l of w(t))!k.call(i,l)&&l!==r&&n(i,l,{get:()=>t[l],enumerable:!(p=x(t,l))||p.enumerable});return i};var d=(i,t,r)=>(r=i!=null?g(S(i)):{},I(t||!i||!i.__esModule?n(r,"default",{value:i,enumerable:!0}):r,i));var y=f((O,m)=>{m.exports=window.UiAtoms});var s=f(o=>{var h=window.React;o.Fragment=h.Fragment;o.jsx=o.jsxs=o.jsxDEV=function(i,t,r){return h.createElement(i,r===void 0?t:Object.assign({},t,{key:r}))}});var c={};C(c,{Checked:()=>E,Default:()=>j,Disabled:()=>z,Interactive:()=>W,RightToLeft:()=>R,WithLabel:()=>A,default:()=>F});var a=d(y(),1);var v=function(){throw new Error("play functions do not run here")},u={},b=function(){return{}};var e=d(s(),1),D={title:"Components/Switch",component:a.Switch,parameters:{layout:"centered"},tags:["autodocs"]},F=D,j={render:()=>(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(a.Switch,{id:"airplane"}),(0,e.jsx)("label",{htmlFor:"airplane",children:"Airplane Mode"})]})},E={render:()=>(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(a.Switch,{defaultChecked:!0,id:"checked"}),(0,e.jsx)("label",{htmlFor:"checked",children:"Enabled"})]})},z={render:()=>(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.75rem"},children:[(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(a.Switch,{disabled:!0,id:"disabled-off"}),(0,e.jsx)("label",{htmlFor:"disabled-off",style:{color:"#888"},children:"Disabled (off)"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(a.Switch,{defaultChecked:!0,disabled:!0,id:"disabled-on"}),(0,e.jsx)("label",{htmlFor:"disabled-on",style:{color:"#888"},children:"Disabled (on)"})]})]})},A={render:()=>(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"1rem",width:"280px"},children:[(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",justifyContent:"space-between"},children:[(0,e.jsxs)("div",{children:[(0,e.jsx)("p",{id:"notifications-label",style:{margin:0,fontSize:"0.875rem",fontWeight:500},children:"Notifications"}),(0,e.jsx)("p",{style:{margin:"0.125rem 0 0",fontSize:"0.75rem",color:"#666"},children:"Receive push notifications"})]}),(0,e.jsx)(a.Switch,{"aria-labelledby":"notifications-label",id:"notifications"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",justifyContent:"space-between"},children:[(0,e.jsxs)("div",{children:[(0,e.jsx)("p",{id:"dark-mode-label",style:{margin:0,fontSize:"0.875rem",fontWeight:500},children:"Dark mode"}),(0,e.jsx)("p",{style:{margin:"0.125rem 0 0",fontSize:"0.75rem",color:"#666"},children:"Use dark theme"})]}),(0,e.jsx)(a.Switch,{"aria-labelledby":"dark-mode-label",defaultChecked:!0,id:"dark-mode"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",justifyContent:"space-between"},children:[(0,e.jsxs)("div",{children:[(0,e.jsx)("p",{id:"auto-save-label",style:{margin:0,fontSize:"0.875rem",fontWeight:500},children:"Auto-save"}),(0,e.jsx)("p",{style:{margin:"0.125rem 0 0",fontSize:"0.75rem",color:"#666"},children:"Save changes automatically"})]}),(0,e.jsx)(a.Switch,{"aria-labelledby":"auto-save-label",disabled:!0,id:"auto-save"})]})]})},R={parameters:{docs:{description:{story:'Under `dir="rtl"` the thumb rests on the right when off and travels left when on.'}}},render:()=>(0,e.jsxs)("div",{dir:"rtl",style:{display:"flex",flexDirection:"column",gap:"0.75rem"},children:[(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(a.Switch,{id:"rtl-off"}),(0,e.jsx)("label",{htmlFor:"rtl-off",children:"إيقاف"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(a.Switch,{defaultChecked:!0,id:"rtl-on"}),(0,e.jsx)("label",{htmlFor:"rtl-on",children:"تشغيل"})]})]})},W={render:()=>(0,e.jsx)(a.Switch,{"aria-label":"Airplane mode"}),play:async({canvasElement:i})=>{let t=b(i).getByRole("switch",{name:"Airplane mode"});await u.click(t),await v(t).toBeChecked()}};window.__dsStories={switch:c};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"switch","name":"Default"},{"file":"switch","name":"Checked"},{"file":"switch","name":"Disabled"},{"file":"switch","name":"WithLabel"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

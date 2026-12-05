@@ -1,0 +1,44 @@
+{
+  "id": "avatar",
+  "source": "coss",
+  "base": ".coss-base/avatar.tsx",
+  "ours": "packages/ui-atoms/src/components/avatar/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 16,
+    "moved": 0,
+    "text": "+105 -49"
+  },
+  "exports": {
+    "added": [
+      "AvatarFallbackPrimitive",
+      "AvatarGroupPrimitive",
+      "AvatarImagePrimitive",
+      "avatarFallbackVariants",
+      "avatarGroupCountVariants",
+      "avatarGroupVariants",
+      "avatarImageVariants",
+      "avatarVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "AvatarFallbackPrimitiveProps",
+      "AvatarFallbackProps",
+      "AvatarGroupCountProps",
+      "AvatarGroupPrimitiveProps",
+      "AvatarImagePrimitiveProps",
+      "AvatarImageProps",
+      "AvatarPrimitiveProps",
+      "AvatarProps"
+    ]
+  },
+  "text": {
+    "added": 105,
+    "removed": 49,
+    "digest": "sha256:90f6354b6d5a1404"
+  }
+}

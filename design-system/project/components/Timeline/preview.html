@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=206 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Timeline — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var u=Object.create;var o=Object.defineProperty;var w=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var C=Object.getPrototypeOf,D=Object.prototype.hasOwnProperty;var c=(n,t)=>()=>{try{return t||n((t={exports:{}}).exports,t),t.exports}catch(m){throw t=0,m}},S=(n,t)=>{for(var m in t)o(n,m,{get:t[m],enumerable:!0})},j=(n,t,m,d)=>{if(t&&typeof t=="object"||typeof t=="function")for(let a of x(t))!D.call(n,a)&&a!==m&&o(n,a,{get:()=>t[a],enumerable:!(d=w(t,a))||d.enumerable});return n};var r=(n,t,m)=>(m=n!=null?u(C(n)):{},j(t||!n||!n.__esModule?o(m,"default",{value:n,enumerable:!0}):m,n));var f=c((A,p)=>{p.exports=window.UiAtoms});var T=c(l=>{var y=window.React;l.Fragment=y.Fragment;l.jsx=l.jsxs=l.jsxDEV=function(n,t,m){return y.createElement(n,m===void 0?t:Object.assign({},t,{key:m}))}});var s={};S(s,{Default:()=>b,default:()=>I});var e=r(f(),1),i=r(T(),1),v={title:"Components/Timeline",component:e.Timeline,parameters:{layout:"centered"},tags:["autodocs"]},I=v,b={render:()=>(0,i.jsxs)(e.Timeline,{defaultValue:2,style:{width:"400px"},children:[(0,i.jsxs)(e.TimelineItem,{step:1,children:[(0,i.jsxs)(e.TimelineHeader,{children:[(0,i.jsx)(e.TimelineIndicator,{}),(0,i.jsx)(e.TimelineTitle,{children:"Created"}),(0,i.jsx)(e.TimelineDate,{children:"Jan 1, 2026"})]}),(0,i.jsx)(e.TimelineContent,{children:"Account was created."}),(0,i.jsx)(e.TimelineSeparator,{})]}),(0,i.jsxs)(e.TimelineItem,{step:2,children:[(0,i.jsxs)(e.TimelineHeader,{children:[(0,i.jsx)(e.TimelineIndicator,{}),(0,i.jsx)(e.TimelineTitle,{children:"Verified"}),(0,i.jsx)(e.TimelineDate,{children:"Jan 5, 2026"})]}),(0,i.jsx)(e.TimelineContent,{children:"Email verified."}),(0,i.jsx)(e.TimelineSeparator,{})]}),(0,i.jsxs)(e.TimelineItem,{step:3,children:[(0,i.jsxs)(e.TimelineHeader,{children:[(0,i.jsx)(e.TimelineIndicator,{}),(0,i.jsx)(e.TimelineTitle,{children:"Active"}),(0,i.jsx)(e.TimelineDate,{children:"Jan 10, 2026"})]}),(0,i.jsx)(e.TimelineContent,{children:"Account activated."})]})]})};window.__dsStories={timeline:s};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"timeline","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

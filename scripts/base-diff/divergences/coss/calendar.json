@@ -1,0 +1,73 @@
+{
+  "id": "calendar",
+  "source": "coss",
+  "base": ".coss-base/calendar.tsx",
+  "ours": "packages/ui-atoms/src/components/calendar/index.tsx",
+  "disposition": "adopt",
+  "reapply": ["CAL-1", "CAL-2"],
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 13,
+    "explained": 3,
+    "exports": 8,
+    "moved": 3,
+    "text": "+451 -37"
+  },
+  "exports": {
+    "added": [
+      "CalendarTime",
+      "CalendarTimePrimitive",
+      "calendarButtonVariants",
+      "calendarTimeVariants",
+      "calendarVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "CalendarProps",
+      "CalendarTimePrimitiveProps",
+      "CalendarTimeProps"
+    ]
+  },
+  "moved": {
+    "@Calendar > ChevronLeftIcon": "@CalendarDayPicker > ChevronLeftIcon",
+    "@Calendar > ChevronRightIcon": "@CalendarDayPicker > ChevronRightIcon",
+    "const buttonClassNames": "const calendarButtonVariants"
+  },
+  "slots": {
+    "calendar": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[--cell-size:--spacing(9)]"],
+        "removed": [
+          "[--cell-size:--spacing(10)]",
+          "sm:[--cell-size:--spacing(9)]"
+        ]
+      }
+    },
+    "calendar-time": {
+      "added": [
+        "*:data-[slot=field-label]:text-xs",
+        "*:data-[slot=field-label]:whitespace-nowrap",
+        "flex",
+        "flex-row",
+        "gap-3",
+        "items-center",
+        "min-w-full",
+        "w-0"
+      ]
+    },
+    "calendar-time > AutocompletePopup": {
+      "added": ["hidden"]
+    },
+    "calendar-with-time": {
+      "added": ["flex", "flex-col", "gap-2", "w-fit"]
+    }
+  },
+  "text": {
+    "added": 451,
+    "removed": 37,
+    "digest": "sha256:621366cc4f3a0671"
+  }
+}

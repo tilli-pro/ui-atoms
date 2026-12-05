@@ -1,0 +1,48 @@
+{
+  "id": "field",
+  "source": "coss",
+  "base": ".coss-base/field.tsx",
+  "ours": "packages/ui-atoms/src/components/field/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["FLD-2", "FLD-3", "FLD-5", "FLD-6"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 19,
+    "moved": 0,
+    "text": "+79 -31"
+  },
+  "exports": {
+    "added": [
+      "FieldDescriptionPrimitive",
+      "FieldErrorPrimitive",
+      "FieldItemPrimitive",
+      "FieldLabelPrimitive",
+      "fieldDescriptionVariants",
+      "fieldErrorVariants",
+      "fieldItemVariants",
+      "fieldLabelVariants",
+      "fieldVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "FieldDescriptionPrimitiveProps",
+      "FieldDescriptionProps",
+      "FieldErrorPrimitiveProps",
+      "FieldErrorProps",
+      "FieldItemPrimitiveProps",
+      "FieldItemProps",
+      "FieldLabelPrimitiveProps",
+      "FieldLabelProps",
+      "FieldPrimitiveProps",
+      "FieldProps"
+    ]
+  },
+  "text": {
+    "added": 79,
+    "removed": 31,
+    "digest": "sha256:43f255b5a4dc7e88"
+  }
+}

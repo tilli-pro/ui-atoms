@@ -1,0 +1,20 @@
+{
+  "id": "chat/chat-collapsible-message",
+  "source": "coss",
+  "base": ".coss-base/chat/chat-collapsible-message.tsx",
+  "ours": "packages/ui-atoms/src/components/chat/chat-collapsible-message.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+0 -0"
+  },
+  "text": {
+    "added": 0,
+    "removed": 0,
+    "digest": "sha256:e3b0c44298fc1c14"
+  }
+}

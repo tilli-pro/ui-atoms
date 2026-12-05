@@ -1,0 +1,60 @@
+{
+  "id": "badge",
+  "source": "coss",
+  "base": ".coss-base/badge.tsx",
+  "ours": "packages/ui-atoms/src/components/badge/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 0,
+    "explained": 22,
+    "exports": 2,
+    "moved": 0,
+    "text": "+23 -19"
+  },
+  "exports": {
+    "added": ["BadgePrimitive"]
+  },
+  "types": {
+    "added": ["BadgePrimitiveProps"]
+  },
+  "slots": {
+    "badge": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": [
+          "[&_svg:not([class*='size-'])]:size-3",
+          "h-4",
+          "h-4.5",
+          "min-w-4",
+          "min-w-4.5",
+          "text-[.625rem]"
+        ],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-3.5",
+          "h-5",
+          "h-6.5",
+          "min-w-5",
+          "min-w-6.5",
+          "sm:[&_svg:not([class*='size-'])]:size-3",
+          "sm:h-4",
+          "sm:h-4.5",
+          "sm:h-5.5",
+          "sm:min-w-4",
+          "sm:min-w-4.5",
+          "sm:min-w-5.5",
+          "sm:text-[.625rem]",
+          "sm:text-sm",
+          "sm:text-xs",
+          "text-base"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 23,
+    "removed": 19,
+    "digest": "sha256:84678f182bef2bfe"
+  }
+}

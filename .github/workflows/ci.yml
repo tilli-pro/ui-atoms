@@ -53,7 +53,13 @@ jobs:
       # pull request until a full refresh (which itself needs a green pull request) lands.
       - run: pnpm fetch-coss --check --offline
       - run: pnpm fetch-shadcn --check --offline
+      # Each component's residual divergence from its pinned base, recomputed offline
+      # and compared with the committed record under scripts/base-diff/divergences/.
+      - run: pnpm base-diff --check
       - run: pnpm build
+      # design-system/ is generated from the source (and the emitted .d.ts, hence after
+      # the build) and committed; fails when it no longer matches a fresh run.
+      - run: pnpm design-system --check
       - run: pnpm typecheck
       - run: pnpm lint
       - run: pnpm test

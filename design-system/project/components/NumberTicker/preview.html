@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=224 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>NumberTicker — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var p=Object.create;var a=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var u=Object.getOwnPropertyNames;var y=Object.getPrototypeOf,d=Object.prototype.hasOwnProperty;var b=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(o){throw e=0,o}},g=(t,e)=>{for(var o in e)a(t,o,{get:e[o],enumerable:!0})},S=(t,e,o,c)=>{if(e&&typeof e=="object"||typeof e=="function")for(let r of u(e))!d.call(t,r)&&r!==o&&a(t,r,{get:()=>e[r],enumerable:!(c=l(e,r))||c.enumerable});return t};var f=(t,e,o)=>(o=t!=null?p(y(t)):{},S(e||!t||!t.__esModule?a(o,"default",{value:t,enumerable:!0}):o,t));var n=b((j,i)=>{i.exports=window.UiAtoms});var s={};g(s,{CountDown:()=>P,Default:()=>w,LargeNumber:()=>N,Percentage:()=>T,WithDecimals:()=>k,default:()=>v});var m=f(n(),1),x={title:"Components/NumberTicker",component:m.NumberTicker,parameters:{layout:"centered"},tags:["autodocs"],argTypes:{value:{control:{type:"number"}},startValue:{control:{type:"number"}},decimalPlaces:{control:{type:"number",min:0,max:6,step:1}},direction:{control:"select",options:["up","down"]}}},v=x,w={args:{value:1234,decimalPlaces:0,direction:"up"}},k={args:{value:99.99,decimalPlaces:2}},P={args:{value:0,startValue:100,direction:"down"}},N={args:{value:1e6,direction:"up"}},T={args:{value:87.5,decimalPlaces:1,direction:"up"}};window.__dsStories={"number-ticker":s};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"number-ticker","name":"Default"},{"file":"number-ticker","name":"WithDecimals"},{"file":"number-ticker","name":"CountDown"},{"file":"number-ticker","name":"LargeNumber"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

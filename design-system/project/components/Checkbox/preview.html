@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=364 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Checkbox — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var h=Object.create;var l=Object.defineProperty;var g=Object.getOwnPropertyDescriptor;var k=Object.getOwnPropertyNames;var w=Object.getPrototypeOf,S=Object.prototype.hasOwnProperty;var f=(r,e)=>()=>{try{return e||r((e={exports:{}}).exports,e),e.exports}catch(i){throw e=0,i}},D=(r,e)=>{for(var i in e)l(r,i,{get:e[i],enumerable:!0})},F=(r,e,i,y)=>{if(e&&typeof e=="object"||typeof e=="function")for(let a of k(e))!S.call(r,a)&&a!==i&&l(r,a,{get:()=>e[a],enumerable:!(y=g(e,a))||y.enumerable});return r};var d=(r,e,i)=>(i=r!=null?h(w(r)):{},F(e||!r||!r.__esModule?l(i,"default",{value:r,enumerable:!0}):i,r));var u=f((M,x)=>{x.exports=window.UiAtoms});var m=f(n=>{var v=window.React;n.Fragment=v.Fragment;n.jsx=n.jsxs=n.jsxDEV=function(r,e,i){return v.createElement(r,i===void 0?e:Object.assign({},e,{key:i}))}});var p={};D(p,{Default:()=>E,Disabled:()=>j,Indeterminate:()=>R,Interactive:()=>z,WithDescription:()=>A,default:()=>C});var o=d(u(),1);var s=function(){throw new Error("play functions do not run here")},c={},b=function(){return{}};var t=d(m(),1),I={title:"Components/Checkbox",component:o.Checkbox,parameters:{layout:"centered"},tags:["autodocs"]},C=I,E={render:()=>(0,t.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,t.jsx)(o.Checkbox,{id:"terms"}),(0,t.jsx)("label",{htmlFor:"terms",children:"Accept terms and conditions"})]})},j={render:()=>(0,t.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.75rem"},children:[(0,t.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,t.jsx)(o.Checkbox,{disabled:!0,id:"disabled-unchecked"}),(0,t.jsx)("label",{htmlFor:"disabled-unchecked",style:{color:"#888"},children:"Disabled (unchecked)"})]}),(0,t.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,t.jsx)(o.Checkbox,{defaultChecked:!0,disabled:!0,id:"disabled-checked"}),(0,t.jsx)("label",{htmlFor:"disabled-checked",style:{color:"#888"},children:"Disabled (checked)"})]})]})},A={render:()=>(0,t.jsxs)("div",{style:{display:"flex",alignItems:"flex-start",gap:"0.75rem",maxWidth:"320px"},children:[(0,t.jsx)(o.Checkbox,{id:"marketing",style:{marginTop:"2px"}}),(0,t.jsxs)("div",{children:[(0,t.jsx)("label",{htmlFor:"marketing",style:{fontSize:"0.875rem",fontWeight:500,display:"block"},children:"Marketing emails"}),(0,t.jsx)("p",{style:{fontSize:"0.75rem",color:"#666",margin:"0.25rem 0 0"},children:"Receive emails about new products, features, and more."})]})]})},R={render:()=>(0,t.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.75rem"},children:[(0,t.jsx)("p",{style:{fontSize:"0.75rem",color:"#666",margin:"0 0 0.25rem"},children:"Indeterminate state (mixed selection)"}),(0,t.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,t.jsx)(o.Checkbox,{id:"indeterminate",indeterminate:!0}),(0,t.jsx)("label",{htmlFor:"indeterminate",children:"Select all (3 of 5 selected)"})]})]})},z={render:()=>(0,t.jsx)(o.Checkbox,{"aria-label":"Accept"}),play:async({canvasElement:r})=>{let e=b(r).getByRole("checkbox",{name:"Accept"});await c.click(e),await s(e).toBeChecked(),await c.keyboard(" "),await s(e).not.toBeChecked()}};window.__dsStories={checkbox:p};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"checkbox","name":"Default"},{"file":"checkbox","name":"Disabled"},{"file":"checkbox","name":"WithDescription"},{"file":"checkbox","name":"Indeterminate"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

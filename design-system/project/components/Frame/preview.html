@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=122 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Frame — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var w=Object.create;var i=Object.defineProperty;var x=Object.getOwnPropertyDescriptor;var u=Object.getOwnPropertyNames;var j=Object.getPrototypeOf,S=Object.prototype.hasOwnProperty;var c=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(r){throw e=0,r}},b=(t,e)=>{for(var r in e)i(t,r,{get:e[r],enumerable:!0})},g=(t,e,r,d)=>{if(e&&typeof e=="object"||typeof e=="function")for(let m of u(e))!S.call(t,m)&&m!==r&&i(t,m,{get:()=>e[m],enumerable:!(d=x(e,m))||d.enumerable});return t};var s=(t,e,r)=>(r=t!=null?w(j(t)):{},g(e||!t||!t.__esModule?i(r,"default",{value:t,enumerable:!0}):r,t));var l=c((E,f)=>{f.exports=window.UiAtoms});var F=c(n=>{var y=window.React;n.Fragment=y.Fragment;n.jsx=n.jsxs=n.jsxDEV=function(t,e,r){return y.createElement(t,r===void 0?e:Object.assign({},e,{key:r}))}});var p={};b(p,{Default:()=>T,default:()=>O});var a=s(l(),1),o=s(F(),1),D={title:"Components/Frame",component:a.Frame,parameters:{layout:"centered"},tags:["autodocs"]},O=D,T={render:()=>(0,o.jsxs)(a.Frame,{style:{width:"400px"},children:[(0,o.jsxs)(a.FrameHeader,{children:[(0,o.jsx)(a.FrameTitle,{children:"Frame Title"}),(0,o.jsx)(a.FrameDescription,{children:"Frame description text."})]}),(0,o.jsx)(a.FramePanel,{children:(0,o.jsx)("p",{children:"Frame content area."})}),(0,o.jsx)(a.FrameFooter,{children:(0,o.jsx)("p",{children:"Frame footer"})})]})};window.__dsStories={frame:p};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"frame","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

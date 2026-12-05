@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=227 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Command — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var b=Object.create;var d=Object.defineProperty;var h=Object.getOwnPropertyDescriptor;var I=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,E=Object.prototype.hasOwnProperty;var C=(n,o)=>()=>{try{return o||n((o={exports:{}}).exports,o),o.exports}catch(r){throw o=0,r}},G=(n,o)=>{for(var r in o)d(n,r,{get:o[r],enumerable:!0})},L=(n,o,r,y)=>{if(o&&typeof o=="object"||typeof o=="function")for(let a of I(o))!E.call(n,a)&&a!==r&&d(n,a,{get:()=>o[a],enumerable:!(y=h(o,a))||y.enumerable});return n};var i=(n,o,r)=>(r=n!=null?b(g(n)):{},L(o||!n||!n.__esModule?d(r,"default",{value:n,enumerable:!0}):r,n));var f=C((O,l)=>{l.exports=window.UiAtoms});var c=C(m=>{var S=window.React;m.Fragment=S.Fragment;m.jsx=m.jsxs=m.jsxDEV=function(n,o,r){return S.createElement(n,r===void 0?o:Object.assign({},o,{key:r}))}});var u={};G(u,{Default:()=>j,Interactive:()=>D,default:()=>T});var e=i(f(),1);var p=function(){throw new Error("play functions do not run here")},x={},v=function(){return{}},w=function(){},s={};var t=i(c(),1),R={title:"Components/Command",component:e.Command,parameters:{layout:"centered"},tags:["autodocs"]},T=R,j={render:()=>(0,t.jsx)("div",{style:{width:"350px",border:"1px solid var(--border)",borderRadius:"0.5rem"},children:(0,t.jsxs)(e.Command,{children:[(0,t.jsx)(e.CommandInput,{placeholder:"Type a command..."}),(0,t.jsx)(e.CommandEmpty,{children:"No results found."}),(0,t.jsxs)(e.CommandList,{children:[(0,t.jsxs)(e.CommandGroup,{children:[(0,t.jsx)(e.CommandGroupLabel,{children:"Actions"}),(0,t.jsx)(e.CommandItem,{children:"Search"}),(0,t.jsx)(e.CommandItem,{children:"Settings"}),(0,t.jsx)(e.CommandItem,{children:"Profile"})]}),(0,t.jsx)(e.CommandSeparator,{}),(0,t.jsxs)(e.CommandGroup,{children:[(0,t.jsx)(e.CommandGroupLabel,{children:"Help"}),(0,t.jsx)(e.CommandItem,{children:"Documentation"}),(0,t.jsx)(e.CommandItem,{children:"Support"})]})]})]})})},B=["Search","Settings","Profile"],D={render:()=>(0,t.jsx)("div",{style:{width:"350px",border:"1px solid var(--border)",borderRadius:"0.5rem"},children:(0,t.jsxs)(e.Command,{items:B,children:[(0,t.jsx)(e.CommandInput,{placeholder:"Type a command..."}),(0,t.jsx)(e.CommandEmpty,{children:"No results found."}),(0,t.jsx)(e.CommandList,{children:n=>(0,t.jsx)(e.CommandItem,{children:n},n)})]})}),play:async({canvasElement:n})=>{let o=v(n).getByPlaceholderText("Type a command...");await x.type(o,"Set"),await w(async()=>p(await s.findByRole("option",{name:"Settings"})).toBeVisible()),await p(s.queryByRole("option",{name:"Search"})).not.toBeInTheDocument()}};window.__dsStories={command:u};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"command","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

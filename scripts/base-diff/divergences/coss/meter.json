@@ -1,0 +1,31 @@
+{
+  "id": "meter",
+  "source": "coss",
+  "base": ".coss-base/meter.tsx",
+  "ours": "packages/ui-atoms/src/components/meter/index.tsx",
+  "disposition": "keep-ours",
+  "shape": "house",
+  "summary": {
+    "unexplained": 2,
+    "explained": 0,
+    "exports": 1,
+    "moved": 0,
+    "text": "+3 -10"
+  },
+  "exports": {
+    "removed": ["MeterPrimitive"]
+  },
+  "slots": {
+    "meter-label": {
+      "removed": ["text-foreground"]
+    },
+    "meter-value": {
+      "removed": ["text-foreground"]
+    }
+  },
+  "text": {
+    "added": 3,
+    "removed": 10,
+    "digest": "sha256:167dc3481011d41e"
+  }
+}

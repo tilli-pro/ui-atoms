@@ -1,0 +1,73 @@
+{
+  "id": "number-field",
+  "source": "coss",
+  "base": ".coss-base/number-field.tsx",
+  "ours": "packages/ui-atoms/src/components/number-field/index.tsx",
+  "disposition": "measure-first",
+  "shape": "house",
+  "summary": {
+    "unexplained": 36,
+    "explained": 0,
+    "exports": 3,
+    "moved": 0,
+    "text": "+3 -6"
+  },
+  "exports": {
+    "removed": ["CursorGrowIcon", "NumberFieldContext", "NumberFieldPrimitive"]
+  },
+  "slots": {
+    "number-field-group": {
+      "added": [
+        "[&:is([data-disabled],:focus-within,[aria-invalid])]:shadow-none",
+        "[&_svg:not([class*='size-'])]:size-4",
+        "bg-clip-padding",
+        "dark:not-data-disabled:not-focus-within:not-aria-invalid:before:shadow-[0_-1px_--theme(--color-white/8%)]",
+        "dark:not-in-data-[slot=group]:bg-clip-border",
+        "focus-within:has-aria-invalid:ring-destructive/48",
+        "shadow-xs",
+        "text-sm"
+      ],
+      "removed": [
+        "[&_svg:not([class*='size-'])]:size-4.5",
+        "[[data-disabled],:focus-within,[aria-invalid]]:shadow-none",
+        "dark:not-data-disabled:not-focus-within:not-aria-invalid:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+        "focus-within:has-aria-invalid:ring-destructive/16",
+        "not-dark:bg-clip-padding",
+        "shadow-xs/5",
+        "sm:[&_svg:not([class*='size-'])]:size-4",
+        "sm:text-sm",
+        "text-base",
+        "text-foreground"
+      ]
+    },
+    "number-field-input": {
+      "added": [
+        "flex-1",
+        "in-data-[size=lg]:py-[calc(--spacing(2)-1px)]",
+        "in-data-[size=sm]:py-[calc(--spacing(1)-1px)]",
+        "py-[calc(--spacing(1.5)-1px)]"
+      ],
+      "removed": [
+        "grow",
+        "h-8.5",
+        "in-data-[size=lg]:h-9.5",
+        "in-data-[size=lg]:leading-9.5",
+        "in-data-[size=sm]:h-7.5",
+        "in-data-[size=sm]:leading-7.5",
+        "leading-8.5",
+        "sm:h-7.5",
+        "sm:in-data-[size=lg]:h-8.5",
+        "sm:in-data-[size=lg]:leading-8.5",
+        "sm:in-data-[size=sm]:h-6.5",
+        "sm:in-data-[size=sm]:leading-8.5",
+        "sm:leading-7.5",
+        "text-foreground"
+      ]
+    }
+  },
+  "text": {
+    "added": 3,
+    "removed": 6,
+    "digest": "sha256:eb88067ccc7a71ce"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "drawer",
+  "source": "coss",
+  "base": ".coss-base/drawer.tsx",
+  "ours": "packages/ui-atoms/src/components/drawer/index.tsx",
+  "disposition": "adopt",
+  "reapply": ["DRW-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 80,
+    "moved": 1,
+    "text": "+642 -319"
+  },
+  "exports": {
+    "added": [
+      "DrawerBackdropPrimitive",
+      "DrawerBarPrimitive",
+      "DrawerDescriptionPrimitive",
+      "DrawerFooterPrimitive",
+      "DrawerHeaderPrimitive",
+      "DrawerMenuCheckboxItemPrimitive",
+      "DrawerMenuGroupLabelPrimitive",
+      "DrawerMenuGroupPrimitive",
+      "DrawerMenuItemPrimitive",
+      "DrawerMenuPrimitive",
+      "DrawerMenuRadioGroupPrimitive",
+      "DrawerMenuRadioItemPrimitive",
+      "DrawerMenuSeparatorPrimitive",
+      "DrawerPanelPrimitive",
+      "DrawerPopupPrimitive",
+      "DrawerSwipeAreaPrimitive",
+      "DrawerTitlePrimitive",
+      "DrawerViewportPrimitive",
+      "drawerBackdropVariants",
+      "drawerBarVariants",
+      "drawerDescriptionVariants",
+      "drawerFooterVariants",
+      "drawerHeaderVariants",
+      "drawerMenuCheckboxItemVariants",
+      "drawerMenuGroupLabelVariants",
+      "drawerMenuGroupVariants",
+      "drawerMenuItemVariants",
+      "drawerMenuRadioGroupVariants",
+      "drawerMenuRadioItemVariants",
+      "drawerMenuSeparatorVariants",
+      "drawerMenuTriggerVariants",
+      "drawerMenuVariants",
+      "drawerPanelVariants",
+      "drawerPopupVariants",
+      "drawerSwipeAreaVariants",
+      "drawerTitleVariants",
+      "drawerViewportVariants"
+    ],
+    "removed": ["DrawerPrimitive"]
+  },
+  "types": {
+    "added": [
+      "DrawerBackdropPrimitiveProps",
+      "DrawerBackdropProps",
+      "DrawerBarPrimitiveProps",
+      "DrawerBarProps",
+      "DrawerCloseProps",
+      "DrawerDescriptionPrimitiveProps",
+      "DrawerDescriptionProps",
+      "DrawerFooterPrimitiveProps",
+      "DrawerFooterProps",
+      "DrawerHeaderPrimitiveProps",
+      "DrawerHeaderProps",
+      "DrawerMenuCheckboxItemPrimitiveProps",
+      "DrawerMenuCheckboxItemProps",
+      "DrawerMenuGroupLabelPrimitiveProps",
+      "DrawerMenuGroupLabelProps",
+      "DrawerMenuGroupPrimitiveProps",
+      "DrawerMenuGroupProps",
+      "DrawerMenuItemPrimitiveProps",
+      "DrawerMenuItemProps",
+      "DrawerMenuPrimitiveProps",
+      "DrawerMenuProps",
+      "DrawerMenuRadioGroupPrimitiveProps",
+      "DrawerMenuRadioGroupProps",
+      "DrawerMenuRadioItemPrimitiveProps",
+      "DrawerMenuRadioItemProps",
+      "DrawerMenuSeparatorPrimitiveProps",
+      "DrawerMenuSeparatorProps",
+      "DrawerMenuTriggerProps",
+      "DrawerPanelPrimitiveProps",
+      "DrawerPanelProps",
+      "DrawerPopupPrimitiveProps",
+      "DrawerPopupProps",
+      "DrawerPosition",
+      "DrawerProps",
+      "DrawerSwipeAreaPrimitiveProps",
+      "DrawerSwipeAreaProps",
+      "DrawerTitlePrimitiveProps",
+      "DrawerTitleProps",
+      "DrawerTriggerProps",
+      "DrawerVariant",
+      "DrawerViewportPrimitiveProps",
+      "DrawerViewportProps"
+    ]
+  },
+  "moved": {
+    "@DrawerPanel > ScrollArea": "@DrawerPanelPrimitive > ScrollArea"
+  },
+  "slots": {
+    "drawer-bar": {
+      "variants": {
+        "position=bottom": {
+          "added": ["before:h-1", "before:w-12", "inset-x-0"]
+        },
+        "position=left": {
+          "added": ["before:h-12", "before:w-1", "inset-y-0"]
+        },
+        "position=right": {
+          "added": ["before:h-12", "before:w-1", "inset-y-0"]
+        },
+        "position=top": {
+          "added": ["before:h-1", "before:w-12", "inset-x-0"]
+        }
+      }
+    },
+    "drawer-popup": {
+      "variants": {
+        "position=bottom": {
+          "added": [
+            "[--height:max(0px,calc(var(--drawer-frontmost-height,var(--drawer-height))))]",
+            "data-nested-drawer-open:h-(--height)",
+            "h-(--drawer-height,auto)"
+          ]
+        },
+        "position=bottom,variant=default": {
+          "added": ["rounded-t-2xl"]
+        },
+        "position=left,variant=default": {
+          "added": [
+            "**:data-[slot=drawer-footer]:rounded-ee-[calc(var(--radius-2xl)-1px)]",
+            "rounded-e-2xl"
+          ]
+        },
+        "position=right,variant=default": {
+          "added": [
+            "**:data-[slot=drawer-footer]:rounded-es-[calc(var(--radius-2xl)-1px)]",
+            "rounded-s-2xl"
+          ]
+        },
+        "position=top": {
+          "added": [
+            "[--height:max(0px,calc(var(--drawer-frontmost-height,var(--drawer-height))))]",
+            "data-nested-drawer-open:h-(--height)",
+            "h-(--drawer-height,auto)"
+          ]
+        },
+        "position=top,variant=default": {
+          "added": [
+            "**:data-[slot=drawer-footer]:rounded-b-[calc(var(--radius-2xl)-1px)]",
+            "rounded-b-2xl"
+          ]
+        }
+      }
+    }
+  },
+  "text": {
+    "added": 642,
+    "removed": 319,
+    "digest": "sha256:e120ba001e0d11df"
+  }
+}

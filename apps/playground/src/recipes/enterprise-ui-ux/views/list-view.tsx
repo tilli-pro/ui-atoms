@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Radio } from "@base-ui/react/radio";
 import { Badge } from "@tilli.dev/ui-atoms/badge";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import { Checkbox } from "@tilli.dev/ui-atoms/checkbox";
@@ -20,7 +21,11 @@ import {
   MenuPopup,
   MenuTrigger,
 } from "@tilli.dev/ui-atoms/menu";
-import { SegmentedControl } from "@tilli.dev/ui-atoms/segmented-control";
+import { RadioGroupPrimitive } from "@tilli.dev/ui-atoms/radio-group";
+import {
+  SegmentedControl,
+  SegmentedControlItem,
+} from "@tilli.dev/ui-atoms/segmented-control";
 import {
   Select,
   SelectItem,
@@ -231,20 +236,29 @@ function ListViewInner<R extends Row>({
 
       {spec.segments?.length ? (
         <SegmentedControl
-          onChange={(value) => {
-            setSegmentKey(value);
-            setChipKey("all");
-            setChosen({});
-            setSelected(new Set());
-            setSort(null);
-            resetPage();
-          }}
-          options={spec.segments.map((s) => ({
-            label: t(s.label),
-            value: s.key,
-          }))}
-          value={segmentKey}
-        />
+          render={
+            <RadioGroupPrimitive
+              onValueChange={(value) => {
+                setSegmentKey(String(value));
+                setChipKey("all");
+                setChosen({});
+                setSelected(new Set());
+                setSort(null);
+                resetPage();
+              }}
+              value={segmentKey}
+            />
+          }
+        >
+          {spec.segments.map((s) => (
+            <SegmentedControlItem
+              key={s.key}
+              render={<Radio.Root value={s.key} />}
+            >
+              {t(s.label)}
+            </SegmentedControlItem>
+          ))}
+        </SegmentedControl>
       ) : null}
 
       {placeholders.map((id) => (

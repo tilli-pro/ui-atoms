@@ -1,0 +1,28 @@
+{
+  "id": "spinner",
+  "source": "coss",
+  "base": ".coss-base/spinner.tsx",
+  "ours": "packages/ui-atoms/src/components/spinner/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 1,
+    "explained": 0,
+    "exports": 1,
+    "moved": 0,
+    "text": "+4 -5"
+  },
+  "types": {
+    "added": ["SpinnerProps"]
+  },
+  "slots": {
+    "@Spinner > Loader2Icon": {
+      "added": ["size-4"]
+    }
+  },
+  "text": {
+    "added": 4,
+    "removed": 5,
+    "digest": "sha256:87c24be49cd12c30"
+  }
+}

@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=171 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>OTPField — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var x=Object.create;var n=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var b=Object.getOwnPropertyNames;var v=Object.getPrototypeOf,P=Object.prototype.hasOwnProperty;var p=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(i){throw e=0,i}},S=(t,e)=>{for(var i in e)n(t,i,{get:e[i],enumerable:!0})},T=(t,e,i,y)=>{if(e&&typeof e=="object"||typeof e=="function")for(let a of b(e))!P.call(t,a)&&a!==i&&n(t,a,{get:()=>e[a],enumerable:!(y=u(e,a))||y.enumerable});return t};var s=(t,e,i)=>(i=t!=null?x(v(t)):{},T(e||!t||!t.__esModule?n(i,"default",{value:t,enumerable:!0}):i,t));var c=p((E,F)=>{F.exports=window.UiAtoms});var O=p((L,g)=>{g.exports=window.UiAtoms});var m=p(d=>{var w=window.React;d.Fragment=w.Fragment;d.jsx=d.jsxs=d.jsxDEV=function(t,e,i){return w.createElement(t,i===void 0?e:Object.assign({},e,{key:i}))}});var f={};S(f,{Default:()=>A,default:()=>h});var l=s(c(),1),r=s(O(),1),o=s(m(),1),j={title:"Components/OTPField",component:r.OTPField,parameters:{layout:"centered"},tags:["autodocs"]},h=j,A={render:()=>(0,o.jsxs)(l.Field,{style:{gap:"0.5rem"},children:[(0,o.jsx)(l.FieldLabel,{children:"Verification code"}),(0,o.jsxs)(r.OTPField,{length:6,children:[(0,o.jsxs)("div",{style:{display:"flex",gap:"0.5rem"},children:[(0,o.jsx)(r.OTPFieldInput,{}),(0,o.jsx)(r.OTPFieldInput,{}),(0,o.jsx)(r.OTPFieldInput,{})]}),(0,o.jsx)(r.OTPFieldSeparator,{}),(0,o.jsxs)("div",{style:{display:"flex",gap:"0.5rem"},children:[(0,o.jsx)(r.OTPFieldInput,{}),(0,o.jsx)(r.OTPFieldInput,{}),(0,o.jsx)(r.OTPFieldInput,{})]})]})]}),args:{length:6}};window.__dsStories={"otp-field":f};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"otp-field","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

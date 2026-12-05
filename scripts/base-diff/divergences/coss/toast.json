@@ -1,0 +1,42 @@
+{
+  "id": "toast",
+  "source": "coss",
+  "base": ".coss-base/toast.tsx",
+  "ours": "packages/ui-atoms/src/components/toast/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["TST-4"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 11,
+    "moved": 2,
+    "text": "+164 -147"
+  },
+  "exports": {
+    "added": [
+      "anchoredToastContentVariants",
+      "anchoredToastPositionerVariants",
+      "anchoredToastRootVariants",
+      "toastContentVariants",
+      "toastDescriptionVariants",
+      "toastIconVariants",
+      "toastRootVariants",
+      "toastTitleVariants",
+      "toastViewportVariants"
+    ],
+    "removed": ["ToastPrimitive"]
+  },
+  "types": {
+    "added": ["ToastData"]
+  },
+  "moved": {
+    "toast-popup > div": "@ToastBody > div",
+    "toast-viewport > div": "@ToastBody > div"
+  },
+  "text": {
+    "added": 164,
+    "removed": 147,
+    "digest": "sha256:148734d503cbdde0"
+  }
+}

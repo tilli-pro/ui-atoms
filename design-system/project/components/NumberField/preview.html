@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=407 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>NumberField — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var c=Object.create;var n=Object.defineProperty;var F=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var N=Object.getPrototypeOf,g=Object.prototype.hasOwnProperty;var s=(l,i)=>()=>{try{return i||l((i={exports:{}}).exports,i),i.exports}catch(r){throw i=0,r}},v=(l,i)=>{for(var r in i)n(l,r,{get:i[r],enumerable:!0})},S=(l,i,r,b)=>{if(i&&typeof i=="object"||typeof i=="function")for(let d of x(i))!g.call(l,d)&&d!==r&&n(l,d,{get:()=>i[d],enumerable:!(b=F(i,d))||b.enumerable});return l};var a=(l,i,r)=>(r=l!=null?c(N(l)):{},S(i||!l||!l.__esModule?n(r,"default",{value:l,enumerable:!0}):r,l));var p=s((W,f)=>{f.exports=window.UiAtoms});var m=s(o=>{var y=window.React;o.Fragment=y.Fragment;o.jsx=o.jsxs=o.jsxDEV=function(l,i,r){return y.createElement(l,r===void 0?i:Object.assign({},i,{key:r}))}});var u={};v(u,{Default:()=>D,Disabled:()=>j,WithMinMax:()=>G,default:()=>w});var t=a(p(),1),e=a(m(),1),h={title:"Components/NumberField",component:t.NumberField,parameters:{layout:"centered"},tags:["autodocs"]},w=h,D={render:()=>(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:"number-field-default",style:{display:"block",fontSize:"0.8rem",fontWeight:500},children:"Quantity"}),(0,e.jsx)(t.NumberField,{defaultValue:5,id:"number-field-default",children:(0,e.jsxs)(t.NumberFieldGroup,{children:[(0,e.jsx)(t.NumberFieldDecrement,{}),(0,e.jsx)(t.NumberFieldInput,{}),(0,e.jsx)(t.NumberFieldIncrement,{})]})})]})},j={render:()=>(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:"number-field-disabled",style:{display:"block",fontSize:"0.8rem",fontWeight:500},children:"Quantity"}),(0,e.jsx)(t.NumberField,{defaultValue:3,disabled:!0,id:"number-field-disabled",children:(0,e.jsxs)(t.NumberFieldGroup,{children:[(0,e.jsx)(t.NumberFieldDecrement,{}),(0,e.jsx)(t.NumberFieldInput,{}),(0,e.jsx)(t.NumberFieldIncrement,{})]})})]})},G={render:()=>(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"1rem",width:"280px"},children:[(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.375rem"},children:[(0,e.jsx)("label",{htmlFor:"number-field-quantity",style:{fontSize:"0.8rem",fontWeight:500},children:"Quantity (1–10)"}),(0,e.jsx)(t.NumberField,{defaultValue:1,id:"number-field-quantity",max:10,min:1,children:(0,e.jsxs)(t.NumberFieldGroup,{children:[(0,e.jsx)(t.NumberFieldDecrement,{}),(0,e.jsx)(t.NumberFieldInput,{}),(0,e.jsx)(t.NumberFieldIncrement,{})]})})]}),(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.375rem"},children:[(0,e.jsx)("label",{htmlFor:"number-field-rating",style:{fontSize:"0.8rem",fontWeight:500},children:"Rating (0–5, step 0.5)"}),(0,e.jsx)(t.NumberField,{defaultValue:3,id:"number-field-rating",max:5,min:0,step:.5,children:(0,e.jsxs)(t.NumberFieldGroup,{children:[(0,e.jsx)(t.NumberFieldDecrement,{}),(0,e.jsx)(t.NumberFieldInput,{}),(0,e.jsx)(t.NumberFieldIncrement,{})]})})]})]})};window.__dsStories={"number-field":u};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"number-field","name":"Default"},{"file":"number-field","name":"Disabled"},{"file":"number-field","name":"WithMinMax"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

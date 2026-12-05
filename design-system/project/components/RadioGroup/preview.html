@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=407 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>RadioGroup — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var g=Object.create;var n=Object.defineProperty;var w=Object.getOwnPropertyDescriptor;var h=Object.getOwnPropertyNames;var F=Object.getPrototypeOf,R=Object.prototype.hasOwnProperty;var u=(t,a)=>()=>{try{return a||t((a={exports:{}}).exports,a),a.exports}catch(l){throw a=0,l}},S=(t,a)=>{for(var l in a)n(t,l,{get:a[l],enumerable:!0})},k=(t,a,l,y)=>{if(a&&typeof a=="object"||typeof a=="function")for(let o of h(a))!R.call(t,o)&&o!==l&&n(t,o,{get:()=>a[o],enumerable:!(y=w(a,o))||y.enumerable});return t};var d=(t,a,l)=>(l=t!=null?g(F(t)):{},k(a||!t||!t.__esModule?n(l,"default",{value:t,enumerable:!0}):l,t));var f=u((M,v)=>{v.exports=window.UiAtoms});var m=u(i=>{var x=window.React;i.Fragment=x.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(t,a,l){return x.createElement(t,l===void 0?a:Object.assign({},a,{key:l}))}});var c={};S(c,{Default:()=>G,Disabled:()=>B,Horizontal:()=>D,Interactive:()=>O,default:()=>E});var r=d(f(),1);var p=function(){throw new Error("play functions do not run here")},s={},b=function(){return{}};var e=d(m(),1),I={title:"Components/RadioGroup",component:r.RadioGroup,parameters:{layout:"centered"},tags:["autodocs"]},E=I,G={render:()=>(0,e.jsx)(r.RadioGroup,{defaultValue:"option1",children:(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.5rem"},children:[(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-option1",value:"option1"}),(0,e.jsx)("label",{htmlFor:"radio-option1",children:"Option 1"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-option2",value:"option2"}),(0,e.jsx)("label",{htmlFor:"radio-option2",children:"Option 2"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-option3",value:"option3"}),(0,e.jsx)("label",{htmlFor:"radio-option3",children:"Option 3"})]})]})})},B={render:()=>(0,e.jsx)(r.RadioGroup,{defaultValue:"plan1",disabled:!0,children:(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.5rem"},children:[(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-plan1",value:"plan1"}),(0,e.jsx)("label",{htmlFor:"radio-plan1",style:{color:"#888"},children:"Free plan (selected)"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-plan2",value:"plan2"}),(0,e.jsx)("label",{htmlFor:"radio-plan2",style:{color:"#888"},children:"Pro plan (disabled)"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-plan3",value:"plan3"}),(0,e.jsx)("label",{htmlFor:"radio-plan3",style:{color:"#888"},children:"Enterprise plan (disabled)"})]})]})})},D={render:()=>(0,e.jsx)(r.RadioGroup,{defaultValue:"card",children:(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"row",gap:"1.5rem"},children:[(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-card",value:"card"}),(0,e.jsx)("label",{htmlFor:"radio-card",children:"Card"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-paypal",value:"paypal"}),(0,e.jsx)("label",{htmlFor:"radio-paypal",children:"PayPal"})]}),(0,e.jsxs)("div",{style:{display:"flex",alignItems:"center",gap:"0.5rem"},children:[(0,e.jsx)(r.Radio,{id:"radio-bank",value:"bank"}),(0,e.jsx)("label",{htmlFor:"radio-bank",children:"Bank transfer"})]})]})})},O={render:()=>(0,e.jsxs)(r.RadioGroup,{"aria-label":"Size",children:[(0,e.jsx)(r.Radio,{"aria-label":"S",value:"s"}),(0,e.jsx)(r.Radio,{"aria-label":"M",value:"m"})]}),play:async({canvasElement:t})=>{let a=b(t);await s.click(a.getByRole("radio",{name:"M"})),await p(a.getByRole("radio",{name:"M"})).toBeChecked(),await s.keyboard("{ArrowUp}"),await p(a.getByRole("radio",{name:"S"})).toBeChecked()}};window.__dsStories={"radio-group":c};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"radio-group","name":"Default"},{"file":"radio-group","name":"Disabled"},{"file":"radio-group","name":"Horizontal"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=122 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Toolbar — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var c=Object.create;var s=Object.defineProperty;var y=Object.getOwnPropertyDescriptor;var w=Object.getOwnPropertyNames;var S=Object.getPrototypeOf,j=Object.prototype.hasOwnProperty;var T=(t,o)=>()=>{try{return o||t((o={exports:{}}).exports,o),o.exports}catch(r){throw o=0,r}},x=(t,o)=>{for(var r in o)s(t,r,{get:o[r],enumerable:!0})},g=(t,o,r,m)=>{if(o&&typeof o=="object"||typeof o=="function")for(let n of w(o))!j.call(t,n)&&n!==r&&s(t,n,{get:()=>o[n],enumerable:!(m=y(o,n))||m.enumerable});return t};var b=(t,o,r)=>(r=t!=null?c(S(t)):{},g(o||!t||!t.__esModule?s(r,"default",{value:t,enumerable:!0}):r,t));var d=T((O,u)=>{u.exports=window.UiAtoms});var i=T(l=>{var f=window.React;l.Fragment=f.Fragment;l.jsx=l.jsxs=l.jsxDEV=function(t,o,r){return f.createElement(t,r===void 0?o:Object.assign({},o,{key:r}))}});var p={};x(p,{Default:()=>G,default:()=>B});var e=b(d(),1),a=b(i(),1),k={title:"Components/Toolbar",component:e.Toolbar,parameters:{layout:"centered"},tags:["autodocs"]},B=k,G={render:()=>(0,a.jsxs)(e.Toolbar,{children:[(0,a.jsxs)(e.ToolbarGroup,{children:[(0,a.jsx)(e.ToolbarButton,{children:"Bold"}),(0,a.jsx)(e.ToolbarButton,{children:"Italic"})]}),(0,a.jsx)(e.ToolbarSeparator,{}),(0,a.jsx)(e.ToolbarGroup,{children:(0,a.jsx)(e.ToolbarLink,{href:"#",children:"Link"})})]})};window.__dsStories={toolbar:p};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"toolbar","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

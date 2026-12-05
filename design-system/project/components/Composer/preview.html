@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=254 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Composer — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var B=Object.create;var u=Object.defineProperty;var D=Object.getOwnPropertyDescriptor;var I=Object.getOwnPropertyNames;var R=Object.getPrototypeOf,T=Object.prototype.hasOwnProperty;var c=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(s){throw e=0,s}},j=(t,e)=>{for(var s in e)u(t,s,{get:e[s],enumerable:!0})},E=(t,e,s,n)=>{if(e&&typeof e=="object"||typeof e=="function")for(let a of I(e))!T.call(t,a)&&a!==s&&u(t,a,{get:()=>e[a],enumerable:!(n=D(e,a))||n.enumerable});return t};var p=(t,e,s)=>(s=t!=null?B(R(t)):{},E(e||!t||!t.__esModule?u(s,"default",{value:t,enumerable:!0}):s,t));var C=c((G,x)=>{x.exports=window.React});var v=c((U,w)=>{w.exports=window.UiAtoms});var h=c((W,b)=>{b.exports=window.UiAtoms});var d=c(m=>{var k=window.React;m.Fragment=k.Fragment;m.jsx=m.jsxs=m.jsxDEV=function(t,e,s){return k.createElement(t,s===void 0?e:Object.assign({},e,{key:s}))}});var y={};j(y,{Adaptive:()=>F,Default:()=>z,WithSuggestions:()=>L,default:()=>N});var f=p(C(),1),A=p(v(),1),o=p(h(),1);var l=function(){throw new Error("play functions do not run here")};var S=function(){return{}};var r=p(d(),1),M={title:"Components/Composer",component:o.Composer,parameters:{layout:"centered"},tags:["autodocs"]},N=M,O=[{character:"@",items:[{id:"alex",label:"Alex Morgan"},{id:"sam",label:"Sam Rivera"},{id:"design",label:"Design team"}]},{character:"/",items:[{id:"summarize",label:"Summarize",type:"action"},{id:"rewrite",label:"Rewrite",type:"action"}]}];function g({layout:t,withSuggestions:e=!1}){let[s,n]=(0,f.useState)([]),[a,V]=(0,f.useState)("");return(0,r.jsxs)("div",{className:"flex w-96 max-w-full flex-col gap-3",children:[(0,r.jsxs)(o.Composer,{...t?{layout:t}:{},...e?{triggers:O}:{},onSubmit:i=>{V(`Sent: ${(0,o.getComposerText)(i)}`),n([])},onValueChange:n,value:s,children:[(0,r.jsx)(o.ComposerInput,{"aria-label":"Message",placeholder:"Write a message…"}),e&&(0,r.jsx)(o.ComposerPopup,{children:(0,r.jsx)(o.ComposerList,{children:i=>(0,r.jsx)(o.ComposerItem,{value:i,children:(0,r.jsx)("span",{className:"truncate",children:i.label})},i.id)})}),(0,r.jsx)(o.ComposerActions,{children:(0,r.jsx)(o.ComposerActionGroup,{align:"end",children:(0,r.jsx)(o.ComposerSubmit,{render:(0,r.jsx)(A.Button,{size:"sm",children:"Send"})})})})]}),(0,r.jsx)("p",{className:"min-h-5 text-muted-foreground text-sm",role:"status",children:a})]})}var z={render:()=>(0,r.jsx)(g,{}),play:async({canvasElement:t})=>{let e=S(t);await l(e.getByLabelText("Message")).toBeInTheDocument(),await l(e.getByRole("button",{name:"Send"})).toBeDisabled()}},F={parameters:{docs:{description:{story:'`layout="adaptive"` keeps the actions beside a short draft and moves them below once the text wraps.'}}},render:()=>(0,r.jsx)(g,{layout:"adaptive"})},L={parameters:{docs:{description:{story:"`triggers` maps a character to a list of items. Type `@` for people and teams or `/` for actions; picking one inserts a token. Pressing the submit button keeps focus in the input, including on iOS Safari."}}},render:()=>(0,r.jsx)(g,{withSuggestions:!0})};window.__dsStories={composer:y};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"composer","name":"Adaptive"},{"file":"composer","name":"WithSuggestions"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

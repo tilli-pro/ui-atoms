@@ -1,0 +1,23 @@
+{
+  "id": "scroll-area",
+  "source": "coss",
+  "base": ".coss-base/scroll-area.tsx",
+  "ours": "packages/ui-atoms/src/components/scroll-area/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 1,
+    "moved": 0,
+    "text": "+9 -7"
+  },
+  "types": {
+    "added": ["ScrollAreaProps"]
+  },
+  "text": {
+    "added": 9,
+    "removed": 7,
+    "digest": "sha256:68743297c695fce4"
+  }
+}

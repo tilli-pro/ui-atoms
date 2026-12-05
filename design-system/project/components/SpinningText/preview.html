@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=280 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>SpinningText — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var l=Object.create;var n=Object.defineProperty;var g=Object.getOwnPropertyDescriptor;var S=Object.getOwnPropertyNames;var w=Object.getPrototypeOf,j=Object.prototype.hasOwnProperty;var m=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(s){throw e=0,s}},v=(t,e)=>{for(var s in e)n(t,s,{get:e[s],enumerable:!0})},h=(t,e,s,y)=>{if(e&&typeof e=="object"||typeof e=="function")for(let r of S(e))!j.call(t,r)&&r!==s&&n(t,r,{get:()=>e[r],enumerable:!(y=g(e,r))||y.enumerable});return t};var a=(t,e,s)=>(s=t!=null?l(w(t)):{},h(e||!t||!t.__esModule?n(s,"default",{value:t,enumerable:!0}):s,t));var u=m((N,d)=>{d.exports=window.UiAtoms});var i=m(o=>{var f=window.React;o.Fragment=f.Fragment;o.jsx=o.jsxs=o.jsxDEV=function(t,e,s){return f.createElement(t,s===void 0?e:Object.assign({},e,{key:s}))}});var c={};v(c,{Default:()=>O,LargeRadius:()=>E,Reverse:()=>T,Slow:()=>D,Styled:()=>F,default:()=>R});var x=a(u(),1),p=a(i(),1),b={title:"Components/SpinningText",component:x.SpinningText,parameters:{layout:"centered"},tags:["autodocs"],decorators:[t=>(0,p.jsx)("div",{className:"flex size-48 items-center justify-center",children:(0,p.jsx)(t,{})})]},R=b,O={args:{children:"secure payments • fast payouts • "}},T={args:{children:"secure payments • fast payouts • ",reverse:!0}},D={args:{children:"secure payments • fast payouts • ",duration:30}},E={args:{children:"secure payments • fast payouts • always on • ",radius:8}},F={args:{children:"new • new • new • new • new • ",className:"font-medium text-primary text-xs uppercase",radius:4}};window.__dsStories={"spinning-text":c};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"spinning-text","name":"Default"},{"file":"spinning-text","name":"Reverse"},{"file":"spinning-text","name":"Slow"},{"file":"spinning-text","name":"LargeRadius"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

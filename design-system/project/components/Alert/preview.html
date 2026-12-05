@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=420 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Alert — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var h=Object.create;var l=Object.defineProperty;var x=Object.getOwnPropertyDescriptor;var v=Object.getOwnPropertyNames;var S=Object.getPrototypeOf,D=Object.prototype.hasOwnProperty;var c=(e,t)=>()=>{try{return t||e((t={exports:{}}).exports,t),t.exports}catch(s){throw t=0,s}},T=(e,t)=>{for(var s in t)l(e,s,{get:t[s],enumerable:!0})},b=(e,t,s,m)=>{if(t&&typeof t=="object"||typeof t=="function")for(let n of v(t))!D.call(e,n)&&n!==s&&l(e,n,{get:()=>t[n],enumerable:!(m=x(t,n))||m.enumerable});return e};var a=(e,t,s)=>(s=e!=null?h(S(e)):{},b(t||!e||!e.__esModule?l(s,"default",{value:e,enumerable:!0}):s,e));var f=c((z,A)=>{A.exports=window.UiAtoms});var g=c((F,y)=>{y.exports=window.UiAtoms});var p=c(i=>{var w=window.React;i.Fragment=w.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(e,t,s){return w.createElement(e,s===void 0?t:Object.assign({},t,{key:s}))}});var d={};T(d,{AllVariants:()=>C,Default:()=>k,LongContent:()=>R,WithAction:()=>O,default:()=>E});var r=a(f(),1),u=a(g(),1),o=a(p(),1),j=["default","info","success","warning","error"],B={title:"Components/Alert",component:r.Alert,parameters:{layout:"centered"},tags:["autodocs"],argTypes:{variant:{control:"select",options:["default","info","success","warning","error"]}}},E=B,k={render:()=>(0,o.jsxs)(r.Alert,{children:[(0,o.jsx)(r.AlertTitle,{children:"Default Alert"}),(0,o.jsx)(r.AlertDescription,{children:"This is a default alert message."})]})},C={render:()=>(0,o.jsx)("div",{style:{display:"flex",flexDirection:"column",gap:"1rem",width:"400px"},children:j.map(e=>(0,o.jsxs)(r.Alert,{variant:e,children:[(0,o.jsx)(r.AlertTitle,{children:e}),(0,o.jsxs)(r.AlertDescription,{children:["This is a ",e," alert message."]})]},e))})},O={render:()=>(0,o.jsxs)(r.Alert,{style:{width:"400px"},variant:"warning",children:[(0,o.jsx)(r.AlertTitle,{children:"Session Expiring Soon"}),(0,o.jsx)(r.AlertDescription,{children:"Your session will expire in 5 minutes. Save your work to avoid losing changes."}),(0,o.jsxs)(r.AlertAction,{children:[(0,o.jsx)(u.Button,{size:"sm",variant:"outline",children:"Extend Session"}),(0,o.jsx)(u.Button,{size:"sm",variant:"ghost",children:"Dismiss"})]})]})},R={render:()=>(0,o.jsxs)(r.Alert,{style:{width:"400px"},variant:"info",children:[(0,o.jsx)(r.AlertTitle,{children:"Important Notice About Your Account"}),(0,o.jsx)(r.AlertDescription,{children:"We have updated our terms of service and privacy policy. These changes affect how we collect, store, and use your personal data. Please review the updated documents carefully. By continuing to use the service after the effective date of January 1, 2026, you agree to the new terms. Contact support if you have any questions or concerns about these changes."})]})};window.__dsStories={alert:d};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"alert","name":"Default"},{"file":"alert","name":"AllVariants"},{"file":"alert","name":"WithAction"},{"file":"alert","name":"LongContent"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

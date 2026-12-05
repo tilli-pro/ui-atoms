@@ -11,9 +11,10 @@ import { describe, expect, it } from "vitest";
  * dropped. The rule names these fourteen components and nowhere else.
  *
  * It was previously invisible to CI, which is how `tabs` came to be
- * half-collapsed: its own strings were collapsed while `src/lib/segmented-control.ts`
- * pasted `h-8.5 … sm:h-7.5` and `size-4.5 sm:size-4` onto every `TabsTab`.
- * This test covers the shared lib as well as the fourteen files.
+ * half-collapsed: its own strings were collapsed while the shared segmented-control
+ * strings pasted `h-8.5 … sm:h-7.5` and `size-4.5 sm:size-4` onto every `TabsTab`.
+ * This test covers the file those strings live in — the `segmented-control`
+ * component, as upstream — as well as the fourteen files.
  */
 const HOLD_BACK = [
   "components/autocomplete/index.tsx",
@@ -30,8 +31,9 @@ const HOLD_BACK = [
   "components/switch/index.tsx",
   "components/tabs/index.tsx",
   "components/toggle/index.tsx",
-  // Reached only from `tabs` (TAB-2), and therefore bound by the same rule.
-  "lib/segmented-control.ts",
+  // `tabs` takes its size records and layout string from here (TAB-2), so the
+  // file is bound by the same rule.
+  "components/segmented-control/index.tsx",
 ];
 
 /**
@@ -70,7 +72,14 @@ describe("size-ramp hold-back", () => {
     // Exact values, so a re-fetch that re-introduces the ramp fails here and
     // not only in a screenshot: coss's `h-8.5 … sm:h-7.5` collapses to `h-7.5`.
     const lib = readFileSync(
-      join(import.meta.dirname, "..", "src", "lib", "segmented-control.ts"),
+      join(
+        import.meta.dirname,
+        "..",
+        "src",
+        "components",
+        "segmented-control",
+        "index.tsx",
+      ),
       "utf8",
     );
     expect(lib).toContain('default: "h-7.5 px-[calc(--spacing(2.5)-1px)]"');

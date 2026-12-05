@@ -21,9 +21,9 @@ describe("COMPONENTS", () => {
     expect(names).toHaveLength(67);
     expect([...names].sort()).toEqual(names);
   });
-  it("splits 54 coss-based from 11 v2-based and 2 shadcn-based, and fetches a reference base for 3 of the 11", () => {
-    expect(COMPONENTS.filter((c) => c.source === "coss")).toHaveLength(54);
-    expect(COMPONENTS.filter((c) => c.source === "v2")).toHaveLength(11);
+  it("splits 55 coss-based from 10 v2-based and 2 shadcn-based, and fetches a reference base for 2 of the 10", () => {
+    expect(COMPONENTS.filter((c) => c.source === "coss")).toHaveLength(55);
+    expect(COMPONENTS.filter((c) => c.source === "v2")).toHaveLength(10);
     expect(
       COMPONENTS.filter((c) => c.source === "shadcn").map((c) => c.name),
     ).toEqual(["carousel", "resizable"]);
@@ -34,7 +34,7 @@ describe("COMPONENTS", () => {
       COMPONENTS.filter((c) => c.source === "v2" && c.registry).map(
         (c) => c.name,
       ),
-    ).toEqual(["number-field", "segmented-control", "toolbar"]);
+    ).toEqual(["number-field", "toolbar"]);
     for (const c of COMPONENTS.filter((c) => c.source === "v2" && c.registry)) {
       expect(c.disposition, c.name).toBe("measure-first");
     }
@@ -123,12 +123,16 @@ describe("COSS_LIBS", () => {
       "chat",
     ]);
   });
-  it("fetches coss's segmented-control as a component base, not as a lib", () => {
+  it("takes coss's segmented-control as a component, not as a lib", () => {
     // Upstream turned the cva lib into a registry:ui component; a COSS_LIBS entry of the
-    // same name would lock a path that no longer exists.
-    expect(
-      COMPONENTS.find((c) => c.name === "segmented-control")?.registry,
-    ).toBe("segmented-control");
+    // same name would lock a path that no longer exists. The component we ship is derived
+    // from that base, so it is coss-sourced and fetched under its own name.
+    const entry = COMPONENTS.find((c) => c.name === "segmented-control");
+    expect([entry?.source, entry?.disposition]).toEqual([
+      "coss",
+      "take-upstream-wholesale",
+    ]);
+    expect(entry?.registry).toBeUndefined();
     expect(COSS_LIBS.map((l) => l.registry)).not.toContain("segmented-control");
   });
 });

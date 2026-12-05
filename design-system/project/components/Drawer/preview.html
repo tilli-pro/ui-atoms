@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Drawer — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var C=Object.create;var p=Object.defineProperty;var B=Object.getOwnPropertyDescriptor;var F=Object.getOwnPropertyNames;var T=Object.getPrototypeOf,z=Object.prototype.hasOwnProperty;var w=(o,t)=>()=>{try{return t||o((t={exports:{}}).exports,t),t.exports}catch(a){throw t=0,a}},k=(o,t)=>{for(var a in t)p(o,a,{get:t[a],enumerable:!0})},R=(o,t,a,b)=>{if(t&&typeof t=="object"||typeof t=="function")for(let n of F(t))!z.call(o,n)&&n!==a&&p(o,n,{get:()=>t[n],enumerable:!(b=B(t,n))||b.enumerable});return o};var l=(o,t,a)=>(a=o!=null?C(T(o)):{},R(t||!o||!o.__esModule?p(a,"default",{value:o,enumerable:!0}):a,o));var g=w((N,v)=>{v.exports=window.UiAtoms});var f=w((I,x)=>{x.exports=window.UiAtoms});var D=w(d=>{var S=window.React;d.Fragment=S.Fragment;d.jsx=d.jsxs=d.jsxDEV=function(o,t,a){return S.createElement(o,a===void 0?t:Object.assign({},t,{key:a}))}});var y={};k(y,{Default:()=>O,Interactive:()=>H,WithForm:()=>P,WithNavigation:()=>A,default:()=>M});var i=l(g(),1),r=l(f(),1);var m=function(){throw new Error("play functions do not run here")},c={},h=function(){return{}},u=function(){},s={};var e=l(D(),1),E={title:"Components/Drawer",component:r.Drawer,parameters:{layout:"centered"},tags:["autodocs"]},M=E,O={render:()=>(0,e.jsxs)(r.Drawer,{children:[(0,e.jsx)(r.DrawerTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open Drawer"}),(0,e.jsxs)(r.DrawerPopup,{children:[(0,e.jsxs)(r.DrawerHeader,{children:[(0,e.jsx)(r.DrawerTitle,{children:"Drawer Title"}),(0,e.jsx)(r.DrawerDescription,{children:"Drawer description text."})]}),(0,e.jsx)("div",{style:{padding:"1rem"},children:"Drawer content here."}),(0,e.jsx)(r.DrawerFooter,{children:(0,e.jsx)(r.DrawerClose,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Close"})})]})]})},P={render:()=>(0,e.jsxs)(r.Drawer,{children:[(0,e.jsx)(r.DrawerTrigger,{render:(0,e.jsx)(i.Button,{}),children:"Add Payment Method"}),(0,e.jsxs)(r.DrawerPopup,{children:[(0,e.jsxs)(r.DrawerHeader,{children:[(0,e.jsx)(r.DrawerTitle,{children:"Add Payment Method"}),(0,e.jsx)(r.DrawerDescription,{children:"Enter your card details to save a new payment method."})]}),(0,e.jsxs)("div",{style:{padding:"1rem",display:"flex",flexDirection:"column",gap:"0.75rem"},children:[(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:"drawer-card-number",style:{display:"block",fontSize:"0.875rem",marginBottom:"0.25rem"},children:"Card Number"}),(0,e.jsx)("input",{id:"drawer-card-number",placeholder:"4242 4242 4242 4242",style:{width:"100%",padding:"0.5rem",border:"1px solid var(--border)",borderRadius:"0.375rem",fontSize:"0.875rem",boxSizing:"border-box"}})]}),(0,e.jsxs)("div",{style:{display:"flex",gap:"0.75rem"},children:[(0,e.jsxs)("div",{style:{flex:1},children:[(0,e.jsx)("label",{htmlFor:"drawer-expiry",style:{display:"block",fontSize:"0.875rem",marginBottom:"0.25rem"},children:"Expiry"}),(0,e.jsx)("input",{id:"drawer-expiry",placeholder:"MM / YY",style:{width:"100%",padding:"0.5rem",border:"1px solid var(--border)",borderRadius:"0.375rem",fontSize:"0.875rem",boxSizing:"border-box"}})]}),(0,e.jsxs)("div",{style:{flex:1},children:[(0,e.jsx)("label",{htmlFor:"drawer-cvc",style:{display:"block",fontSize:"0.875rem",marginBottom:"0.25rem"},children:"CVC"}),(0,e.jsx)("input",{id:"drawer-cvc",placeholder:"123",style:{width:"100%",padding:"0.5rem",border:"1px solid var(--border)",borderRadius:"0.375rem",fontSize:"0.875rem",boxSizing:"border-box"}})]})]})]}),(0,e.jsxs)(r.DrawerFooter,{children:[(0,e.jsx)(i.Button,{style:{width:"100%"},children:"Save Card"}),(0,e.jsx)(r.DrawerClose,{render:(0,e.jsx)(i.Button,{style:{width:"100%"},variant:"outline"}),children:"Cancel"})]})]})]})},A={render:()=>(0,e.jsxs)(r.Drawer,{children:[(0,e.jsx)(r.DrawerTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open Menu"}),(0,e.jsxs)(r.DrawerPopup,{children:[(0,e.jsxs)(r.DrawerHeader,{children:[(0,e.jsx)(r.DrawerTitle,{children:"Navigation"}),(0,e.jsx)(r.DrawerDescription,{children:"Jump to a section"})]}),(0,e.jsx)("nav",{style:{padding:"0.5rem 1rem"},children:[{label:"Dashboard",icon:"🏠"},{label:"Billing",icon:"💳"},{label:"Usage",icon:"📊"},{label:"Alerts",icon:"🔔"},{label:"Settings",icon:"⚙️"},{label:"Help & Support",icon:"❓"}].map(({label:o,icon:t})=>(0,e.jsxs)("button",{style:{display:"flex",alignItems:"center",gap:"0.75rem",width:"100%",padding:"0.75rem 0.5rem",background:"none",border:"none",borderBottom:"1px solid var(--border)",cursor:"pointer",fontSize:"0.875rem",textAlign:"left"},type:"button",children:[(0,e.jsx)("span",{children:t}),(0,e.jsx)("span",{children:o})]},o))}),(0,e.jsx)(r.DrawerFooter,{children:(0,e.jsx)(r.DrawerClose,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Close"})})]})]})},H={render:()=>(0,e.jsxs)(r.Drawer,{children:[(0,e.jsx)(r.DrawerTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open"}),(0,e.jsxs)(r.DrawerPopup,{children:[(0,e.jsxs)(r.DrawerHeader,{children:[(0,e.jsx)(r.DrawerTitle,{children:"Drawer Title"}),(0,e.jsx)(r.DrawerDescription,{children:"Drawer description text."})]}),(0,e.jsx)(r.DrawerFooter,{children:(0,e.jsx)(r.DrawerClose,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Close"})})]})]}),play:async({canvasElement:o})=>{await c.click(h(o).getByRole("button",{name:"Open"}));let t=await s.findByRole("dialog");await u(()=>m(t).toBeVisible()),await c.click(s.getByRole("button",{name:"Close"})),await u(()=>m(s.queryByRole("dialog")).not.toBeInTheDocument())}};window.__dsStories={drawer:y};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"drawer","name":"Default"},{"file":"drawer","name":"WithForm"},{"file":"drawer","name":"WithNavigation"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.click();
+  }, 150);
+})();
+</script>
+</body>
+</html>

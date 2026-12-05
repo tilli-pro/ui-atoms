@@ -76,6 +76,83 @@ One difference from coss: shadcn serves *generated* files (a style is built from
 the served bytes and the lock cannot verify them against the repository. The digest of the
 served bytes is the pin; the template's last commit is recorded as provenance only.
 
+## Base divergence records (`scripts/base-diff/`)
+
+A raw `diff .coss-base/x.tsx src/components/x/index.tsx` is mostly house convention, so
+real divergence hides in it. `base-diff` takes the conventions out and records what is
+left, per locked upstream file, in `scripts/base-diff/divergences/<source>/<lock key>.json`
+(`index.json` there is the one-line-per-record overview, plus the components with no base
+and the `src/` files that are not compared, each with its reason).
+
+    pnpm base-diff                  ranked summary of every record
+    pnpm base-diff <name>…          a component (`badge`), a kit (`chat`), one kit file
+                                    (`chat/chat-bubble`) or a vendored lib/hook
+                                    (`hooks/use-media-query`): the text diff of the
+                                    normalised base against ours, then the structural
+                                    comparison
+    pnpm base-diff --write          regenerate every record
+    pnpm base-diff --check          recompute offline and fail, naming each stale, missing
+                                    or orphaned record. Runs in the required CI job.
+
+What it does, in two halves:
+
+- **Text.** The base is normalised toward house shape by an AST codemod (`@babel/parser`;
+  TypeScript 7 has no JS compiler API to parse with): comments dropped, registry imports
+  rewritten to our relative `.js` paths, `class-variance-authority` → `cva` object syntax,
+  `import type React` → the namespace form, the `"use client"` directive set from
+  `use-client.json`, upstream's `isolatedDeclarations` annotations
+  (`: React.ReactElement`, `export const X: typeof …`) dropped and value exports hoisted
+  into one trailing `export { … }` block — those last two only where our file follows
+  that convention (the chat kit, composer and the vendored libs keep upstream's) — and
+  import aliases renamed to ours (`XPrimitive` → `BaseUIX`). JSX attributes are sorted in
+  Biome's order before Biome sees them: its 2.5 sort assist corrupts an element whose
+  attribute value holds another unsorted element (a guard fails the run if an attribute
+  ever comes out duplicated). Biome then applies the two
+  lint fixes our tree is clean on (`noImplicitBoolean`, `useSimplifiedLogicExpression`)
+  and formats and organises imports with the repository's configuration; our file goes
+  through the same formatting. The record keeps the added/removed line counts and a
+  digest of the changed lines, so drift outside class strings is caught too.
+- **Structure.** Both sides are read for their exports (values and types) and for the
+  class tokens on each `data-slot` — from `cn(…)`, `cva` base/variants/compound
+  variants in either syntax, plain `className` strings, interpolated constants and
+  record lookups, following a styled part's classes through its `<Part>Primitive`
+  (including `inputClassName`-style props) to the slot they land on. Tokens are compared
+  as sets per slot, and per variant where both sides derive the same condition; a class
+  set that only moved to another element is reported as moved. A value imported from
+  another module is one reference token (`{components/button#buttonVariants()}`), so a
+  shared module's divergence is counted once, in its own record.
+
+The size-ramp hold-back is classified, not hidden: for the files
+`packages/ui-atoms/__tests__/size-ramp-holdback.test.ts` lists (read from that test), the
+base is also compared with every `X … sm:Y` pair collapsed, and what that explains is
+reported as `explained` apart from the `unexplained` remainder. Per-file deliberate
+changes (header comments, `LIVE_IDS`) are not encoded as rules; the committed record is
+where each one is acknowledged.
+
+Not compared, and listed as such in `index.json`: components with no base (`tilli-only`),
+our barrels (`chat/index.tsx`, `hooks/index.ts`), `utils.ts` (coss's `lib/utils` is not a
+locked file), the theme modules and the CSS (coss keeps its styles outside the registry).
+
+Refreshing: after `pnpm fetch-coss --update` (or `fetch-shadcn --update`), run
+`pnpm base-diff --write` and review `git diff scripts/base-diff/divergences/` alongside
+`git diff .coss-base/`: a record that changed because upstream moved is a place where a
+re-port may be due. Any change to a component file also changes its record; regenerate
+and commit the record with it. An `unexplained` token in a reviewed record should be
+either the point of the pull request or a change the file's header comment or a
+`LIVE_IDS` entry accounts for. A Biome upgrade can move the text digests; regenerate in
+that commit.
+
+## The design system (`scripts/design-system/`, `design-system/`)
+
+`design-system/` is generated, never edited by hand: tokens from the theme stylesheets,
+one reference page per component from its source and emitted types, examples and static
+markup from the Storybook stories, the standalone stylesheets, and `design-system/project/`
+(the claude.ai Design System artifact, with the IIFE bundle). After changing a component,
+a story, a theme or the docs, run `pnpm build` then `pnpm design-system`, and commit the
+result with the change. CI runs `pnpm design-system --check`, which fails when the committed
+copy is stale. Pages serves it at `/design-system/`; `llms.txt` is the entry point for
+agents. The committed copy carries no font files (the content scan forbids them in the repository) and loads the faces from Google Fonts. To publish the artifact, run `pnpm design-system --publish <a directory outside the repository>`, which writes the same `project/` tree with the Sora, DM Sans and DM Mono files added, and upload that.
+
 ## Setup
 
 Prerequisites: Node 24.22.2 and pnpm 10.19.0 (`packageManager`). The Node version is pinned in

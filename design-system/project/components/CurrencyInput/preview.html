@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=448 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>CurrencyInput — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var b=Object.create;var i=Object.defineProperty;var x=Object.getOwnPropertyDescriptor;var S=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,g=Object.prototype.hasOwnProperty;var s=(r,e)=>()=>{try{return e||r((e={exports:{}}).exports,e),e.exports}catch(o){throw e=0,o}},v=(r,e)=>{for(var o in e)i(r,o,{get:e[o],enumerable:!0})},D=(r,e,o,y)=>{if(e&&typeof e=="object"||typeof e=="function")for(let l of S(e))!g.call(r,l)&&l!==o&&i(r,l,{get:()=>e[l],enumerable:!(y=x(e,l))||y.enumerable});return r};var c=(r,e,o)=>(o=r!=null?b(h(r)):{},D(e||!r||!r.__esModule?i(o,"default",{value:r,enumerable:!0}):o,r));var p=s((z,m)=>{m.exports=window.UiAtoms});var d=s(a=>{var f=window.React;a.Fragment=f.Fragment;a.jsx=a.jsxs=a.jsxDEV=function(r,e,o){return f.createElement(r,o===void 0?e:Object.assign({},e,{key:o}))}});var u={};v(u,{Default:()=>E,Disabled:()=>V,Euro:()=>F,WithMinMax:()=>W,default:()=>w});var n=c(p(),1),t=c(d(),1),U={title:"Components/CurrencyInput",component:n.CurrencyInput,parameters:{layout:"centered"},tags:["autodocs"],argTypes:{defaultValue:{control:{type:"number"},description:"Initial amount to display"},currency:{control:{type:"select"},options:["USD","EUR","GBP","CAD","AUD","JPY"],description:"Currency code"},locale:{control:{type:"select"},options:["en-US","en-GB","de-DE","fr-FR","ja-JP"],description:"Locale for formatting"},disabled:{control:{type:"boolean"},description:"Whether the input is disabled"}}},w=U,E={args:{currency:"USD",defaultValue:100,locale:"en-US",disabled:!1},render:r=>(0,t.jsxs)("div",{style:{width:"300px"},children:[(0,t.jsx)("label",{htmlFor:"currency-default",style:{display:"block",fontSize:"0.8rem",fontWeight:500},children:"Amount"}),(0,t.jsx)(n.CurrencyInput,{...r,id:"currency-default"})]})},F={render:()=>(0,t.jsxs)("div",{style:{width:"300px"},children:[(0,t.jsx)("label",{htmlFor:"currency-euro",style:{display:"block",fontSize:"0.8rem",fontWeight:500},children:"Amount"}),(0,t.jsx)(n.CurrencyInput,{currency:"EUR",defaultValue:50,id:"currency-euro",locale:"de-DE"})]})},V={render:()=>(0,t.jsxs)("div",{style:{width:"300px"},children:[(0,t.jsx)("label",{htmlFor:"currency-disabled",style:{display:"block",fontSize:"0.8rem",fontWeight:500},children:"Amount"}),(0,t.jsx)(n.CurrencyInput,{currency:"USD",defaultValue:250,disabled:!0,id:"currency-disabled",locale:"en-US"})]})},W={render:()=>(0,t.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"1rem",width:"300px"},children:[(0,t.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.25rem"},children:[(0,t.jsx)("label",{htmlFor:"currency-payment-amount",style:{fontSize:"0.8rem",fontWeight:500},children:"Payment amount (min $10, max $500)"}),(0,t.jsx)(n.CurrencyInput,{currency:"USD",defaultValue:10,id:"currency-payment-amount",locale:"en-US",max:500,min:10}),(0,t.jsx)("p",{style:{fontSize:"0.75rem",color:"#666",margin:"0.125rem 0 0"},children:"Enter an amount between $10.00 and $500.00"})]}),(0,t.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.25rem"},children:[(0,t.jsx)("label",{htmlFor:"currency-monthly-budget",style:{fontSize:"0.8rem",fontWeight:500},children:"Monthly budget (GBP, up to £1000)"}),(0,t.jsx)(n.CurrencyInput,{currency:"GBP",defaultValue:0,id:"currency-monthly-budget",locale:"en-GB",max:1e3,min:0})]})]})};window.__dsStories={"currency-input":u};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"currency-input","name":"Default"},{"file":"currency-input","name":"Euro"},{"file":"currency-input","name":"Disabled"},{"file":"currency-input","name":"WithMinMax"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

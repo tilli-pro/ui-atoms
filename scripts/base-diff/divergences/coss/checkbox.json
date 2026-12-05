@@ -1,0 +1,43 @@
+{
+  "id": "checkbox",
+  "source": "coss",
+  "base": ".coss-base/checkbox.tsx",
+  "ours": "packages/ui-atoms/src/components/checkbox/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 0,
+    "explained": 6,
+    "exports": 4,
+    "moved": 0,
+    "text": "+43 -15"
+  },
+  "exports": {
+    "added": ["checkboxIndicatorVariants", "checkboxVariants"]
+  },
+  "types": {
+    "added": ["CheckboxPrimitiveProps", "CheckboxProps"]
+  },
+  "slots": {
+    "checkbox": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-4"],
+        "removed": ["size-4.5", "sm:size-4"]
+      }
+    },
+    "checkbox-indicator > svg": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["size-3"],
+        "removed": ["size-3.5", "sm:size-3"]
+      }
+    }
+  },
+  "text": {
+    "added": 43,
+    "removed": 15,
+    "digest": "sha256:61cb1a824d660716"
+  }
+}

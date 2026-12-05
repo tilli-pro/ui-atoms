@@ -1,0 +1,53 @@
+{
+  "id": "empty",
+  "source": "coss",
+  "base": ".coss-base/empty.tsx",
+  "ours": "packages/ui-atoms/src/components/empty/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 25,
+    "moved": 0,
+    "text": "+122 -51"
+  },
+  "exports": {
+    "added": [
+      "EmptyContentPrimitive",
+      "EmptyDescriptionPrimitive",
+      "EmptyHeaderPrimitive",
+      "EmptyMediaPrimitive",
+      "EmptyPrimitive",
+      "EmptyTitlePrimitive",
+      "emptyContentVariants",
+      "emptyDescriptionVariants",
+      "emptyHeaderVariants",
+      "emptyMediaFrameVariants",
+      "emptyMediaVariants",
+      "emptyTitleVariants",
+      "emptyVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "EmptyContentPrimitiveProps",
+      "EmptyContentProps",
+      "EmptyDescriptionPrimitiveProps",
+      "EmptyDescriptionProps",
+      "EmptyHeaderPrimitiveProps",
+      "EmptyHeaderProps",
+      "EmptyMediaPrimitiveProps",
+      "EmptyMediaProps",
+      "EmptyPrimitiveProps",
+      "EmptyProps",
+      "EmptyTitlePrimitiveProps",
+      "EmptyTitleProps"
+    ]
+  },
+  "text": {
+    "added": 122,
+    "removed": 51,
+    "digest": "sha256:597acc9a1ab76502"
+  }
+}

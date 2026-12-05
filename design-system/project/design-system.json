@@ -1,0 +1,49 @@
+{
+  "v": 3,
+  "layout": "files",
+  "createdOnFiles": {
+    "v": 1,
+    "at": "2026-12-04T18:41:43Z"
+  },
+  "title": "tilli ui-atoms",
+  "namespace": "UiAtoms",
+  "editing": "code",
+  "libraries": [
+    {
+      "name": "react",
+      "version": "19.3.1",
+      "global": "React",
+      "file": "components/lib/react.js"
+    },
+    {
+      "name": "react-dom",
+      "version": "19.3.1",
+      "global": "ReactDOM",
+      "file": "components/lib/react-dom.js"
+    }
+  ],
+  "sections": {},
+  "groups": [
+    "Logos"
+  ],
+  "assetGroups": {
+    "Logos": {
+      "name": "Logos",
+      "tile": "l",
+      "order": [],
+      "files": {}
+    }
+  },
+  "blobs": {},
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "lastChange": {
+    "by": "tilli-pro/ui-atoms",
+    "at": "2026-12-05T06:15:53Z",
+    "via": "pnpm design-system · GitHub tilli-pro/ui-atoms",
+    "note": "Generated from @tilli.dev/ui-atoms 1.2.1 and @tilli.dev/themes 1.1.0.",
+    "contentHash": "a1aa190ca440de42"
+  }
+}

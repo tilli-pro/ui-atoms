@@ -1,0 +1,230 @@
+{
+  "id": "combobox",
+  "source": "coss",
+  "base": ".coss-base/combobox.tsx",
+  "ours": "packages/ui-atoms/src/components/combobox/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 4,
+    "explained": 66,
+    "exports": 59,
+    "moved": 0,
+    "text": "+387 -180"
+  },
+  "exports": {
+    "added": [
+      "ComboboxChipPrimitive",
+      "ComboboxChipsInputPrimitive",
+      "ComboboxChipsPrimitive",
+      "ComboboxEmptyPrimitive",
+      "ComboboxGroupLabelPrimitive",
+      "ComboboxGroupPrimitive",
+      "ComboboxInputPrimitive",
+      "ComboboxItemPrimitive",
+      "ComboboxListPrimitive",
+      "ComboboxPopupPrimitive",
+      "ComboboxSeparatorPrimitive",
+      "ComboboxStatusPrimitive",
+      "comboboxAffordanceVariants",
+      "comboboxChipRemoveVariants",
+      "comboboxChipVariants",
+      "comboboxChipsInputVariants",
+      "comboboxChipsStartAddonVariants",
+      "comboboxChipsVariants",
+      "comboboxEmptyVariants",
+      "comboboxGroupLabelVariants",
+      "comboboxGroupVariants",
+      "comboboxInputGroupVariants",
+      "comboboxInputVariants",
+      "comboboxItemVariants",
+      "comboboxListVariants",
+      "comboboxPopupFrameVariants",
+      "comboboxSeparatorVariants",
+      "comboboxStartAddonVariants",
+      "comboboxStatusVariants"
+    ],
+    "removed": ["ComboboxPrimitive"]
+  },
+  "types": {
+    "added": [
+      "ComboboxChipPrimitiveProps",
+      "ComboboxChipProps",
+      "ComboboxChipRemoveProps",
+      "ComboboxChipsInputPrimitiveProps",
+      "ComboboxChipsInputProps",
+      "ComboboxChipsPrimitiveProps",
+      "ComboboxChipsProps",
+      "ComboboxClearProps",
+      "ComboboxEmptyPrimitiveProps",
+      "ComboboxEmptyProps",
+      "ComboboxGroupLabelPrimitiveProps",
+      "ComboboxGroupLabelProps",
+      "ComboboxGroupPrimitiveProps",
+      "ComboboxGroupProps",
+      "ComboboxInputPrimitiveProps",
+      "ComboboxInputProps",
+      "ComboboxItemPrimitiveProps",
+      "ComboboxItemProps",
+      "ComboboxListPrimitiveProps",
+      "ComboboxListProps",
+      "ComboboxPopupPrimitiveProps",
+      "ComboboxPopupProps",
+      "ComboboxRowProps",
+      "ComboboxSeparatorPrimitiveProps",
+      "ComboboxSeparatorProps",
+      "ComboboxSize",
+      "ComboboxStatusPrimitiveProps",
+      "ComboboxStatusProps",
+      "ComboboxTriggerProps"
+    ]
+  },
+  "slots": {
+    "combobox-chip": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": [
+          "[&_svg:not([class*='size-'])]:size-3.5",
+          "text-xs/(--text-xs--line-height)"
+        ],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4",
+          "sm:[&_svg:not([class*='size-'])]:size-3.5",
+          "sm:text-xs/(--text-xs--line-height)",
+          "text-sm"
+        ]
+      }
+    },
+    "combobox-chip-remove": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-3.5"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4",
+          "sm:[&_svg:not([class*='size-'])]:size-3.5"
+        ]
+      }
+    },
+    "combobox-chips": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": [
+          "*:min-h-6",
+          "has-data-[size=lg]:*:min-h-7",
+          "has-data-[size=lg]:min-h-9",
+          "has-data-[size=sm]:*:min-h-5",
+          "has-data-[size=sm]:min-h-7",
+          "min-h-8",
+          "text-sm"
+        ],
+        "removed": [
+          "*:min-h-7",
+          "has-data-[size=lg]:*:min-h-8",
+          "has-data-[size=lg]:min-h-10",
+          "has-data-[size=sm]:*:min-h-6",
+          "has-data-[size=sm]:min-h-8",
+          "min-h-9",
+          "sm:*:min-h-6",
+          "sm:has-data-[size=lg]:*:min-h-7",
+          "sm:has-data-[size=lg]:min-h-9",
+          "sm:has-data-[size=sm]:*:min-h-5",
+          "sm:has-data-[size=sm]:min-h-7",
+          "sm:min-h-8",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "combobox-chips-input": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["text-sm"],
+        "removed": ["sm:text-sm", "text-base"]
+      }
+    },
+    "combobox-clear": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "size-7"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "size-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:size-7"
+        ]
+      }
+    },
+    "combobox-empty": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["text-sm"],
+        "removed": ["sm:text-sm", "text-base"]
+      }
+    },
+    "combobox-input": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": [
+          "*:data-[slot=combobox-input]:ps-[calc(--spacing(8)-1px)]",
+          "data-[size=sm]:*:data-[slot=combobox-input]:ps-[calc(--spacing(7)-1px)]"
+        ],
+        "removed": [
+          "*:data-[slot=combobox-input]:ps-[calc(--spacing(8.5)-1px)]",
+          "data-[size=sm]:*:data-[slot=combobox-input]:ps-[calc(--spacing(7.5)-1px)]",
+          "sm:*:data-[slot=combobox-input]:ps-[calc(--spacing(8)-1px)]",
+          "sm:data-[size=sm]:*:data-[slot=combobox-input]:ps-[calc(--spacing(7)-1px)]"
+        ]
+      }
+    },
+    "combobox-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "combobox-positioner > span": {
+      "added": [
+        "has-data-ending-style:opacity-0",
+        "has-data-ending-style:scale-98",
+        "has-data-starting-style:opacity-0",
+        "has-data-starting-style:scale-98"
+      ]
+    },
+    "combobox-start-addon": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "sm:[&_svg:not([class*='size-'])]:size-4"
+        ]
+      }
+    },
+    "combobox-trigger": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "size-7"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "size-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:size-7"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 387,
+    "removed": 180,
+    "digest": "sha256:bd5ae2c99d251b3f"
+  }
+}

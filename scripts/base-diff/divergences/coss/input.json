@@ -1,0 +1,53 @@
+{
+  "id": "input",
+  "source": "coss",
+  "base": ".coss-base/input.tsx",
+  "ours": "packages/ui-atoms/src/components/input/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["INP-1", "INP-2"],
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 0,
+    "explained": 13,
+    "exports": 3,
+    "moved": 0,
+    "text": "+69 -40"
+  },
+  "exports": {
+    "added": ["inputControlVariants", "inputVariants"]
+  },
+  "types": {
+    "added": ["InputPrimitiveProps"]
+  },
+  "slots": {
+    "input": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["h-6.5", "leading-6.5"],
+        "removed": [
+          "h-9.5",
+          "leading-9.5",
+          "sm:h-6.5",
+          "sm:h-7.5",
+          "sm:h-8.5",
+          "sm:leading-6.5",
+          "sm:leading-7.5",
+          "sm:leading-8.5"
+        ]
+      }
+    },
+    "input-control": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["text-sm"],
+        "removed": ["sm:text-sm", "text-base"]
+      }
+    }
+  },
+  "text": {
+    "added": 69,
+    "removed": 40,
+    "digest": "sha256:e7372f3cd654cc17"
+  }
+}

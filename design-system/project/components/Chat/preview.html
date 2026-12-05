@@ -1,0 +1,40 @@
+<!-- @dsCard group="Components" height=673 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Chat — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var M=Object.create;var c=Object.defineProperty;var S=Object.getOwnPropertyDescriptor;var A=Object.getOwnPropertyNames;var L=Object.getPrototypeOf,k=Object.prototype.hasOwnProperty;var d=(e,t)=>()=>{try{return t||e((t={exports:{}}).exports,t),t.exports}catch(o){throw t=0,o}},I=(e,t)=>{for(var o in t)c(e,o,{get:t[o],enumerable:!0})},T=(e,t,o,p)=>{if(t&&typeof t=="object"||typeof t=="function")for(let r of A(t))!k.call(e,r)&&r!==o&&c(e,r,{get:()=>t[r],enumerable:!(p=S(t,r))||p.enumerable});return e};var i=(e,t,o)=>(o=e!=null?M(L(e)):{},T(t||!e||!e.__esModule?c(o,"default",{value:e,enumerable:!0}):o,e));var f=d((O,u)=>{u.exports=window.UiAtoms});var x=d((U,v)=>{v.exports=window.UiAtoms});var h=d(s=>{var w=window.React;s.Fragment=w.Fragment;s.jsx=s.jsxs=s.jsxDEV=function(e,t,o){return w.createElement(e,o===void 0?t:Object.assign({},t,{key:o}))}});var m={};I(m,{Default:()=>E,DeliveryStates:()=>N,LongMessage:()=>R,Typing:()=>F,default:()=>D});var l=i(f(),1),n=i(x(),1);var g=function(){throw new Error("play functions do not run here")};var y=function(){return{}};var a=i(h(),1),j={title:"Components/Chat",component:n.ChatMessage,parameters:{layout:"centered"},tags:["autodocs"]},D=j;function C({children:e}){return(0,a.jsx)(l.Avatar,{className:"[--avatar-size:--spacing(7)]",children:(0,a.jsx)(l.AvatarFallback,{children:e})})}function b({typing:e=!1}){let t=(0,n.useChatScroll)({itemCount:4});return(0,a.jsx)("div",{className:"flex h-96 w-96 max-w-full flex-col rounded-xl border",children:(0,a.jsxs)(n.ChatConversation,{jumpLabel:"Latest",label:"Messages",scroll:t,children:[(0,a.jsx)(n.ChatMessage,{author:"Ada",avatar:(0,a.jsx)(C,{children:"AL"}),side:"incoming",children:"Did the invoice batch go out this morning?"}),(0,a.jsx)(n.ChatMessage,{footer:(0,a.jsx)(n.ChatDeliveryIndicator,{label:"Read",status:"read"}),side:"outgoing",children:"Yes, all 240 were sent at 9:00."}),(0,a.jsx)(n.ChatMessage,{author:"Ada",avatar:(0,a.jsx)(C,{children:"AL"}),side:"incoming",children:(0,a.jsx)(n.ChatMessageText,{mentions:["sam"],text:"Thanks. @sam can you confirm the totals?"})}),(0,a.jsx)(n.ChatMessage,{footer:(0,a.jsx)(n.ChatDeliveryIndicator,{label:"Sending",status:"sending"}),side:"outgoing",children:"I will check with him after lunch."}),(0,a.jsx)(n.ChatTypingIndicator,{label:"Sam is typing",visible:e})]})})}var E={args:{children:"Message",side:"incoming"},render:()=>(0,a.jsx)(b,{}),play:async({canvasElement:e})=>{let t=y(e);await g(t.getByRole("log",{name:"Messages"})).toBeInTheDocument(),await g(t.getAllByRole("article")).toHaveLength(4)}},F={args:{children:"Message",side:"incoming"},render:()=>(0,a.jsx)(b,{typing:!0})},N={args:{children:"Message",side:"outgoing"},render:()=>(0,a.jsx)("div",{className:"flex w-80 flex-col gap-3",children:["sending","sent","delivered","read","failed"].map(e=>(0,a.jsx)(n.ChatMessage,{footer:(0,a.jsx)(n.ChatDeliveryIndicator,{label:e,status:e}),side:"outgoing",children:`Status: ${e}`},e))})},R={args:{children:"Message",side:"incoming"},render:()=>(0,a.jsx)("div",{className:"w-80",children:(0,a.jsx)(n.ChatCollapsibleMessage,{maxPreviewLength:120,showLessLabel:"Show less",showMoreLabel:"Show more",side:"incoming",text:`${"The reconciliation ran overnight and matched every payment except three. ".repeat(3)}
+
+The three exceptions are listed in the attached report.`})})};window.__dsStories={chat:m};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"chat","name":"Typing"},{"file":"chat","name":"DeliveryStates"},{"file":"chat","name":"LongMessage"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

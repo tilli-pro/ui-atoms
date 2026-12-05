@@ -1,0 +1,31 @@
+{
+  "id": "toggle-group",
+  "source": "coss",
+  "base": ".coss-base/toggle-group.tsx",
+  "ours": "packages/ui-atoms/src/components/toggle-group/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 6,
+    "moved": 0,
+    "text": "+87 -45"
+  },
+  "exports": {
+    "added": ["toggleGroupSeparatorVariants", "toggleGroupVariants"]
+  },
+  "types": {
+    "added": [
+      "ToggleGroupItemProps",
+      "ToggleGroupPrimitiveProps",
+      "ToggleGroupProps",
+      "ToggleGroupSeparatorProps"
+    ]
+  },
+  "text": {
+    "added": 87,
+    "removed": 45,
+    "digest": "sha256:87557f6a630b3a59"
+  }
+}

@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=192 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Carousel — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var f=Object.create;var i=Object.defineProperty;var v=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,w=Object.prototype.hasOwnProperty;var p=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(o){throw e=0,o}},b=(t,e)=>{for(var o in e)i(t,o,{get:e[o],enumerable:!0})},S=(t,e,o,m)=>{if(e&&typeof e=="object"||typeof e=="function")for(let s of x(e))!w.call(t,s)&&s!==o&&i(t,s,{get:()=>e[s],enumerable:!(m=v(e,s))||m.enumerable});return t};var d=(t,e,o)=>(o=t!=null?f(g(t)):{},S(e||!t||!t.__esModule?i(o,"default",{value:t,enumerable:!0}):o,t));var c=p((A,y)=>{y.exports=window.UiAtoms});var l=p(n=>{var C=window.React;n.Fragment=C.Fragment;n.jsx=n.jsxs=n.jsxDEV=function(t,e,o){return C.createElement(t,o===void 0?e:Object.assign({},e,{key:o}))}});var u={};b(u,{Default:()=>O,default:()=>k});var r=d(c(),1),a=d(l(),1),j={title:"Components/Carousel",component:r.Carousel,parameters:{layout:"centered"},tags:["autodocs"]},k=j,O={render:()=>(0,a.jsx)("div",{style:{width:"300px"},children:(0,a.jsxs)(r.Carousel,{children:[(0,a.jsx)(r.CarouselContent,{children:[1,2,3,4,5].map(t=>(0,a.jsx)(r.CarouselItem,{children:(0,a.jsxs)("div",{style:{padding:"1rem",background:"var(--secondary)",borderRadius:"0.5rem",textAlign:"center"},children:["Slide ",t]})},t))}),(0,a.jsx)(r.CarouselPrevious,{}),(0,a.jsx)(r.CarouselNext,{})]})})};window.__dsStories={carousel:u};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"carousel","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

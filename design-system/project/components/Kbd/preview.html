@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=183 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Kbd — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var f=Object.create;var b=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var S=Object.getOwnPropertyNames;var x=Object.getPrototypeOf,g=Object.prototype.hasOwnProperty;var m=(r,t)=>()=>{try{return t||r((t={exports:{}}).exports,t),t.exports}catch(d){throw t=0,d}},w=(r,t)=>{for(var d in t)b(r,d,{get:t[d],enumerable:!0})},G=(r,t,d,K)=>{if(t&&typeof t=="object"||typeof t=="function")for(let n of S(t))!g.call(r,n)&&n!==d&&b(r,n,{get:()=>t[n],enumerable:!(K=l(t,n))||K.enumerable});return r};var p=(r,t,d)=>(d=r!=null?f(x(r)):{},G(t||!r||!r.__esModule?b(d,"default",{value:r,enumerable:!0}):d,r));var u=m((D,y)=>{y.exports=window.UiAtoms});var a=m(s=>{var c=window.React;s.Fragment=c.Fragment;s.jsx=s.jsxs=s.jsxDEV=function(r,t,d){return c.createElement(r,d===void 0?t:Object.assign({},t,{key:d}))}});var i={};w(i,{Group:()=>M,Multiple:()=>O,Single:()=>C,default:()=>v});var e=p(u(),1),o=p(a(),1),j={title:"Components/KBD",component:e.Kbd,parameters:{layout:"centered"},tags:["autodocs"]},v=j,C={render:()=>(0,o.jsx)(e.Kbd,{children:"⌘"})},M={render:()=>(0,o.jsxs)(e.KbdGroup,{children:[(0,o.jsx)(e.Kbd,{children:"⌘"}),(0,o.jsx)(e.Kbd,{children:"K"})]})},O={render:()=>(0,o.jsxs)("div",{style:{display:"flex",gap:"1rem"},children:[(0,o.jsxs)(e.KbdGroup,{children:[(0,o.jsx)(e.Kbd,{children:"⌘"}),(0,o.jsx)(e.Kbd,{children:"C"})]}),(0,o.jsxs)(e.KbdGroup,{children:[(0,o.jsx)(e.Kbd,{children:"⌘"}),(0,o.jsx)(e.Kbd,{children:"V"})]}),(0,o.jsxs)(e.KbdGroup,{children:[(0,o.jsx)(e.Kbd,{children:"Ctrl"}),(0,o.jsx)(e.Kbd,{children:"Shift"}),(0,o.jsx)(e.Kbd,{children:"P"})]})]})};window.__dsStories={kbd:i};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"kbd","name":"Single"},{"file":"kbd","name":"Group"},{"file":"kbd","name":"Multiple"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

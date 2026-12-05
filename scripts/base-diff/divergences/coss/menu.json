@@ -1,0 +1,187 @@
+{
+  "id": "menu",
+  "source": "coss",
+  "base": ".coss-base/menu.tsx",
+  "ours": "packages/ui-atoms/src/components/menu/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["MNU-3"],
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 5,
+    "explained": 51,
+    "exports": 57,
+    "moved": 0,
+    "text": "+264 -178"
+  },
+  "exports": {
+    "added": [
+      "MenuCheckboxItemPrimitive",
+      "MenuGroupLabelPrimitive",
+      "MenuItemPrimitive",
+      "MenuLinkItemPrimitive",
+      "MenuPopupPrimitive",
+      "MenuRadioItemPrimitive",
+      "MenuSeparatorPrimitive",
+      "MenuShortcutPrimitive",
+      "MenuSubTriggerPrimitive",
+      "menuCheckboxItemVariants",
+      "menuGroupLabelVariants",
+      "menuItemVariants",
+      "menuPopupVariants",
+      "menuRadioItemVariants",
+      "menuSeparatorVariants",
+      "menuShortcutVariants",
+      "menuSubTriggerVariants"
+    ],
+    "removed": [
+      "DropdownMenu",
+      "DropdownMenuCheckboxItem",
+      "DropdownMenuContent",
+      "DropdownMenuCreateHandle",
+      "DropdownMenuGroup",
+      "DropdownMenuItem",
+      "DropdownMenuLabel",
+      "DropdownMenuPortal",
+      "DropdownMenuRadioGroup",
+      "DropdownMenuRadioItem",
+      "DropdownMenuSeparator",
+      "DropdownMenuShortcut",
+      "DropdownMenuSub",
+      "DropdownMenuSubContent",
+      "DropdownMenuSubTrigger",
+      "DropdownMenuTrigger",
+      "MenuPrimitive"
+    ]
+  },
+  "types": {
+    "added": [
+      "MenuCheckboxItemPrimitiveProps",
+      "MenuCheckboxItemProps",
+      "MenuGroupLabelPrimitiveProps",
+      "MenuGroupLabelProps",
+      "MenuGroupProps",
+      "MenuItemPrimitiveProps",
+      "MenuItemProps",
+      "MenuLinkItemPrimitiveProps",
+      "MenuLinkItemProps",
+      "MenuPopupPrimitiveProps",
+      "MenuPopupProps",
+      "MenuRadioGroupProps",
+      "MenuRadioItemPrimitiveProps",
+      "MenuRadioItemProps",
+      "MenuSeparatorPrimitiveProps",
+      "MenuSeparatorProps",
+      "MenuShortcutPrimitiveProps",
+      "MenuShortcutProps",
+      "MenuSubPopupProps",
+      "MenuSubProps",
+      "MenuSubTriggerPrimitiveProps",
+      "MenuSubTriggerProps",
+      "MenuTriggerProps"
+    ]
+  },
+  "slots": {
+    "menu-checkbox-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "menu-checkbox-item > Menu.CheckboxItemIndicator": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[--thumb-size:--spacing(3)]"],
+        "removed": [
+          "[--thumb-size:--spacing(4)]",
+          "sm:[--thumb-size:--spacing(3)]"
+        ]
+      }
+    },
+    "menu-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&>svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&>svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&>svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "menu-label": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["data-inset:ps-8"],
+        "removed": ["data-inset:ps-9", "sm:data-inset:ps-8"]
+      }
+    },
+    "menu-link-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&>svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&>svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&>svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "menu-popup": {
+      "added": [
+        "data-ending-style:opacity-0",
+        "data-ending-style:scale-98",
+        "data-starting-style:opacity-0",
+        "data-starting-style:scale-98",
+        "transition-[scale,opacity]"
+      ]
+    },
+    "menu-radio-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    },
+    "menu-sub-trigger": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "min-h-7", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "min-h-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:min-h-7",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 264,
+    "removed": 178,
+    "digest": "sha256:7b1834a979433109"
+  }
+}

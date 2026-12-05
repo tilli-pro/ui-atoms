@@ -1,0 +1,27 @@
+{
+  "id": "breadcrumb",
+  "source": "coss",
+  "base": ".coss-base/breadcrumb.tsx",
+  "ours": "packages/ui-atoms/src/components/breadcrumb/index.tsx",
+  "disposition": "keep-ours",
+  "reapply": ["BRD-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 2,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+3 -5"
+  },
+  "slots": {
+    "breadcrumb-separator": {
+      "added": ["opacity-72"],
+      "removed": ["opacity-80"]
+    }
+  },
+  "text": {
+    "added": 3,
+    "removed": 5,
+    "digest": "sha256:90d1506e0531e781"
+  }
+}

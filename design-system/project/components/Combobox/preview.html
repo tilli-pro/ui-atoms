@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Combobox — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var S=Object.create;var m=Object.defineProperty;var E=Object.getOwnPropertyDescriptor;var I=Object.getOwnPropertyNames;var g=Object.getPrototypeOf,k=Object.prototype.hasOwnProperty;var y=(t,r)=>()=>{try{return r||t((r={exports:{}}).exports,r),r.exports}catch(a){throw r=0,a}},B=(t,r)=>{for(var a in r)m(t,a,{get:r[a],enumerable:!0})},L=(t,r,a,l)=>{if(r&&typeof r=="object"||typeof r=="function")for(let n of I(r))!k.call(t,n)&&n!==a&&m(t,n,{get:()=>r[n],enumerable:!(l=E(r,n))||l.enumerable});return t};var s=(t,r,a)=>(a=t!=null?S(g(t)):{},L(r||!t||!t.__esModule?m(a,"default",{value:t,enumerable:!0}):a,t));var v=y((U,h)=>{h.exports=window.UiAtoms});var d=y(b=>{var w=window.React;b.Fragment=w.Fragment;b.jsx=b.jsxs=b.jsxDEV=function(t,r,a){return w.createElement(t,a===void 0?r:Object.assign({},r,{key:a}))}});var u={};B(u,{Default:()=>j,EmptyState:()=>D,Interactive:()=>O,Multiple:()=>G,WithGroups:()=>F,default:()=>P});var o=s(v(),1);var p=function(){throw new Error("play functions do not run here")},x={},f=function(){return{}},c=function(){},i={};var e=s(d(),1),A={title:"Components/Combobox",component:o.Combobox,parameters:{layout:"centered"},tags:["autodocs"]},P=A,C=["Apple","Banana","Cherry","Date","Elderberry"],R={"North America":["Canada","Mexico","United States"],Europe:["France","Germany","Italy","Spain","United Kingdom"],Asia:["China","India","Japan","South Korea"]},j={render:()=>(0,e.jsx)("div",{style:{width:"300px"},children:(0,e.jsxs)(o.Combobox,{children:[(0,e.jsx)(o.ComboboxInput,{placeholder:"Search fruits..."}),(0,e.jsx)(o.ComboboxPopup,{children:(0,e.jsx)(o.ComboboxList,{children:C.map(t=>(0,e.jsx)(o.ComboboxItem,{value:t,children:t},t))})})]})})},F={render:()=>(0,e.jsx)("div",{style:{width:"300px"},children:(0,e.jsxs)(o.Combobox,{children:[(0,e.jsx)(o.ComboboxInput,{placeholder:"Search countries..."}),(0,e.jsx)(o.ComboboxPopup,{children:(0,e.jsx)(o.ComboboxList,{children:Object.entries(R).map(([t,r])=>(0,e.jsxs)(o.ComboboxGroup,{children:[(0,e.jsx)(o.ComboboxGroupLabel,{children:t}),r.map(a=>(0,e.jsx)(o.ComboboxItem,{value:a,children:a},a))]},t))})})]})})},G={render:()=>(0,e.jsx)("div",{style:{width:"300px"},children:(0,e.jsxs)(o.Combobox,{multiple:!0,children:[(0,e.jsxs)(o.ComboboxChips,{children:[(0,e.jsx)(o.ComboboxChip,{children:"Apple"}),(0,e.jsx)(o.ComboboxInput,{placeholder:"Add more fruits..."})]}),(0,e.jsx)(o.ComboboxPopup,{children:(0,e.jsx)(o.ComboboxList,{children:C.map(t=>(0,e.jsx)(o.ComboboxItem,{value:t,children:t},t))})})]})})},D={render:()=>(0,e.jsx)("div",{style:{width:"300px"},children:(0,e.jsxs)(o.Combobox,{children:[(0,e.jsx)(o.ComboboxInput,{placeholder:"Search for something..."}),(0,e.jsx)(o.ComboboxPopup,{children:(0,e.jsx)(o.ComboboxList,{children:(0,e.jsx)(o.ComboboxEmpty,{children:"No results found."})})})]})})},O={render:()=>(0,e.jsx)("div",{style:{width:"300px"},children:(0,e.jsxs)(o.Combobox,{items:C,children:[(0,e.jsx)(o.ComboboxInput,{placeholder:"Search fruits..."}),(0,e.jsx)(o.ComboboxPopup,{children:(0,e.jsx)(o.ComboboxList,{children:t=>(0,e.jsx)(o.ComboboxItem,{value:t,children:t},t)})})]})}),play:async({canvasElement:t})=>{let r=f(t).getByPlaceholderText("Search fruits...");await x.type(r,"Che"),await c(async()=>p(await i.findByRole("option",{name:"Cherry"})).toBeVisible()),await p(i.queryByRole("option",{name:"Apple"})).not.toBeInTheDocument(),await x.keyboard("{Escape}"),await c(()=>p(i.queryByRole("option",{name:"Cherry"})).not.toBeInTheDocument())}};window.__dsStories={combobox:u};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"combobox","name":"Default"},{"file":"combobox","name":"WithGroups"},{"file":"combobox","name":"Multiple"},{"file":"combobox","name":"EmptyState"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.click();
+  }, 150);
+})();
+</script>
+</body>
+</html>

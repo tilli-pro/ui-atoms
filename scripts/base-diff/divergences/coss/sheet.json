@@ -1,0 +1,63 @@
+{
+  "id": "sheet",
+  "source": "coss",
+  "base": ".coss-base/sheet.tsx",
+  "ours": "packages/ui-atoms/src/components/sheet/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 35,
+    "moved": 0,
+    "text": "+220 -101"
+  },
+  "exports": {
+    "added": [
+      "SheetBackdropPrimitive",
+      "SheetDescriptionPrimitive",
+      "SheetFooterPrimitive",
+      "SheetHeaderPrimitive",
+      "SheetPanelPrimitive",
+      "SheetPopupPrimitive",
+      "SheetTitlePrimitive",
+      "SheetViewportPrimitive",
+      "sheetBackdropVariants",
+      "sheetDescriptionVariants",
+      "sheetFooterVariants",
+      "sheetHeaderVariants",
+      "sheetPanelVariants",
+      "sheetPopupVariants",
+      "sheetTitleVariants",
+      "sheetViewportVariants"
+    ],
+    "removed": ["SheetPrimitive"]
+  },
+  "types": {
+    "added": [
+      "SheetBackdropPrimitiveProps",
+      "SheetBackdropProps",
+      "SheetDescriptionPrimitiveProps",
+      "SheetDescriptionProps",
+      "SheetFooterPrimitiveProps",
+      "SheetFooterProps",
+      "SheetHeaderPrimitiveProps",
+      "SheetHeaderProps",
+      "SheetPanelPrimitiveProps",
+      "SheetPanelProps",
+      "SheetPopupPrimitiveProps",
+      "SheetPopupProps",
+      "SheetSide",
+      "SheetTitlePrimitiveProps",
+      "SheetTitleProps",
+      "SheetVariant",
+      "SheetViewportPrimitiveProps",
+      "SheetViewportProps"
+    ]
+  },
+  "text": {
+    "added": 220,
+    "removed": 101,
+    "digest": "sha256:0488b6987be9d470"
+  }
+}

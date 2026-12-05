@@ -1,0 +1,26 @@
+{
+  "id": "kbd",
+  "source": "coss",
+  "base": ".coss-base/kbd.tsx",
+  "ours": "packages/ui-atoms/src/components/kbd/index.tsx",
+  "disposition": "keep-ours",
+  "shape": "house",
+  "summary": {
+    "unexplained": 2,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+1 -1"
+  },
+  "slots": {
+    "kbd": {
+      "added": ["rounded"],
+      "removed": ["rounded-[.25rem]"]
+    }
+  },
+  "text": {
+    "added": 1,
+    "removed": 1,
+    "digest": "sha256:4b9335926e850a3a"
+  }
+}

@@ -105,7 +105,6 @@
     "src/formatters.ts",
     "src/hooks/index.ts",
     "src/lib/composer-query.ts",
-    "src/lib/segmented-control.ts",
     "src/theme/config.ts",
     "src/theme/index.ts",
     "src/theme/script.ts",

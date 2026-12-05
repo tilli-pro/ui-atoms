@@ -17,7 +17,7 @@ import {
   ProgressValue,
 } from "@tilli.dev/ui-atoms/progress";
 import { Spinner } from "@tilli.dev/ui-atoms/spinner";
-import { Book, ChefHat, Moon, Sun } from "lucide-react";
+import { Book, ChefHat, Moon, Palette, Sun } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { loadData, randomInteger } from "./data";
 
@@ -177,6 +177,29 @@ export const App: React.FC = () => {
                   <CardFooter>
                     <a className="w-full" href="/recipes">
                       <Button className="w-full">Take a peek</Button>
+                    </a>
+                  </CardFooter>
+                </Card>
+
+                <Card className="w-full sm:max-w-80 lg:max-w-102">
+                  <CardHeader>
+                    <CardTitle className="flex items-center gap-2">
+                      <Palette className="size-4" />
+                      <h2>Design system</h2>
+                    </CardTitle>
+                    <CardDescription>
+                      Tokens, components and their markup, as plain text.
+                    </CardDescription>
+                  </CardHeader>
+                  <CardContent>
+                    Generated from the source, for people and for agents.
+                  </CardContent>
+                  <CardFooter>
+                    <a
+                      className="w-full"
+                      href={`${import.meta.env.BASE_URL}design-system/`}
+                    >
+                      <Button className="w-full">Have a look</Button>
                     </a>
                   </CardFooter>
                 </Card>
