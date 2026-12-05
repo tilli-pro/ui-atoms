@@ -48,6 +48,8 @@
 
 @theme inline {
   --font-header: var(--font-header);
+  /* coss names this utility `font-heading`; the title parts ported from it use that class. */
+  --font-heading: var(--font-header);
   --font-body: var(--font-body);
   --font-mono: var(--font-mono);
   --font-button: var(--font-button, var(--font-body));

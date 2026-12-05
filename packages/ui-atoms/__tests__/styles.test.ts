@@ -10,6 +10,7 @@ const wiring = readFileSync(join(SRC, "styles.css"), "utf8");
 
 const THEME_KEYS = [
   "--font-header",
+  "--font-heading",
   "--font-body",
   "--font-mono",
   "--font-button",
@@ -107,7 +108,7 @@ describe("styles.css — canonical token sheet", () => {
     const theme = block("@theme inline");
     const keys = [...theme.matchAll(/^\s*(--[a-z0-9-]+):/gm)].map((m) => m[1]);
     expect(keys.sort()).toEqual([...THEME_KEYS].sort());
-    expect(keys).toHaveLength(55);
+    expect(keys).toHaveLength(56);
   });
   it("declares the four TST-4 toast replay keyframes coss keeps out of the registry", () => {
     expect(css).toMatch(/@keyframes toast-success-odd/);
