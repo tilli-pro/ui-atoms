@@ -38,6 +38,8 @@ Takes `CurrencyInputProps`: `` Omit<React.ComponentProps<typeof NumberField>, "c
 [Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-currencyinput--default)
 
 ```tsx
+const args = { currency: "USD", defaultValue: 100, locale: "en-US", disabled: false };
+
 <div style={{ width: "300px" }}>
   <label
     htmlFor="currency-default"

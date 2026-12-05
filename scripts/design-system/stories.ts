@@ -201,6 +201,29 @@ export function readStoryFile(id: string): StoryFile {
               );
         if (body.type !== "BlockStatement" && body.extra?.parenthesized)
           snippet = src(body);
+        // A render that reads its `args` is only copyable with their values: bind them first.
+        const param = fnNode.params?.[0];
+        if (
+          param?.type === "Identifier" &&
+          new RegExp(`\\b${param.name}\\b`).test(src(body))
+        ) {
+          const merged = new Map<string, string>();
+          for (const source of [metaArgs, args])
+            for (const p of source?.properties ?? []) {
+              if (p.type !== "ObjectProperty" || p.key.type !== "Identifier")
+                continue;
+              const value = src(p.value);
+              // `fn()` is Storybook's spy; outside Storybook it is any handler.
+              merged.set(p.key.name, /^fn\(/.test(value) ? "() => {}" : value);
+            }
+          const binding = `const ${param.name} = { ${[...merged]
+            .map(([k, v]) => `${k}: ${v}`)
+            .join(", ")} };`;
+          snippet =
+            body.type === "BlockStatement"
+              ? `${binding}\n\n${dedent(snippet)}`
+              : `${binding}\n\n${dedent(src(body))}`;
+        }
       } else {
         const component = file.component ?? "Component";
         const attrs: string[] = [];

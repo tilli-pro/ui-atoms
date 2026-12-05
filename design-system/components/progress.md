@@ -50,6 +50,8 @@ Takes `ProgressPrimitive.Value.Props`: `ProgressPrimitive.Value.Props`, with not
 [Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-progress--default)
 
 ```tsx
+const args = { value: 60 };
+
 <div style={{ width: "300px" }}>
   <Progress {...args}>
     <ProgressLabel>Upload progress</ProgressLabel>

@@ -26,7 +26,7 @@ React 19 and Tailwind CSS v4 components on Base UI, with four themes. Default to
 
 - Fonts are consumer-provided CSS variables: `--font-header` (h1–h3), `--font-body` (everything else), `--font-mono` (code), optional `--font-button`. The npm package ships no font files.
 - The public site sets them to "Sora" (header), "DM Sans" (body), "DM Mono" (mono), from Google Fonts; the tilli wordmark is drawn in Sora SemiBold. Set headings in Sora and everything else in DM Sans.
-- This system carries those faces as files in `fonts/` (latin and latin-ext; SIL Open Font License 1.1, see `components/NOTICES.txt`), declared by `@font-face` in `tokens.css`. Load `tokens.css`, or copy the files, to get them.
+- This system names the families and carries no font files: load the three faces from Google Fonts, or supply your own.
 - Title parts (`DialogTitle`, `CardTitle` and the like) are set in `--font-header` through the class `font-heading`; use `font-heading` (or `font-header`) for your own headings.
 - Sizes are Tailwind's scale. By how many components use each: `text-sm` (43 components), `text-xs` (20 components), `text-base` (14 components), `text-lg` (5 components), `text-xl` (5 components).
 

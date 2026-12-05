@@ -181,4 +181,4 @@ The published 1.2.1 has the older `segmented-control`; the `SegmentedControl` + 
 - `project/`: the claude.ai Design System artifact, in that type's file format (bundle, previews, tokens, brand book)
 - `NOTICES.txt`: the licences of everything the stylesheets and the bundle contain
 
-311 files in all. Regenerate with `pnpm design-system`; CI fails on a stale copy (`pnpm design-system --check`).
+299 files in all. Regenerate with `pnpm design-system`; CI fails on a stale copy (`pnpm design-system --check`).

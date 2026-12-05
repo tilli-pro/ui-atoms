@@ -15,6 +15,8 @@
 The `Default` story ([Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-textarea--default)):
 
 ```tsx
+const args = { placeholder: "Type your message...", size: "default", disabled: false };
+
 <div style={{ width: "300px" }}>
   <Textarea {...args} />
 </div>

@@ -195,7 +195,10 @@ export const App: React.FC = () => {
                     Generated from the source, for people and for agents.
                   </CardContent>
                   <CardFooter>
-                    <a className="w-full" href="/design-system/">
+                    <a
+                      className="w-full"
+                      href={`${import.meta.env.BASE_URL}design-system/`}
+                    >
                       <Button className="w-full">Have a look</Button>
                     </a>
                   </CardFooter>

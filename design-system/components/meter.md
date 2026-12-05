@@ -50,6 +50,8 @@ Takes `MeterPrimitive.Value.Props`: `MeterPrimitive.Value.Props`, with nothing a
 [Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-meter--default)
 
 ```tsx
+const args = { value: 60 };
+
 <div style={{ width: "300px" }}>
   <Meter {...args}>
     <MeterLabel>Storage</MeterLabel>

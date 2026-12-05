@@ -151,7 +151,7 @@ markup from the Storybook stories, the standalone stylesheets, and `design-syste
 a story, a theme or the docs, run `pnpm build` then `pnpm design-system`, and commit the
 result with the change. CI runs `pnpm design-system --check`, which fails when the committed
 copy is stale. Pages serves it at `/design-system/`; `llms.txt` is the entry point for
-agents. To publish the artifact, upload `design-system/project/` as it is.
+agents. The committed copy carries no font files (the content scan forbids them in the repository) and loads the faces from Google Fonts. To publish the artifact, run `pnpm design-system --publish <a directory outside the repository>`, which writes the same `project/` tree with the Sora, DM Sans and DM Mono files added, and upload that.
 
 ## Setup
 

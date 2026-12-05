@@ -11,6 +11,8 @@
 The `Default` story ([Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-slider--default)):
 
 ```tsx
+const args = { defaultValue: [50], min: 0, max: 100 };
+
 <div style={{ width: "300px" }}>
   <Slider aria-label="Value" {...args} />
 </div>

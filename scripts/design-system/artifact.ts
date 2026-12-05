@@ -212,7 +212,9 @@ export function artifactTokens(
   const styles = ["xs", "sm", "base", "lg", "xl", "2xl", "3xl"]
     .filter((s) => textUse.has(s))
     .map((s) => ({
-      name: `text-${s}`,
+      // `type-`, not `text-`: tokens.css turns each name into a class, and an unlayered
+      // `.text-lg` would override Tailwind's own utility on every component.
+      name: `type-${s}`,
       fontSize: tw.get(`text-${s}`) as string,
       lineHeight: lineHeight(tw.get(`text-${s}--line-height`)) ?? 1.5,
       fontWeight: 400,
@@ -524,7 +526,11 @@ export function componentReadme(c: Component): string {
 
 // ---------------------------------------------------------------- the brand book and its sections
 
-export function brandBook(model: Model, facts: Facts): string {
+export function brandBook(
+  model: Model,
+  facts: Facts,
+  withFonts = false,
+): string {
   const t = model.tables;
   const tilliLight = t.base.tilli.light;
   const brandHex = facts.contrast.length ? "" : "";
@@ -561,7 +567,9 @@ export function brandBook(model: Model, facts: Facts): string {
     ...(model.fonts.length
       ? [
           `- The public site sets them to ${model.fonts.map((f) => `${f.stack.split(",")[0]} (${f.name})`).join(", ")}, from Google Fonts; the tilli wordmark is drawn in Sora SemiBold. Set headings in Sora and everything else in DM Sans.`,
-          "- This system carries those faces as files in `fonts/` (latin and latin-ext; SIL Open Font License 1.1, see `components/NOTICES.txt`), declared by `@font-face` in `tokens.css`. Load `tokens.css`, or copy the files, to get them.",
+          withFonts
+            ? "- This system carries those faces as files in `fonts/` (latin and latin-ext; SIL Open Font License 1.1, see `components/NOTICES.txt`), declared by `@font-face` in `tokens.css`. Load `tokens.css`, or copy the files, to get them."
+            : "- This system names the families and carries no font files: load the three faces from Google Fonts, or supply your own.",
           "- Title parts (`DialogTitle`, `CardTitle` and the like) are set in `--font-header` through the class `font-heading`; use `font-heading` (or `font-header`) for your own headings.",
         ]
       : []),
