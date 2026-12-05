@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "tilli ui-atoms",
+  "description": "React 19 + Tailwind CSS v4 components on Base UI, following the coss ui conventions, with the neutral, tilli, nudge and beacon themes.",
+  "folders": ["packages/ui-atoms/skills", "packages/themes"],
+  "excludeFolders": ["node_modules", "dist", "__tests__", "src"],
+  "excludeFiles": ["CHANGELOG.md"],
+  "rules": [
+    "Use only the parts, props, variants and sizes a component's page lists; one that is not listed does not exist.",
+    "Import each component from its own entry, such as @tilli.dev/ui-atoms/button. The package has no root entry.",
+    "Every part has three exports: the styled part (DialogPopup), the unstyled primitive (DialogPopupPrimitive) and the cva variants object (dialogPopupVariants).",
+    "Compose parts with Base UI's render prop. There is no asChild.",
+    "Colours and the radius are CSS custom properties with Tailwind classes (bg-background, text-muted-foreground); do not hard-code values.",
+    "Keep the theme the project already imports. tilli, nudge and beacon come from @tilli.dev/themes; neutral is @tilli.dev/ui-atoms/styles.css."
+  ]
+}

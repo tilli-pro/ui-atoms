@@ -8,6 +8,7 @@
  *   design-system/README.md, llms.txt, guidelines.md, tokens.md, tokens.json, NOTICES.txt
  *   design-system/components/<name>.md, recipes/<name>.html, css/<theme>.css
  *   design-system/project/**   the claude.ai Design System artifact, in that type's format
+ *   packages/ui-atoms/skills/** the agent skill published inside the npm package (skill.ts)
  */
 import { createHash } from "node:crypto";
 import {
@@ -57,6 +58,7 @@ import {
   tokensJson,
   tokensPage,
 } from "./reference.js";
+import { SKILLS_DIR, skillFiles } from "./skill.js";
 import {
   contrastRows,
   partitionColorValues,
@@ -151,11 +153,21 @@ export interface Options {
   fonts?: boolean;
 }
 
+/** `design-system/` alone; see `generateAll` for the skill written beside it. */
 export async function generate(
   log: (s: string) => void = () => undefined,
   now = new Date(),
   options: Options = {},
 ): Promise<Output> {
+  return (await generateAll(log, now, options)).output;
+}
+
+/** Both trees from one model: `output` for OUT_DIR, `skills` for SKILLS_DIR. */
+export async function generateAll(
+  log: (s: string) => void = () => undefined,
+  now = new Date(),
+  options: Options = {},
+): Promise<{ output: Output; skills: Output }> {
   const out: Output = new Map();
   const model = await collect(log);
 
@@ -444,7 +456,11 @@ export async function generate(
   out.set("README.md", entryReadme(model, facts, listed));
   out.set("llms.txt", llmsTxt(model, listed));
   out.set("index.html", indexHtml(model, listed));
-  return new Map([...out].sort(([a], [b]) => a.localeCompare(b)));
+  log("package skill");
+  return {
+    output: new Map([...out].sort(([a], [b]) => a.localeCompare(b))),
+    skills: skillFiles(model, facts),
+  };
 }
 
 function listDisk(dir: string, base = dir): string[] {
@@ -510,26 +526,39 @@ async function main(): Promise<number> {
     );
     return 0;
   }
-  const output = await generate(log);
+  const { output, skills } = await generateAll(log);
+  const skillsDir = join(ROOT, SKILLS_DIR);
   if (check) {
-    const { changed, missing, extra } = diff(output, dir);
-    if (changed.length + missing.length + extra.length === 0) {
-      console.log(`design-system: up to date (${output.size} files)`);
+    const trees = [
+      { at: OUT_DIR, result: diff(output, dir) },
+      { at: SKILLS_DIR, result: diff(skills, skillsDir) },
+    ];
+    const stale = trees.filter(
+      ({ result }) =>
+        result.changed.length + result.missing.length + result.extra.length,
+    );
+    if (stale.length === 0) {
+      console.log(
+        `design-system: up to date (${output.size} files, ${skills.size} in ${SKILLS_DIR}/)`,
+      );
       return 0;
     }
-    for (const p of changed) console.error(`  changed: ${p}`);
-    for (const p of missing) console.error(`  missing: ${p}`);
-    for (const p of extra) console.error(`  stale:   ${p}`);
+    for (const { at, result } of stale) {
+      for (const p of result.changed) console.error(`  changed: ${at}/${p}`);
+      for (const p of result.missing) console.error(`  missing: ${at}/${p}`);
+      for (const p of result.extra) console.error(`  stale:   ${at}/${p}`);
+    }
     console.error(
-      "design-system: the committed design-system/ is stale — run `pnpm design-system`",
+      `design-system: the committed ${stale.map((t) => `${t.at}/`).join(" and ")} is stale — run \`pnpm design-system\``,
     );
     return 1;
   }
   write(output, dir);
+  write(skills, skillsDir);
   const project = [...output].filter(([p]) => p.startsWith("project/"));
   const bytes = project.reduce((n, [, c]) => n + Buffer.byteLength(c), 0);
   console.log(
-    `design-system: wrote ${output.size} files (${project.length} in project/, ${(bytes / 1024 / 1024).toFixed(2)} MB)`,
+    `design-system: wrote ${output.size} files (${project.length} in project/, ${(bytes / 1024 / 1024).toFixed(2)} MB) and ${skills.size} in ${SKILLS_DIR}/`,
   );
   return 0;
 }

@@ -60,6 +60,22 @@ two colours.
 Every part comes in three flavours: `DialogPopup` (styled), `DialogPopupPrimitive`
 (behaviour + `data-slot`, unstyled) and `dialogPopupVariants` (the cva variants object).
 
+## For coding agents
+
+The package ships its own reference as an agent skill in `skills/ui-atoms/`: a `SKILL.md`
+with the rules and the component index, and one page per component (parts, props, variants,
+`data-slot` values, the stories as code), plus the tokens and the guidelines. It is generated
+from the source at release, so it matches the installed version, and reading it needs no
+network.
+
+Make it visible to your agent once, in the project that installs the package:
+
+    # with TanStack Intent (lists every installed package that ships skills)
+    npx @tanstack/intent@latest install
+
+    # or copy it where your agent looks for skills, and again after an upgrade
+    cp -R node_modules/@tilli.dev/ui-atoms/skills/ui-atoms .claude/skills/
+
 ## Components without an upstream counterpart
 
 Most components track the coss registry at a pinned revision. These do not, and the

@@ -22,8 +22,13 @@ describe("pack-smoke", () => {
     for (const entry of pkg.files) {
       // `dist` is a directory: the stylesheet entrypoint stands in for it, since
       // every other dist file the smoke cares about is covered by an import.
+      // `skills` is one too: the generated skill's entry file stands in for it.
       const expected =
-        entry === "dist" ? "package/dist/styles.css" : `package/${entry}`;
+        entry === "dist"
+          ? "package/dist/styles.css"
+          : entry === "skills"
+            ? "package/skills/ui-atoms/SKILL.md"
+            : `package/${entry}`;
       expect(required).toContain(expected);
     }
   });

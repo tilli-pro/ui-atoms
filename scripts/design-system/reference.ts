@@ -34,6 +34,13 @@ import {
 import type { Component, Model } from "./model.js";
 import type { ExportRecord } from "./probe.js";
 
+/**
+ * Who a page is written for. `reference` is `design-system/`: it also serves static HTML
+ * and the one-page bundle. `package` is the skill shipped inside the npm package, read by
+ * an agent in a React app that has the package installed: no static markup, no bundle.
+ */
+export type Audience = "reference" | "package";
+
 export const MD_HEADER = `<!-- ${GENERATED_NOTE} -->\n\n`;
 const INLINE_MARKUP_LIMIT = 6000;
 
@@ -142,7 +149,8 @@ function partsTable(c: Component): string {
   return rows.join("\n");
 }
 
-function storiesSection(c: Component): string {
+function storiesSection(c: Component, audience: Audience): string {
+  const markup = audience === "reference";
   const out: string[] = [];
   for (const file of c.storyFiles) {
     for (const story of file.stories) {
@@ -154,7 +162,7 @@ function storiesSection(c: Component): string {
       out.push(links.join(" · "));
       if (story.description) out.push("", story.description);
       out.push("", fence("tsx", story.snippet));
-      if (render?.html) {
+      if (markup && render?.html) {
         if (render.html.length <= INLINE_MARKUP_LIMIT)
           out.push(
             "",
@@ -168,7 +176,7 @@ function storiesSection(c: Component): string {
             `Static markup: ${render.html.length} characters, in [the recipe page](../recipes/${c.dir}.html#${anchor(file.id, story.name)}).`,
           );
       }
-      if (render?.popup) {
+      if (markup && render?.popup) {
         if (render.popup.length <= INLINE_MARKUP_LIMIT)
           out.push(
             "",
@@ -182,7 +190,7 @@ function storiesSection(c: Component): string {
             `Popup markup: in [the recipe page](../recipes/${c.dir}.html#${anchor(file.id, story.name)}-open).`,
           );
       }
-      if (render?.error)
+      if (markup && render?.error)
         out.push("", `Not rendered statically: ${render.error}`);
       out.push("");
     }
@@ -202,12 +210,20 @@ function storiesSection(c: Component): string {
 const anchor = (file: string, story: string) =>
   `${file}--${story}`.toLowerCase();
 
-export function componentPage(c: Component, facts: Facts): string {
+export function componentPage(
+  c: Component,
+  facts: Facts,
+  audience: Audience = "reference",
+): string {
   const out: string[] = [MD_HEADER, `# ${c.name}`, ""];
   const meta = [
     `Import: ${code(`import { … } from "${c.subpath}"`)}`,
-    `In the bundle: ${code(`window.${NAMESPACE}.${c.parts[0]?.name ?? c.name}`)} and the other parts`,
-    `Static HTML: ${c.staticMode === "complete" ? "complete (the markup is the component)" : "look-only (behaviour needs React)"}`,
+    ...(audience === "reference"
+      ? [
+          `In the bundle: ${code(`window.${NAMESPACE}.${c.parts[0]?.name ?? c.name}`)} and the other parts`,
+          `Static HTML: ${c.staticMode === "complete" ? "complete (the markup is the component)" : "look-only (behaviour needs React)"}`,
+        ]
+      : []),
     `Source: [${code(`packages/ui-atoms/src/components/${c.dir}/`)}](${sourceUrl(`packages/ui-atoms/src/components/${c.dir}/index.tsx`)})`,
   ];
   out.push(meta.map((m) => `- ${m}`).join("\n"), "");
@@ -264,7 +280,11 @@ export function componentPage(c: Component, facts: Facts): string {
   const variants = variantsSection(c);
   if (variants.trim())
     out.push("## Variants, sizes and class sets", "", variants);
-  out.push("## Examples (from the Storybook stories)", "", storiesSection(c));
+  out.push(
+    "## Examples (from the Storybook stories)",
+    "",
+    storiesSection(c, audience),
+  );
   if (c.source.header)
     out.push(
       "## Maintainers' notes (the source header, verbatim)",
@@ -331,13 +351,17 @@ ${sections.join("\n")}
 
 // ---------------------------------------------------------------- tokens
 
-export function tokensPage(model: Model, facts: Facts): string {
+export function tokensPage(
+  model: Model,
+  facts: Facts,
+  audience: Audience = "reference",
+): string {
   const t = model.tables;
   const out: string[] = [MD_HEADER, "# Tokens", ""];
   out.push(
     "Every colour token is a CSS custom property, written `oklch(L C H)` in the source. Hex is the sRGB equivalent, computed. The neutral theme is `packages/ui-atoms/src/styles/core.css`; tilli, nudge and beacon are `packages/themes/src/<theme>/tokens.css`.",
     "",
-    "Themes are switched by `data-theme` (`light`, `dark`, `system`) and `data-contrast` (`normal`, `high`, `system`) on `<html>` or any element; which theme is chosen is which stylesheet is loaded (`css/<theme>.css`).",
+    `Themes are switched by \`data-theme\` (\`light\`, \`dark\`, \`system\`) and \`data-contrast\` (\`normal\`, \`high\`, \`system\`) on \`<html>\` or any element; which theme is chosen is which stylesheet is loaded (${audience === "reference" ? "`css/<theme>.css`" : "`@tilli.dev/ui-atoms/styles.css` for neutral, `@tilli.dev/themes/<theme>.css` for the others"}).`,
     "",
   );
   for (const theme of THEMES) {
@@ -445,11 +469,20 @@ export function tokensPage(model: Model, facts: Facts): string {
       ),
     );
   out.push("");
-  out.push("## Values the artifact format cannot hold", "");
-  out.push(
-    "`theme-seeded` derives a whole theme from two colours with `color-mix()` and `var()`. Those values are computed in the browser, so `design-system/project/tokens.json` leaves them out:",
-    "",
-  );
+  if (audience === "reference")
+    out.push(
+      "## Values the artifact format cannot hold",
+      "",
+      "`theme-seeded` derives a whole theme from two colours with `color-mix()` and `var()`. Those values are computed in the browser, so `design-system/project/tokens.json` leaves them out:",
+      "",
+    );
+  else
+    out.push(
+      "## Seeded themes",
+      "",
+      "`theme-seeded` derives a whole theme from two colours with `color-mix()` and `var()`. Those values are computed in the browser, so they have no literal value above:",
+      "",
+    );
   for (const r of facts.rejected)
     out.push(`- ${code(`--${r.name}`)} (${r.where}): ${r.reason}`);
   out.push("");

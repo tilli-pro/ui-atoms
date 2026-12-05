@@ -11,6 +11,7 @@ import { colorValueProblem } from "../../scripts/design-system/color.js";
 import {
   diff,
   generate,
+  generateAll,
   type Output,
   write,
 } from "../../scripts/design-system/index.js";
@@ -18,9 +19,10 @@ import { listComponents } from "../../scripts/design-system/sources.js";
 
 const FIXED = new Date("2026-01-01T00:00:00Z");
 let first: Output;
+let skills: Output;
 
 beforeAll(async () => {
-  first = await generate(undefined, FIXED);
+  ({ output: first, skills } = await generateAll(undefined, FIXED));
 }, 180_000);
 
 describe("design-system output", () => {
@@ -135,5 +137,64 @@ describe("design-system output", () => {
     write(small, dir);
     expect(readFileSync(join(dir, "README.md"), "utf8")).toBe("a\n");
     expect(diff(small, dir)).toEqual({ changed: [], missing: [], extra: [] });
+  });
+});
+
+describe("the skill shipped in the package", () => {
+  const page = () => skills.get("ui-atoms/SKILL.md") ?? "";
+
+  it("has a page for every component and nothing outside the skill folder", () => {
+    for (const dir of listComponents())
+      expect(skills.has(`ui-atoms/references/components/${dir}.md`), dir).toBe(
+        true,
+      );
+    for (const path of skills.keys()) expect(path).toMatch(/^ui-atoms\//);
+  });
+
+  it("carries the frontmatter agents and TanStack Intent read", () => {
+    const frontmatter = /^---\n([\s\S]*?)\n---\n/.exec(page())?.[1] ?? "";
+    // The name must be the folder's, and the version the package's own.
+    expect(frontmatter).toMatch(/^name: ui-atoms$/m);
+    const description = JSON.parse(
+      /^description: (".*")$/m.exec(frontmatter)?.[1] ?? '""',
+    ) as string;
+    expect(description.length).toBeGreaterThan(0);
+    expect(description.length).toBeLessThanOrEqual(1024);
+    const pkg = JSON.parse(
+      readFileSync(
+        join(import.meta.dirname, "../../packages/ui-atoms/package.json"),
+        "utf8",
+      ),
+    ) as { name: string; version: string; files: string[]; keywords: string[] };
+    expect(frontmatter).toContain(`  library: "${pkg.name}"`);
+    expect(frontmatter).toContain(`  library_version: "${pkg.version}"`);
+    expect(pkg.files).toContain("skills");
+    expect(pkg.keywords).toContain("tanstack-intent");
+  });
+
+  it("links only to files inside the skill, by relative path", () => {
+    // A copy in .claude/skills/ must still resolve every link from SKILL.md.
+    const links = [...page().matchAll(/\]\(([^)]+)\)/g)].map(
+      (m) => m[1] as string,
+    );
+    expect(links.length).toBeGreaterThan(60);
+    for (const link of links) {
+      expect(link, link).not.toMatch(/^([a-z]+:|\/|\.\.)/);
+      const target = `ui-atoms/${link}`;
+      expect(
+        link.endsWith("/")
+          ? [...skills.keys()].some((p) => p.startsWith(target))
+          : skills.has(target),
+        link,
+      ).toBe(true);
+    }
+  });
+
+  it("leaves out what only the static and one-page routes use", () => {
+    for (const [path, content] of skills) {
+      expect(content.includes("```html"), path).toBe(false);
+      expect(content.includes("window.UiAtoms"), path).toBe(false);
+      expect(/\]\(\.\.\/recipes\//.test(content), path).toBe(false);
+    }
   });
 });
