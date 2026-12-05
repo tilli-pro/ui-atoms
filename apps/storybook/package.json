@@ -1,17 +1,17 @@
 {
   "name": "storybook",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "storybook dev -p 6006",
     "build": "storybook build --quiet",
-    "typecheck": "tsc --noEmit",
+    "dev": "storybook dev -p 6006",
     "lint": "biome check .",
+    "serve": "http-server storybook-static -p 6007 -s",
     "test:stories": "vitest run --project storybook",
+    "typecheck": "tsc --noEmit",
     "visual": "playwright test --config playwright.config.ts",
-    "visual:update": "playwright test --config playwright.config.ts --update-snapshots",
-    "serve": "http-server storybook-static -p 6007 -s"
+    "visual:update": "playwright test --config playwright.config.ts --update-snapshots"
   },
   "dependencies": {
     "@tilli.dev/themes": "workspace:^",
@@ -21,6 +21,8 @@
   },
   "devDependencies": {
     "@base-ui/react": "catalog:",
+    "@daypicker/react": "catalog:",
+    "@headless-tree/core": "catalog:",
     "@playwright/test": "catalog:",
     "@storybook/addon-a11y": "catalog:",
     "@storybook/addon-docs": "catalog:",
@@ -33,8 +35,6 @@
     "@vitejs/plugin-react": "catalog:",
     "@vitest/browser-playwright": "catalog:",
     "embla-carousel-react": "catalog:",
-    "@daypicker/react": "catalog:",
-    "@headless-tree/core": "catalog:",
     "http-server": "catalog:",
     "motion": "catalog:",
     "playwright": "catalog:",

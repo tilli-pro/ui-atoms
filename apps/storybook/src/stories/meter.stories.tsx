@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Meter,
   MeterIndicator,
@@ -6,6 +5,7 @@ import {
   MeterTrack,
   MeterValue,
 } from "@tilli.dev/ui-atoms/meter";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Meter",

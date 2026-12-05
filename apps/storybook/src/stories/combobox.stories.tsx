@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Combobox,
   ComboboxChip,
@@ -11,6 +10,7 @@ import {
   ComboboxList,
   ComboboxPopup,
 } from "@tilli.dev/ui-atoms/combobox";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, userEvent, waitFor, within } from "storybook/test";
 
 const meta = {

@@ -25,7 +25,7 @@ function CardPrimitive({ render, ...props }: CardPrimitiveProps) {
 }
 
 const cardVariants = cva({
-  base: "relative flex flex-col rounded-2xl border bg-card not-dark:bg-clip-padding text-card-foreground shadow-xs/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-2xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "bg-card text-card-foreground relative flex flex-col rounded-2xl border shadow-xs/5 not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-2xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 export type CardProps = CardPrimitiveProps;
@@ -47,7 +47,7 @@ function CardFramePrimitive({ render, ...props }: CardFramePrimitiveProps) {
 }
 
 const cardFrameVariants = cva({
-  base: "relative flex flex-col rounded-2xl border bg-card not-dark:bg-clip-padding text-card-foreground shadow-xs/5 [--clip-bottom:-1rem] [--clip-top:-1rem] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-2xl)-1px)] before:bg-muted/72 before:shadow-[0_1px_--theme(--color-black/4%)] has-data-[slot=table-container]:overflow-hidden *:data-[slot=card]:-m-px *:data-[slot=table-container]:-m-px *:data-[slot=table-container]:w-[calc(100%+2px)] *:not-first:data-[slot=card]:rounded-t-xl *:not-last:data-[slot=card]:rounded-b-xl *:data-[slot=card]:bg-clip-padding *:data-[slot=card]:shadow-none *:data-[slot=card]:before:hidden *:not-first:data-[slot=card]:before:rounded-t-[calc(var(--radius-xl)-1px)] *:not-last:data-[slot=card]:before:rounded-b-[calc(var(--radius-xl)-1px)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] *:data-[slot=card]:[clip-path:inset(var(--clip-top)_1px_var(--clip-bottom)_1px_round_calc(var(--radius-2xl)-1px))] *:data-[slot=card]:last:[--clip-bottom:1px] *:data-[slot=card]:first:[--clip-top:1px]",
+  base: "bg-card text-card-foreground before:bg-muted/72 relative flex flex-col rounded-2xl border shadow-xs/5 [--clip-bottom:-1rem] [--clip-top:-1rem] not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-2xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-data-[slot=table-container]:overflow-hidden *:data-[slot=card]:-m-px *:data-[slot=card]:bg-clip-padding *:data-[slot=card]:shadow-none *:data-[slot=card]:[clip-path:inset(var(--clip-top)_1px_var(--clip-bottom)_1px_round_calc(var(--radius-2xl)-1px))] *:not-first:data-[slot=card]:rounded-t-xl *:not-last:data-[slot=card]:rounded-b-xl *:data-[slot=card]:before:hidden *:not-first:data-[slot=card]:before:rounded-t-[calc(var(--radius-xl)-1px)] *:not-last:data-[slot=card]:before:rounded-b-[calc(var(--radius-xl)-1px)] *:data-[slot=card]:first:[--clip-top:1px] *:data-[slot=card]:last:[--clip-bottom:1px] *:data-[slot=table-container]:-m-px *:data-[slot=table-container]:w-[calc(100%+2px)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 export type CardFrameProps = CardFramePrimitiveProps;
@@ -113,7 +113,7 @@ function CardFrameTitlePrimitive({
 }
 
 const cardFrameTitleVariants = cva({
-  base: "self-center font-semibold text-sm",
+  base: "self-center text-sm font-semibold",
 });
 
 export type CardFrameTitleProps = CardFrameTitlePrimitiveProps;
@@ -146,7 +146,7 @@ function CardFrameDescriptionPrimitive({
 }
 
 const cardFrameDescriptionVariants = cva({
-  base: "self-center text-muted-foreground text-sm",
+  base: "text-muted-foreground self-center text-sm",
 });
 
 export type CardFrameDescriptionProps = CardFrameDescriptionPrimitiveProps;
@@ -181,7 +181,7 @@ function CardFrameActionPrimitive({
 }
 
 const cardFrameActionVariants = cva({
-  base: "col-start-2 nth-3:row-span-2 nth-3:row-start-1 inline-flex self-center justify-self-end",
+  base: "col-start-2 inline-flex self-center justify-self-end nth-3:row-span-2 nth-3:row-start-1",
 });
 
 export type CardFrameActionProps = CardFrameActionPrimitiveProps;
@@ -271,7 +271,7 @@ function CardTitlePrimitive({ render, ...props }: CardTitlePrimitiveProps) {
 }
 
 const cardTitleVariants = cva({
-  base: "font-heading font-semibold text-lg leading-none",
+  base: "font-heading text-lg leading-none font-semibold",
 });
 
 export type CardTitleProps = CardTitlePrimitiveProps;
@@ -361,7 +361,7 @@ function CardPanelPrimitive({ render, ...props }: CardPanelPrimitiveProps) {
 const cardPanelVariants = cva({
   // CRD-2: as with CardHeader, these `in-[…]` selectors depend on the coss
   // slot names of this part and its siblings.
-  base: "flex-1 p-6 in-[[data-slot=card]:has(>[data-slot=card-header]:not(.border-b))]:pt-0 in-[[data-slot=card]:has(>[data-slot=card-footer]:not(.border-t))]:pb-0",
+  base: "flex-1 p-6 in-[[data-slot=card]:has(>[data-slot=card-footer]:not(.border-t))]:pb-0 in-[[data-slot=card]:has(>[data-slot=card-header]:not(.border-b))]:pt-0",
 });
 
 export type CardPanelProps = CardPanelPrimitiveProps;

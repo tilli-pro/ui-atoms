@@ -23,9 +23,9 @@ export function useChatPopupDismissal(
       if (!(event.target instanceof Element)) return;
       if (event.target.closest('[role="menu"], [data-slot="popover-popup"]'))
         return;
-      if (event instanceof KeyboardEvent) {
-        if (
-          event.defaultPrevented ||
+      if (
+        event instanceof KeyboardEvent &&
+        (event.defaultPrevented ||
           ![
             "ArrowUp",
             "ArrowDown",
@@ -42,10 +42,9 @@ export function useChatPopupDismissal(
           event.metaKey ||
           event.target.closest(
             "input, textarea, select, button, a, [contenteditable], [role=menu], [role=listbox], [role=combobox], [role=slider], [role=tablist]",
-          )
-        )
-          return;
-      }
+          ))
+      )
+        return;
       const isScrollable = (element: Element): boolean => {
         const style = getComputedStyle(element);
         const page = element === ownerDocument.scrollingElement;

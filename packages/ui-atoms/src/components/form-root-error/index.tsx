@@ -5,7 +5,7 @@ import { cn } from "../../utils.js";
 import { Card, CardDescription, CardHeader, CardTitle } from "../card/index.js";
 
 const formRootErrorVariants = cva({
-  base: "text-[0.8rem] font-medium text-destructive text-center",
+  base: "text-destructive text-center text-[0.8rem] font-medium",
   variants: {
     variant: { default: "", card: "text-primary" },
     size: { default: "", sm: "text-sm", md: "text-base", lg: "text-lg" },

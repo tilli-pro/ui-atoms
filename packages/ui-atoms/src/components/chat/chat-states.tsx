@@ -36,7 +36,7 @@ export function ChatEmptyState({
   return (
     <Empty className="min-h-64 gap-4 py-10 md:py-10" role="status">
       <EmptyHeader>
-        <EmptyMedia className="mb-2 bg-popover" variant="icon">
+        <EmptyMedia className="bg-popover mb-2" variant="icon">
           {icon}
         </EmptyMedia>
         <EmptyTitle>{title}</EmptyTitle>
@@ -109,12 +109,12 @@ export function ChatStatusBar({
 }): ReactElement {
   return (
     <div
-      className="flex shrink-0 items-center justify-between gap-3 border-border/60 border-y bg-muted/72 px-5 py-2.5"
+      className="border-border/60 bg-muted/72 flex shrink-0 items-center justify-between gap-3 border-y px-5 py-2.5"
       role="status"
     >
       <div className="text-xs">
         <p className="m-0 font-medium">{title}</p>
-        <p className="m-0 mt-1 text-muted-foreground">{description}</p>
+        <p className="text-muted-foreground m-0 mt-1">{description}</p>
       </div>
       {action}
     </div>

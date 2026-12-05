@@ -2,17 +2,17 @@
   "name": "@tilli.dev/themes",
   "version": "1.1.0",
   "description": "Themes for @tilli.dev/ui-atoms: the tilli brand palette, beacon, which adds a spectrum for telling an application's sections apart, and nudge, the Nudge product's palette",
-  "type": "module",
-  "license": "MIT",
   "homepage": "https://tilli-pro.github.io/ui-atoms/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tilli-pro/ui-atoms.git",
     "directory": "packages/themes"
   },
-  "publishConfig": { "access": "public", "provenance": true },
-  "sideEffects": ["**/*.css"],
-  "files": ["dist", "README.md", "LICENSE"],
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "type": "module",
   "exports": {
     "./package.json": "./package.json",
     "./tilli.css": "./dist/tilli.css",
@@ -22,15 +22,16 @@
     "./nudge.css": "./dist/nudge.css",
     "./nudge/tokens.css": "./dist/nudge/tokens.css"
   },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "build": "rm -rf dist && cp -R src dist && cp ../../LICENSE .",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "biome check .",
-    "test": "vitest run"
-  },
-  "peerDependencies": {
-    "@tilli.dev/ui-atoms": "workspace:^",
-    "tailwindcss": "^4.1.0"
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
     "@tailwindcss/node": "catalog:",
@@ -40,5 +41,13 @@
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "peerDependencies": {
+    "@tilli.dev/ui-atoms": "workspace:^",
+    "tailwindcss": "^4.1.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }

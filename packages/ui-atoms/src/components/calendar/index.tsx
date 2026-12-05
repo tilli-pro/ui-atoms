@@ -50,7 +50,7 @@ import {
 // particle's, verbatim. Without `showTime` the day picker renders as before.
 
 const calendarButtonVariants = cva({
-  base: "relative flex size-(--cell-size) items-center justify-center rounded-lg text-foreground text-sm not-in-data-selected:hover:bg-accent disabled:pointer-events-none disabled:opacity-64 [&_svg:not([class*='opacity-'])]:opacity-80 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "text-foreground not-in-data-selected:hover:bg-accent relative flex size-(--cell-size) items-center justify-center rounded-lg text-sm disabled:pointer-events-none disabled:opacity-64 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='opacity-'])]:opacity-80 [&_svg:not([class*='size-'])]:size-4",
 });
 
 const calendarVariants = cva({
@@ -58,7 +58,7 @@ const calendarVariants = cva({
 });
 
 const calendarTimeVariants = cva({
-  base: "flex w-0 min-w-full flex-row items-center gap-3 *:data-[slot=field-label]:whitespace-nowrap *:data-[slot=field-label]:text-xs",
+  base: "flex w-0 min-w-full flex-row items-center gap-3 *:data-[slot=field-label]:text-xs *:data-[slot=field-label]:whitespace-nowrap",
 });
 
 const times = Array.from({ length: 96 }, (_, i) => {
@@ -263,7 +263,7 @@ function CalendarDayPicker({
     // `disabled`/`aria-disabled` day is exactly that.
     day_button: cn(
       buttonClassNames,
-      "in-data-disabled:pointer-events-none in-[.range-middle]:rounded-none in-[.range-end:not(.range-start)]:rounded-s-none in-[.range-start:not(.range-end)]:rounded-e-none in-[.range-middle]:in-data-selected:bg-accent in-data-selected:bg-primary in-[.range-middle]:in-data-selected:text-foreground in-data-disabled:text-muted-foreground/72 in-data-outside:text-muted-foreground in-data-selected:in-data-outside:text-primary-foreground in-data-selected:text-primary-foreground in-data-disabled:line-through outline-none in-[[data-selected]:not(.range-middle)]:transition-[border-radius,box-shadow] focus-visible:z-1 focus-visible:ring-[3px] focus-visible:ring-ring/50",
+      "in-[.range-middle]:in-data-selected:bg-accent in-data-selected:bg-primary in-[.range-middle]:in-data-selected:text-foreground in-data-disabled:text-muted-foreground/72 in-data-outside:text-muted-foreground in-data-selected:in-data-outside:text-primary-foreground in-data-selected:text-primary-foreground focus-visible:ring-ring/50 outline-none focus-visible:z-1 focus-visible:ring-[3px] in-data-disabled:pointer-events-none in-data-disabled:line-through in-[.range-end:not(.range-start)]:rounded-s-none in-[.range-middle]:rounded-none in-[.range-start:not(.range-end)]:rounded-e-none in-[[data-selected]:not(.range-middle)]:transition-[border-radius,box-shadow]",
     ),
     dropdown: "absolute bg-popover inset-0 opacity-0",
     dropdown_root:
@@ -309,6 +309,8 @@ function CalendarDayPicker({
   );
 
   const defaultComponents = {
+    // biome-ignore lint/correctness/noComponentHookFactories: coss base shape; the chevron closes over nothing and holds no state.
+    // biome-ignore lint/correctness/noNestedComponentDefinitions: as above.
     Chevron: ({
       className: chevronClassName,
       orientation,

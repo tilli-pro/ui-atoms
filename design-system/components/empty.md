@@ -60,7 +60,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: flex w-full min-w-0 max-w-sm flex-col items-center gap-4 text-balance text-sm
+base: flex w-full max-w-sm min-w-0 flex-col items-center gap-4 text-sm text-balance
 ```
 
 </details>
@@ -71,7 +71,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: text-muted-foreground text-sm [&>a:hover]:text-primary [&>a]:underline [&>a]:underline-offset-4 [[data-slot=empty-title]+&]:mt-1
+base: text-muted-foreground [&>a:hover]:text-primary text-sm [&>a]:underline [&>a]:underline-offset-4 [[data-slot=empty-title]+&]:mt-1
 ```
 
 </details>
@@ -106,7 +106,7 @@ base: relative mb-6
 ```text
 base: flex shrink-0 items-center justify-center [&_svg]:pointer-events-none [&_svg]:shrink-0
 variant=default: bg-transparent
-variant=icon: relative flex size-9 shrink-0 items-center justify-center rounded-md border bg-card not-dark:bg-clip-padding text-foreground shadow-sm/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&_svg:not([class*='size-'])]:size-4.5
+variant=icon: bg-card text-foreground relative flex size-9 shrink-0 items-center justify-center rounded-md border shadow-sm/5 not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&_svg:not([class*='size-'])]:size-4.5
 ```
 
 </details>
@@ -117,7 +117,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: font-bold font-heading text-xl
+base: font-heading text-xl font-bold
 ```
 
 </details>
@@ -128,7 +128,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: flex min-w-0 flex-1 flex-col items-center justify-center gap-6 text-balance px-6 py-12 text-center md:py-20
+base: flex min-w-0 flex-1 flex-col items-center justify-center gap-6 px-6 py-12 text-center text-balance md:py-20
 ```
 
 </details>
@@ -156,7 +156,7 @@ base: flex min-w-0 flex-1 flex-col items-center justify-center gap-6 text-balanc
 Static markup (rendered from this story):
 
 ```html
-<div data-slot="empty" class="flex min-w-0 flex-1 flex-col items-center justify-center gap-6 text-balance px-6 py-12 text-center md:py-20"><div data-slot="empty-header" class="flex max-w-sm flex-col items-center text-center"><div class="relative mb-6" data-slot="empty-media" data-variant="icon"><div aria-hidden="true" class="[&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 flex size-9 shrink-0 items-center justify-center rounded-md border bg-card not-dark:bg-clip-padding text-foreground before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&amp;_svg:not([class*='size-'])]:size-4.5 pointer-events-none absolute bottom-px origin-bottom-left -translate-x-0.5 -rotate-10 scale-84 shadow-none"></div><div aria-hidden="true" class="[&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 flex size-9 shrink-0 items-center justify-center rounded-md border bg-card not-dark:bg-clip-padding text-foreground before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&amp;_svg:not([class*='size-'])]:size-4.5 pointer-events-none absolute bottom-px origin-bottom-right translate-x-0.5 rotate-10 scale-84 shadow-none"></div><div class="[&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 relative flex size-9 shrink-0 items-center justify-center rounded-md border bg-card not-dark:bg-clip-padding text-foreground shadow-sm/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&amp;_svg:not([class*='size-'])]:size-4.5">📭</div></div><div data-slot="empty-title" class="font-bold font-heading text-xl">No results</div><div data-slot="empty-description" class="text-muted-foreground text-sm [&amp;&gt;a:hover]:text-primary [&amp;&gt;a]:underline [&amp;&gt;a]:underline-offset-4 [[data-slot=empty-title]+&amp;]:mt-1">No items match your search criteria.</div></div><div data-slot="empty-content" class="flex w-full min-w-0 max-w-sm flex-col items-center gap-4 text-balance text-sm"><p>Try adjusting your filters.</p></div></div>
+<div data-slot="empty" class="flex min-w-0 flex-1 flex-col items-center justify-center gap-6 px-6 py-12 text-center text-balance md:py-20"><div data-slot="empty-header" class="flex max-w-sm flex-col items-center text-center"><div class="relative mb-6" data-slot="empty-media" data-variant="icon"><div aria-hidden="true" class="[&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-card text-foreground flex size-9 shrink-0 items-center justify-center rounded-md border not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&amp;_svg:not([class*='size-'])]:size-4.5 pointer-events-none absolute bottom-px origin-bottom-left -translate-x-0.5 scale-84 -rotate-10 shadow-none"></div><div aria-hidden="true" class="[&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-card text-foreground flex size-9 shrink-0 items-center justify-center rounded-md border not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&amp;_svg:not([class*='size-'])]:size-4.5 pointer-events-none absolute bottom-px origin-bottom-right translate-x-0.5 scale-84 rotate-10 shadow-none"></div><div class="[&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-card text-foreground relative flex size-9 shrink-0 items-center justify-center rounded-md border shadow-sm/5 not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-md)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)] [&amp;_svg:not([class*='size-'])]:size-4.5">📭</div></div><div data-slot="empty-title" class="font-heading text-xl font-bold">No results</div><div data-slot="empty-description" class="text-muted-foreground [&amp;&gt;a:hover]:text-primary text-sm [&amp;&gt;a]:underline [&amp;&gt;a]:underline-offset-4 [[data-slot=empty-title]+&amp;]:mt-1">No items match your search criteria.</div></div><div data-slot="empty-content" class="flex w-full max-w-sm min-w-0 flex-col items-center gap-4 text-sm text-balance"><p>Try adjusting your filters.</p></div></div>
 ```
 
 ## Maintainers' notes (the source header, verbatim)

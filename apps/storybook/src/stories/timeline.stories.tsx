@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Timeline,
   TimelineContent,
@@ -9,6 +8,7 @@ import {
   TimelineSeparator,
   TimelineTitle,
 } from "@tilli.dev/ui-atoms/timeline";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Timeline",

@@ -605,7 +605,6 @@ class Extractor {
         node.init
       )
         locals.set(node.id.name, unwrap(node.init));
-      return;
     });
     const direct: string[] = [];
     let spread: string[] | null = null;
@@ -811,7 +810,6 @@ class Extractor {
           !scope.has(node.id.name)
         )
           scope.set(node.id.name, node.init);
-        return;
       });
       this.visit(f.body, name, null, scope);
     }

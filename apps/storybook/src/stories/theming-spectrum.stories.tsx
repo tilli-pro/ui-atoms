@@ -1,5 +1,5 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Card } from "@tilli.dev/ui-atoms/card";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Spectrum",
@@ -69,23 +69,23 @@ function Swatches({ mode }: { mode: "light" | "dark" }) {
     <div
       className={
         mode === "light"
-          ? "theme-beacon-light theme-mode-light bg-background p-6 text-foreground"
-          : "theme-beacon-dark theme-mode-dark bg-background p-6 text-foreground"
+          ? "theme-beacon-light theme-mode-light bg-background text-foreground p-6"
+          : "theme-beacon-dark theme-mode-dark bg-background text-foreground p-6"
       }
     >
       <div className="grid grid-cols-4 gap-3">
         {SPECTRUM.map((color) => (
           <div
-            className="flex w-36 flex-col overflow-hidden rounded-lg border bg-card"
+            className="bg-card flex w-36 flex-col overflow-hidden rounded-lg border"
             key={color.name}
           >
             <div
-              className={`flex h-16 items-center justify-center font-medium text-sm ${color.fill}`}
+              className={`flex h-16 items-center justify-center text-sm font-medium ${color.fill}`}
             >
               {color.name}
             </div>
             <div
-              className={`px-3 py-2 font-medium text-sm ${color.tint} ${color.text}`}
+              className={`px-3 py-2 text-sm font-medium ${color.tint} ${color.text}`}
             >
               Section text
             </div>

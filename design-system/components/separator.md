@@ -34,7 +34,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: shrink-0 bg-border data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch
+base: bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch
 ```
 
 </details>
@@ -55,7 +55,7 @@ base: shrink-0 bg-border data-[orientation=horizontal]:h-px data-[orientation=ho
 Static markup (rendered from this story):
 
 ```html
-<div style="width: 300px;"><p>Content above</p><div data-orientation="horizontal" role="separator" aria-orientation="horizontal" data-slot="separator" class="shrink-0 bg-border data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch"></div><p>Content below</p></div>
+<div style="width: 300px;"><p>Content above</p><div data-orientation="horizontal" role="separator" aria-orientation="horizontal" data-slot="separator" class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch"></div><p>Content below</p></div>
 ```
 
 ### Vertical
@@ -79,5 +79,5 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<div style="display: flex; gap: 1rem; height: 40px; align-items: center;"><span>Left</span><div data-orientation="vertical" role="separator" aria-orientation="vertical" data-slot="separator" class="shrink-0 bg-border data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch"></div><span>Right</span></div>
+<div style="display: flex; gap: 1rem; height: 40px; align-items: center;"><span>Left</span><div data-orientation="vertical" role="separator" aria-orientation="vertical" data-slot="separator" class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch"></div><span>Right</span></div>
 ```

@@ -41,7 +41,6 @@ export function findRecipeModule(
   if (existsSync(file)) return { slug, path: file, dir: false };
   const index = join(recipesDir, slug, "index.tsx");
   if (existsSync(index)) return { slug, path: index, dir: true };
-  return;
 }
 
 /** Where the module lives on disk: the file, or the whole folder of a folder recipe. */

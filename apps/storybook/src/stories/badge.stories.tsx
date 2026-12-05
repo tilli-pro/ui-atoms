@@ -1,5 +1,5 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Badge } from "@tilli.dev/ui-atoms/badge";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { VariantMatrix } from "../helpers/variant-matrix";
 
 const VARIANTS = [

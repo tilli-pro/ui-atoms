@@ -82,7 +82,7 @@ export function ChatMessage({
               own && "flex-row-reverse",
             )}
           >
-            <div className="relative min-w-0 max-w-[83%] shrink">
+            <div className="relative max-w-[83%] min-w-0 shrink">
               <ChatMessageBubble
                 {...bubbleProps}
                 animateEntrance={animateEntrance}

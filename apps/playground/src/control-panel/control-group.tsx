@@ -65,10 +65,10 @@ export const ControlGroup: React.FC<{
             } as React.CSSProperties
           }
         />
-        <CollapsibleTrigger className="group ml-auto flex flex-1 cursor-pointer items-center gap-1.5 text-right font-mono font-thin text-[10px] text-muted-foreground uppercase outline-none">
+        <CollapsibleTrigger className="group text-muted-foreground ml-auto flex flex-1 cursor-pointer items-center gap-1.5 text-right font-mono text-[10px] font-thin uppercase outline-none">
           <ChevronDownIcon className="size-3 shrink-0 opacity-80 transition-transform duration-200 ease-in-out group-data-panel-open:rotate-180" />
           <span>{label}</span>
-          <span className="h-px flex-1 bg-border" />
+          <span className="bg-border h-px flex-1" />
         </CollapsibleTrigger>
       </div>
       <CollapsibleContent>

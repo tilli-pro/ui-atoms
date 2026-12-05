@@ -277,7 +277,7 @@ export function Rail({
                     alt=""
                     src="https://avatars.githubusercontent.com/u/2670350"
                   />
-                  <AvatarFallback className="rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
+                  <AvatarFallback className="bg-sidebar-primary text-sidebar-primary-foreground rounded-lg">
                     JD
                   </AvatarFallback>
                 </Avatar>

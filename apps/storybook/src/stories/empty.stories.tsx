@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Empty,
   EmptyContent,
@@ -7,6 +6,7 @@ import {
   EmptyMedia,
   EmptyTitle,
 } from "@tilli.dev/ui-atoms/empty";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Empty",

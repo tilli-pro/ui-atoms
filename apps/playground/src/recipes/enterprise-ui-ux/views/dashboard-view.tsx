@@ -62,7 +62,7 @@ export function DashboardView({
   return (
     <div className="flex flex-col gap-6">
       <header className="flex flex-col gap-1">
-        <h1 className="flex items-center gap-2 font-semibold text-2xl">
+        <h1 className="flex items-center gap-2 text-2xl font-semibold">
           <Icon className="size-6" />
           {title}
         </h1>
@@ -87,7 +87,7 @@ export function DashboardView({
                 )}
               </CardTitle>
             </CardHeader>
-            <CardContent className="flex flex-wrap items-center gap-1.5 text-muted-foreground text-xs">
+            <CardContent className="text-muted-foreground flex flex-wrap items-center gap-1.5 text-xs">
               {t(stat.hint)}
               {stat.gap ? <GapBadge id={stat.gap} /> : null}
             </CardContent>

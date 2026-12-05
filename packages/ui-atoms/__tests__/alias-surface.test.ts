@@ -1,3 +1,4 @@
+// biome-ignore-all lint/suspicious/noExportsInTest: the two parsers are exported for the other tests that share them.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";

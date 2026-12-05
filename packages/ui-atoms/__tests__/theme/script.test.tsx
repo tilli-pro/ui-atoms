@@ -1,3 +1,4 @@
+// biome-ignore-all lint/nursery/noImpliedEval: the test runs the generated theme script the way a browser runs an inline script.
 import { render } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import {

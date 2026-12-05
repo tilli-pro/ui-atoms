@@ -104,7 +104,6 @@ function applied<R extends string>(
     if (on === "" || systemOn === "") return axis.on;
     if (off === "" || systemOff === "") return axis.off;
   }
-  return;
 }
 
 function resolve<R extends string>(axis: Axis<R>, el: HTMLElement | null): R {

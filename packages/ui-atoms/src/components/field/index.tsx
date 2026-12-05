@@ -29,7 +29,7 @@ function Field({ className, ...props }: FieldProps) {
 
 /** LBL-2: the dead `peer-disabled:` hook is the base's `data-disabled:`. */
 const fieldLabelVariants = cva({
-  base: "inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground data-disabled:opacity-64 sm:text-sm/4",
+  base: "text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium data-disabled:opacity-64 sm:text-sm/4",
 });
 
 export type FieldLabelPrimitiveProps = BaseUIField.Label.Props;

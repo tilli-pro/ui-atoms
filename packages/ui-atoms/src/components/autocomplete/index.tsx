@@ -14,11 +14,11 @@ import { ScrollArea } from "../scroll-area/index.js";
 // the fix.
 
 const autocompleteInputGroupVariants = cva({
-  base: "relative not-has-[>*.w-full]:w-fit w-full text-foreground has-disabled:opacity-64",
+  base: "text-foreground relative w-full not-has-[>*.w-full]:w-fit has-disabled:opacity-64",
 });
 
 const autocompleteStartAddonVariants = cva({
-  base: "pointer-events-none absolute inset-y-0 start-px z-10 flex items-center ps-[calc(--spacing(3)-1px)] opacity-80 has-[+[data-size=sm]]:ps-[calc(--spacing(2.5)-1px)] [&_svg:not([class*='size-'])]:size-4 [&_svg]:-mx-0.5",
+  base: "pointer-events-none absolute inset-y-0 start-px z-10 flex items-center ps-[calc(--spacing(3)-1px)] opacity-80 has-[+[data-size=sm]]:ps-[calc(--spacing(2.5)-1px)] [&_svg]:-mx-0.5 [&_svg:not([class*='size-'])]:size-4",
 });
 
 const autocompleteInputVariants = cva({
@@ -32,14 +32,14 @@ const autocompleteInputVariants = cva({
     },
     startAddon: {
       false: "",
-      true: "data-[size=sm]:*:data-[slot=autocomplete-input]:ps-[calc(--spacing(7)-1px)] *:data-[slot=autocomplete-input]:ps-[calc(--spacing(8)-1px)]",
+      true: "*:data-[slot=autocomplete-input]:ps-[calc(--spacing(8)-1px)] data-[size=sm]:*:data-[slot=autocomplete-input]:ps-[calc(--spacing(7)-1px)]",
     },
   },
 });
 
 /** The trigger and the clear button share one class set in the base. */
 const autocompleteAffordanceVariants = cva({
-  base: "absolute top-1/2 inline-flex size-7 shrink-0 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md border border-transparent opacity-80 outline-none transition-colors pointer-coarse:after:absolute pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 hover:opacity-100 has-[+[data-slot=autocomplete-clear]]:hidden [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "absolute top-1/2 inline-flex size-7 shrink-0 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md border border-transparent opacity-80 transition-colors outline-none hover:opacity-100 has-[+[data-slot=autocomplete-clear]]:hidden pointer-coarse:after:absolute pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   defaultVariants: { size: "default" },
   variants: { size: { default: "end-0.5", sm: "end-0" } },
 });
@@ -49,25 +49,25 @@ const autocompleteAffordanceVariants = cva({
 // `has-` variants; the base kept `transition-[scale,opacity]` but dropped the
 // rules that give it something to transition.
 const autocompletePopupFrameVariants = cva({
-  base: "relative flex max-h-full min-w-(--anchor-width) max-w-(--available-width) origin-(--transform-origin) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-data-ending-style:scale-98 has-data-starting-style:scale-98 has-data-ending-style:opacity-0 has-data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "bg-popover relative flex max-h-full max-w-(--available-width) min-w-(--anchor-width) origin-(--transform-origin) rounded-lg border shadow-lg/5 transition-[scale,opacity] not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-data-ending-style:scale-98 has-data-ending-style:opacity-0 has-data-starting-style:scale-98 has-data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 const autocompleteItemVariants = cva({
-  base: "flex min-h-7 cursor-default select-none items-center rounded-sm px-2 py-1 text-sm outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64",
+  base: "data-highlighted:bg-accent data-highlighted:text-accent-foreground flex min-h-7 cursor-default items-center rounded-sm px-2 py-1 text-sm outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64",
 });
 
 const autocompleteSeparatorVariants = cva({
-  base: "mx-2 my-1 h-px bg-border last:hidden",
+  base: "bg-border mx-2 my-1 h-px last:hidden",
 });
 
 const autocompleteGroupVariants = cva({ base: "[[role=group]+&]:mt-1.5" });
 
 const autocompleteGroupLabelVariants = cva({
-  base: "px-2 py-1.5 font-medium text-muted-foreground text-xs",
+  base: "text-muted-foreground px-2 py-1.5 text-xs font-medium",
 });
 
 const autocompleteEmptyVariants = cva({
-  base: "not-empty:p-2 text-center text-muted-foreground text-sm",
+  base: "text-muted-foreground text-center text-sm not-empty:p-2",
 });
 
 const autocompleteListVariants = cva({
@@ -75,11 +75,11 @@ const autocompleteListVariants = cva({
 });
 
 const autocompleteClearVariants = cva({
-  base: "absolute end-0.5 top-1/2 inline-flex size-7 shrink-0 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md border border-transparent opacity-80 outline-none transition-[color,background-color,box-shadow,opacity] pointer-coarse:after:absolute pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 hover:opacity-100 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "absolute end-0.5 top-1/2 inline-flex size-7 shrink-0 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md border border-transparent opacity-80 transition-[color,background-color,box-shadow,opacity] outline-none hover:opacity-100 pointer-coarse:after:absolute pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
 });
 
 const autocompleteStatusVariants = cva({
-  base: "px-3 py-2 font-medium text-muted-foreground text-xs empty:m-0 empty:p-0",
+  base: "text-muted-foreground px-3 py-2 text-xs font-medium empty:m-0 empty:p-0",
 });
 
 const Autocomplete = BaseUIAutocomplete.Root;
@@ -261,7 +261,7 @@ function AutocompletePopupPrimitive({
       >
         <span className={frameClassName}>
           <BaseUIAutocomplete.Popup
-            className="flex max-h-[min(var(--available-height),23rem)] flex-1 flex-col text-foreground"
+            className="text-foreground flex max-h-[min(var(--available-height),23rem)] flex-1 flex-col"
             data-slot="autocomplete-popup"
             {...props}
           >

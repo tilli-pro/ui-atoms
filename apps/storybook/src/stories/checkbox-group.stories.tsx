@@ -1,8 +1,8 @@
 import { useState } from "react";
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Checkbox } from "@tilli.dev/ui-atoms/checkbox";
 import { CheckboxGroup } from "@tilli.dev/ui-atoms/checkbox-group";
 import { Label } from "@tilli.dev/ui-atoms/label";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, userEvent, within } from "storybook/test";
 
 const meta = {

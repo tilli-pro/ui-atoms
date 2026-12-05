@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Input } from "@tilli.dev/ui-atoms/input";
 import {
   InputGroup,
   InputGroupAddon,
   InputGroupInput,
 } from "@tilli.dev/ui-atoms/input-group";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Input",

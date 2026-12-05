@@ -555,7 +555,7 @@ export function brandBook(
     "- The brand is three tokens beside it: `--brand` (solid fills and tints, the same blue in light and dark), `--brand-foreground` (brand-coloured text and icons on a surface, lighter in dark) and `--brand-illustration` (illustration and gradients only, never behind text).",
     `- ${code('<Button variant="brand">')} is the one component that uses the brand fill, with white text. Keep it to one per view.`,
     "- Status has its own pairs: `--destructive`, `--success`, `--warning`, `--info` fill; their `-foreground` tokens are the colour as text on `background` and `card`.",
-    "- Surfaces: \`--background\` (page), \`--card\`, \`--popover\`, \`--muted\`, \`--secondary\`, \`--accent\`, \`--sidebar\`. Text: \`--foreground\` on all of them, \`--muted-foreground\` for secondary text.",
+    "- Surfaces: `--background` (page), `--card`, `--popover`, `--muted`, `--secondary`, `--accent`, `--sidebar`. Text: `--foreground` on all of them, `--muted-foreground` for secondary text.",
     `- The tilli palette (token file comment): one blue, ${code(tilliLight.brand ?? "")}, carries actions and information; greys carry a faint blue cast (hue 258) so they sit with the wordmark; cyan (\`--brand-illustration\`) is kept for illustration.`,
     "- Nudge: navy `--primary` (#050F3F), its blue `--brand` (#0077CC) for brand, information and the focus ring, the logo's green as `--brand-illustration` only.",
     "- Beacon is tilli plus a spectrum (violet, pink, orange, yellow, green, cyan, slate) for telling an application's sections apart. Use `--spectrum-<hue>-contrast` on a fill, never white; the spectrum is identity, never state; blue is not in it.",

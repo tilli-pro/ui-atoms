@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Card } from "@tilli.dev/ui-atoms/card";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, within } from "storybook/test";
 
 const meta = {
@@ -104,7 +104,7 @@ function Nested({ scopes, id }: { scopes: Scope[]; id: string }) {
     <div
       className={
         innermost
-          ? "flex flex-col gap-1 rounded-md border bg-background p-3 text-foreground text-sm"
+          ? "bg-background text-foreground flex flex-col gap-1 rounded-md border p-3 text-sm"
           : "contents"
       }
       data-contrast={scope.contrast}
@@ -128,7 +128,7 @@ export const NestedScopes: Story = {
     const canvas = within(canvasElement);
     for (const { id, background, muted } of CASES) {
       const style = getComputedStyle(canvas.getByTestId(id));
-      await expect(
+      expect(
         [
           id,
           style.getPropertyValue("--background").trim(),

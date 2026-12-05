@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import { Checkbox } from "@tilli.dev/ui-atoms/checkbox";
 import { Form } from "@tilli.dev/ui-atoms/form";
@@ -10,6 +9,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@tilli.dev/ui-atoms/select";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Form",

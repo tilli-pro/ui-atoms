@@ -1,5 +1,4 @@
 import { useMemo, useState } from "react";
-import { Radio } from "@base-ui/react/radio";
 import { Badge } from "@tilli.dev/ui-atoms/badge";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import { Checkbox } from "@tilli.dev/ui-atoms/checkbox";
@@ -44,6 +43,7 @@ import {
 import { ToggleGroup, ToggleGroupItem } from "@tilli.dev/ui-atoms/toggle-group";
 import { Toolbar, ToolbarButton } from "@tilli.dev/ui-atoms/toolbar";
 import { cn } from "@tilli.dev/ui-atoms/utils";
+import { Radio } from "@base-ui/react/radio";
 import type { LucideIcon } from "lucide-react";
 import { Ellipsis, Search } from "lucide-react";
 import { gaps } from "../gaps.js";
@@ -203,7 +203,7 @@ function ListViewInner<R extends Row>({
       <header className="flex flex-col gap-2">
         <p className="text-muted-foreground text-xs uppercase">{moduleTitle}</p>
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h1 className="flex items-center gap-2 font-semibold text-2xl">
+          <h1 className="flex items-center gap-2 text-2xl font-semibold">
             <Icon className="size-6" />
             {t(spec.title)}
           </h1>
@@ -266,7 +266,7 @@ function ListViewInner<R extends Row>({
       ))}
 
       {/* The outline group is visually joined, so it scrolls sideways rather than wrapping. */}
-      <div className="flex min-w-0 max-w-full items-center gap-2 overflow-x-auto">
+      <div className="flex max-w-full min-w-0 items-center gap-2 overflow-x-auto">
         <ToggleGroup
           onValueChange={(value: string[]) => {
             if (value[0]) {
@@ -472,7 +472,7 @@ function ListViewInner<R extends Row>({
         <FrameFooter className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-muted-foreground text-sm">
             {footerText ? (
-              <span className="font-medium text-foreground tabular-nums">
+              <span className="text-foreground font-medium tabular-nums">
                 {`${footerText} · `}
               </span>
             ) : null}

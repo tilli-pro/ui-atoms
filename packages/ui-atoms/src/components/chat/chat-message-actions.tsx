@@ -56,7 +56,7 @@ export function ChatMessageActionToolbar({
   return (
     <Toolbar
       aria-label={toolbarLabel}
-      className="z-10 min-w-max flex-none items-center gap-0 self-center rounded-full bg-transparent p-0.5 opacity-0 pointer-coarse:opacity-100 transition-opacity group-hover/message:opacity-100 has-data-popup-open:opacity-100 has-focus-visible:opacity-100 motion-reduce:transition-none"
+      className="z-10 min-w-max flex-none items-center gap-0 self-center rounded-full bg-transparent p-0.5 opacity-0 transition-opacity group-hover/message:opacity-100 has-focus-visible:opacity-100 has-data-popup-open:opacity-100 motion-reduce:transition-none pointer-coarse:opacity-100"
       data-slot="chat-message-action-toolbar"
       ref={toolbarRef}
     >
@@ -69,7 +69,7 @@ export function ChatMessageActionToolbar({
                 render={
                   <Button
                     aria-label={replyLabel}
-                    className="pointer-coarse:size-8 rounded-full before:rounded-full"
+                    className="rounded-full before:rounded-full pointer-coarse:size-8"
                     onClick={onReply}
                     onMouseDown={(event) => {
                       if (event.button === 0) event.preventDefault();
@@ -107,7 +107,7 @@ export function ChatMessageActionToolbar({
                       render={
                         <Button
                           aria-label={moreLabel}
-                          className="pointer-coarse:size-8 rounded-full before:rounded-full"
+                          className="rounded-full before:rounded-full pointer-coarse:size-8"
                           data-message-actions=""
                           size="icon-xs"
                           variant="ghost"

@@ -14,7 +14,7 @@ function BreadcrumbList({ className, ...props }: React.ComponentProps<"ol">) {
   return (
     <ol
       className={cn(
-        "wrap-break-word flex flex-wrap items-center gap-1.5 text-muted-foreground text-sm sm:gap-2.5",
+        "text-muted-foreground flex flex-wrap items-center gap-1.5 text-sm wrap-break-word sm:gap-2.5",
         className,
       )}
       data-slot="breadcrumb-list"
@@ -40,7 +40,7 @@ function BreadcrumbLink({
 }: useRender.ComponentProps<"a">) {
   const defaultProps = {
     "data-slot": "breadcrumb-link",
-    className: cn("transition-colors hover:text-foreground", className),
+    className: cn("hover:text-foreground transition-colors", className),
   };
 
   return useRender({
@@ -55,7 +55,7 @@ function BreadcrumbPage({ className, ...props }: React.ComponentProps<"span">) {
   return (
     <span
       aria-current="page"
-      className={cn("font-normal text-foreground", className)}
+      className={cn("text-foreground font-normal", className)}
       data-slot="breadcrumb-page"
       {...props}
     />

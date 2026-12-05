@@ -22,7 +22,7 @@ export function ChatReplyReference({
   return (
     <button
       className={cn(
-        "group/reply-reference flex min-w-0 items-start gap-1.5 text-start text-xs outline-none transition-colors focus-visible:rounded-sm focus-visible:text-primary focus-visible:ring-2 focus-visible:ring-current enabled:hover:text-primary motion-reduce:transition-none",
+        "group/reply-reference focus-visible:text-primary enabled:hover:text-primary flex min-w-0 items-start gap-1.5 text-start text-xs transition-colors outline-none focus-visible:rounded-sm focus-visible:ring-2 focus-visible:ring-current motion-reduce:transition-none",
         className,
       )}
       data-slot="chat-reply-reference"
@@ -35,7 +35,7 @@ export function ChatReplyReference({
       />
       <span className="flex min-w-0 flex-col gap-0.5">
         <span className="font-medium">{author}</span>
-        <span className="line-clamp-2 text-foreground/80">{preview}</span>
+        <span className="text-foreground/80 line-clamp-2">{preview}</span>
       </span>
     </button>
   );

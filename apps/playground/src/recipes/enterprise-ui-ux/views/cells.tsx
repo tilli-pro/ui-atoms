@@ -132,7 +132,7 @@ export function PartyCell({
       <div className="flex min-w-0 flex-col leading-tight">
         <span className="truncate font-medium">{name}</span>
         {subline ? (
-          <span className="truncate text-muted-foreground text-xs">
+          <span className="text-muted-foreground truncate text-xs">
             {subline}
           </span>
         ) : null}

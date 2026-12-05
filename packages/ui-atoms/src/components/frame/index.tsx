@@ -10,15 +10,15 @@ import { cn } from "../../utils.js";
 // (`bg-background`, `shadow-xs/5`, the `white/6%` dark inset).
 
 const frameVariants = cva({
-  base: "relative flex flex-col rounded-2xl bg-muted/72 p-1 *:[[data-slot=frame-panel]+[data-slot=frame-panel]]:mt-1",
+  base: "bg-muted/72 relative flex flex-col rounded-2xl p-1 *:[[data-slot=frame-panel]+[data-slot=frame-panel]]:mt-1",
 });
 
 const framePanelVariants = cva({
-  base: "relative not-has-[table]:rounded-xl not-has-[table]:border not-has-[table]:bg-background bg-clip-padding not-has-[table]:p-5 not-has-[table]:shadow-xs/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-[table]:before:hidden dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "not-has-[table]:bg-background relative bg-clip-padding not-has-[table]:rounded-xl not-has-[table]:border not-has-[table]:p-5 not-has-[table]:shadow-xs/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-xl)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-[table]:before:hidden dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 const frameHeaderVariants = cva({ base: "flex flex-col px-5 py-4" });
-const frameTitleVariants = cva({ base: "font-semibold text-sm" });
+const frameTitleVariants = cva({ base: "text-sm font-semibold" });
 const frameDescriptionVariants = cva({ base: "text-muted-foreground text-sm" });
 const frameFooterVariants = cva({ base: "px-5 py-4" });
 

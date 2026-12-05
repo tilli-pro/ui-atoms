@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Avatar, AvatarFallback } from "@tilli.dev/ui-atoms/avatar";
 import {
   ChatCollapsibleMessage,
@@ -9,6 +8,7 @@ import {
   ChatTypingIndicator,
   useChatScroll,
 } from "@tilli.dev/ui-atoms/chat";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, within } from "storybook/test";
 
 const meta = {
@@ -77,7 +77,7 @@ export const Default: Story = {
     await expect(
       canvas.getByRole("log", { name: "Messages" }),
     ).toBeInTheDocument();
-    await expect(canvas.getAllByRole("article")).toHaveLength(4);
+    expect(canvas.getAllByRole("article")).toHaveLength(4);
   },
 };
 

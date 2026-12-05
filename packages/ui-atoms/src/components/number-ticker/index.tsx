@@ -54,7 +54,7 @@ export function NumberTicker({
   return (
     <span
       className={cn(
-        "inline-block text-black tabular-nums tracking-wider dark:text-white",
+        "inline-block tracking-wider text-black tabular-nums dark:text-white",
         className,
       )}
       ref={ref}

@@ -3,7 +3,7 @@ import { cva } from "cva";
 import { cn } from "../../utils.js";
 
 const separatorVariants = cva({
-  base: "shrink-0 bg-border data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch",
+  base: "bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:not-[[class^='h-']]:not-[[class*='_h-']]:self-stretch",
 });
 
 export type SeparatorPrimitiveProps = BaseUISeparator.Props;

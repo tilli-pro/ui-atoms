@@ -65,7 +65,7 @@ Also seen in the rendered stories (from parts this component composes): `avatar`
 <Conversation />
 ```
 
-Static markup: 8399 characters, in [the recipe page](../recipes/chat.html#chat--default).
+Static markup: 8415 characters, in [the recipe page](../recipes/chat.html#chat--default).
 
 ### Typing
 [Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-chat--typing)
@@ -74,7 +74,7 @@ Static markup: 8399 characters, in [the recipe page](../recipes/chat.html#chat--
 <Conversation typing={true} />
 ```
 
-Static markup: 9210 characters, in [the recipe page](../recipes/chat.html#chat--typing).
+Static markup: 9226 characters, in [the recipe page](../recipes/chat.html#chat--typing).
 
 ### DeliveryStates
 [Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-chat--delivery-states)
@@ -95,7 +95,7 @@ Static markup: 9210 characters, in [the recipe page](../recipes/chat.html#chat--
 </div>
 ```
 
-Static markup: 8284 characters, in [the recipe page](../recipes/chat.html#chat--deliverystates).
+Static markup: 8304 characters, in [the recipe page](../recipes/chat.html#chat--deliverystates).
 
 ### LongMessage
 [Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-chat--long-message)
@@ -115,7 +115,7 @@ Static markup: 8284 characters, in [the recipe page](../recipes/chat.html#chat--
 Static markup (rendered from this story):
 
 ```html
-<div class="w-80"><div data-closed="" data-slot="collapsible" class="flex min-w-0 flex-col"><div class="grid"><div class="mask-[linear-gradient(to_bottom,black_calc(100%-3rem),transparent)] col-start-1 row-start-1 self-start" data-slot="chat-collapsible-preview"><p class="m-0 whitespace-pre-wrap break-words text-sm leading-[1.55]">The reconciliation ran overnight and matched every payment except three. The reconciliation ran overnight and matched</p></div></div><button type="button" tabindex="0" aria-expanded="false" data-slot="collapsible-trigger" class="cursor-pointer mt-2 flex w-fit items-center gap-1 text-start text-xs outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring text-muted-foreground hover:text-foreground">Show more<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-3.5 shrink-0" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div></div>
+<div class="w-80"><div data-closed="" data-slot="collapsible" class="flex min-w-0 flex-col"><div class="grid"><div class="col-start-1 row-start-1 self-start mask-[linear-gradient(to_bottom,black_calc(100%-3rem),transparent)]" data-slot="chat-collapsible-preview"><p class="m-0 text-sm leading-[1.55] wrap-break-word whitespace-pre-wrap">The reconciliation ran overnight and matched every payment except three. The reconciliation ran overnight and matched</p></div></div><button type="button" tabindex="0" aria-expanded="false" data-slot="collapsible-trigger" class="cursor-pointer focus-visible:ring-ring mt-2 flex w-fit items-center gap-1 text-start text-xs transition-colors outline-none focus-visible:ring-2 text-muted-foreground hover:text-foreground">Show more<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-3.5 shrink-0" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button></div></div>
 ```
 
 <details><summary>Helpers and imports used by `chat.stories.tsx`</summary>

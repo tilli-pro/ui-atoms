@@ -1,5 +1,4 @@
 import { useState } from "react";
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   Composer,
@@ -15,6 +14,7 @@ import {
   type ComposerValue,
   getComposerText,
 } from "@tilli.dev/ui-atoms/composer";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, within } from "storybook/test";
 
 const meta = {
@@ -84,7 +84,7 @@ function ComposerDemo({
           </ComposerActionGroup>
         </ComposerActions>
       </Composer>
-      <p className="min-h-5 text-muted-foreground text-sm" role="status">
+      <p className="text-muted-foreground min-h-5 text-sm" role="status">
         {notice}
       </p>
     </div>

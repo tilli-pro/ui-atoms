@@ -1,5 +1,3 @@
-import { Radio } from "@base-ui/react/radio";
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { RadioGroupPrimitive } from "@tilli.dev/ui-atoms/radio-group";
 import {
   SegmentedControl,
@@ -7,6 +5,8 @@ import {
 } from "@tilli.dev/ui-atoms/segmented-control";
 import { TogglePrimitive } from "@tilli.dev/ui-atoms/toggle";
 import { ToggleGroupPrimitive } from "@tilli.dev/ui-atoms/toggle-group";
+import { Radio } from "@base-ui/react/radio";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, userEvent, within } from "storybook/test";
 
 // A segmented control is a look, not a behaviour: the element passed to

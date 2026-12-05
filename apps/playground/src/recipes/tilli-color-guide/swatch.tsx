@@ -57,17 +57,17 @@ export function Swatch({ step, color, note }: Step) {
 
   return (
     <button
-      className="group flex flex-col overflow-hidden rounded-lg border bg-card text-left outline-none transition-shadow hover:shadow-sm focus-visible:ring-2 focus-visible:ring-ring"
+      className="group bg-card focus-visible:ring-ring flex flex-col overflow-hidden rounded-lg border text-left transition-shadow outline-none hover:shadow-sm focus-visible:ring-2"
       onClick={copy}
       title={`Copy ${value}`}
       type="button"
     >
       <span
-        className="flex h-20 items-start justify-between p-2 font-heading font-semibold text-sm"
+        className="font-heading flex h-20 items-start justify-between p-2 text-sm font-semibold"
         style={{ backgroundColor: hex, color: ink }}
       >
         {step}
-        <span className="font-normal font-sans text-xs opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+        <span className="font-sans text-xs font-normal opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
           {copied ? "Copied" : "Copy"}
         </span>
       </span>
@@ -75,12 +75,12 @@ export function Swatch({ step, color, note }: Step) {
         <span className="font-mono text-[0.6875rem] leading-tight">
           {value}
         </span>
-        <span className="font-mono text-[0.6875rem] text-muted-foreground uppercase leading-tight">
+        <span className="text-muted-foreground font-mono text-[0.6875rem] leading-tight uppercase">
           {hex}
           {inSrgb(color) ? "" : " (clipped)"}
         </span>
         {note ? (
-          <span className="mt-1 text-muted-foreground text-xs leading-snug">
+          <span className="text-muted-foreground mt-1 text-xs leading-snug">
             {note}
           </span>
         ) : null}

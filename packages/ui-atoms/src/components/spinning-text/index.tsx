@@ -22,7 +22,7 @@ interface SpinningTextProps extends ComponentPropsWithoutRef<"div"> {
 }
 
 const BASE_TRANSITION: Transition = {
-  repeat: Infinity,
+  repeat: Number.POSITIVE_INFINITY,
   ease: "linear",
 };
 

@@ -80,7 +80,7 @@ function fmtDiff(d: Partial<TokenDiff> | undefined, indent: string): string[] {
   );
 }
 
-export function describe(a: Analysis): string {
+export function summarise(a: Analysis): string {
   const r = a.record;
   const out: string[] = [];
   out.push(
@@ -211,7 +211,7 @@ export async function run(
     }
   }
   const analyses = await analyseAll(selected, root);
-  for (const a of analyses) log(`${describe(a)}\n`);
+  for (const a of analyses) log(`${summarise(a)}\n`);
   return status;
 }
 

@@ -16,17 +16,17 @@ import { ScrollArea } from "../scroll-area/index.js";
 // replaces the deleted `multi-select`.
 
 const comboboxChipsInputVariants = cva({
-  base: "min-w-12 flex-1 text-foreground text-sm outline-none [[data-slot=combobox-chip]+&]:ps-0.5",
+  base: "text-foreground min-w-12 flex-1 text-sm outline-none [[data-slot=combobox-chip]+&]:ps-0.5",
   defaultVariants: { size: "default" },
   variants: { size: { default: "ps-2", sm: "ps-1.5" } },
 });
 
 const comboboxInputGroupVariants = cva({
-  base: "relative not-has-[>*.w-full]:w-fit w-full text-foreground has-disabled:opacity-64",
+  base: "text-foreground relative w-full not-has-[>*.w-full]:w-fit has-disabled:opacity-64",
 });
 
 const comboboxStartAddonVariants = cva({
-  base: "pointer-events-none absolute inset-y-0 start-px z-10 flex items-center ps-[calc(--spacing(3)-1px)] opacity-80 has-[+[data-size=sm]]:ps-[calc(--spacing(2.5)-1px)] [&_svg:not([class*='size-'])]:size-4 [&_svg]:-mx-0.5",
+  base: "pointer-events-none absolute inset-y-0 start-px z-10 flex items-center ps-[calc(--spacing(3)-1px)] opacity-80 has-[+[data-size=sm]]:ps-[calc(--spacing(2.5)-1px)] [&_svg]:-mx-0.5 [&_svg:not([class*='size-'])]:size-4",
 });
 
 const comboboxInputVariants = cva({
@@ -40,39 +40,39 @@ const comboboxInputVariants = cva({
     },
     startAddon: {
       false: "",
-      true: "data-[size=sm]:*:data-[slot=combobox-input]:ps-[calc(--spacing(7)-1px)] *:data-[slot=combobox-input]:ps-[calc(--spacing(8)-1px)]",
+      true: "*:data-[slot=combobox-input]:ps-[calc(--spacing(8)-1px)] data-[size=sm]:*:data-[slot=combobox-input]:ps-[calc(--spacing(7)-1px)]",
     },
   },
 });
 
 /** The trigger and the clear button share one class set in the base. */
 const comboboxAffordanceVariants = cva({
-  base: "absolute top-1/2 inline-flex size-7 shrink-0 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md border border-transparent opacity-80 outline-none transition-opacity pointer-coarse:after:absolute pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 hover:opacity-100 has-[+[data-slot=combobox-clear]]:hidden [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "absolute top-1/2 inline-flex size-7 shrink-0 -translate-y-1/2 cursor-pointer items-center justify-center rounded-md border border-transparent opacity-80 transition-opacity outline-none hover:opacity-100 has-[+[data-slot=combobox-clear]]:hidden pointer-coarse:after:absolute pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   defaultVariants: { size: "default" },
   variants: { size: { default: "end-0.5", sm: "end-0" } },
 });
 
 // CBX-8: the open/close transition, as ACP-2 on the autocomplete frame.
 const comboboxPopupFrameVariants = cva({
-  base: "relative flex max-h-full min-w-(--anchor-width) max-w-(--available-width) origin-(--transform-origin) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-data-ending-style:scale-98 has-data-starting-style:scale-98 has-data-ending-style:opacity-0 has-data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "bg-popover relative flex max-h-full max-w-(--available-width) min-w-(--anchor-width) origin-(--transform-origin) rounded-lg border shadow-lg/5 transition-[scale,opacity] not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] has-data-ending-style:scale-98 has-data-ending-style:opacity-0 has-data-starting-style:scale-98 has-data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 const comboboxItemVariants = cva({
-  base: "grid min-h-7 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default grid-cols-[1rem_minmax(0,1fr)] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-sm outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-7 cursor-default grid-cols-[1rem_minmax(0,1fr)] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-sm outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
 });
 
 const comboboxSeparatorVariants = cva({
-  base: "mx-2 my-1 h-px bg-border last:hidden",
+  base: "bg-border mx-2 my-1 h-px last:hidden",
 });
 
 const comboboxGroupVariants = cva({ base: "[[role=group]+&]:mt-1.5" });
 
 const comboboxGroupLabelVariants = cva({
-  base: "px-2 py-1.5 font-medium text-muted-foreground text-xs",
+  base: "text-muted-foreground px-2 py-1.5 text-xs font-medium",
 });
 
 const comboboxEmptyVariants = cva({
-  base: "not-empty:p-2 text-center text-muted-foreground text-sm",
+  base: "text-muted-foreground text-center text-sm not-empty:p-2",
 });
 
 const comboboxListVariants = cva({
@@ -80,19 +80,19 @@ const comboboxListVariants = cva({
 });
 
 const comboboxStatusVariants = cva({
-  base: "px-3 py-2 font-medium text-muted-foreground text-xs empty:m-0 empty:p-0",
+  base: "text-muted-foreground px-3 py-2 text-xs font-medium empty:m-0 empty:p-0",
 });
 
 const comboboxChipsVariants = cva({
-  base: "relative inline-flex min-h-8 w-full flex-wrap gap-1 rounded-lg border border-input bg-background not-dark:bg-clip-padding p-[calc(--spacing(1)-1px)] text-sm shadow-xs/5 outline-none ring-ring/24 transition-shadow *:min-h-6 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] not-has-disabled:not-focus-within:not-aria-invalid:before:shadow-[0_1px_--theme(--color-black/4%)] focus-within:border-ring focus-within:ring-[3px] has-disabled:pointer-events-none has-data-[size=lg]:min-h-9 has-data-[size=sm]:min-h-7 has-aria-invalid:border-destructive/36 has-disabled:opacity-64 has-[:disabled,:focus-within,[aria-invalid]]:shadow-none focus-within:has-aria-invalid:border-destructive/64 focus-within:has-aria-invalid:ring-destructive/16 has-data-[size=lg]:*:min-h-7 has-data-[size=sm]:*:min-h-5 dark:not-has-disabled:bg-input/32 dark:has-aria-invalid:ring-destructive/24 dark:not-has-disabled:not-focus-within:not-aria-invalid:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "border-input bg-background ring-ring/24 focus-within:border-ring has-aria-invalid:border-destructive/36 focus-within:has-aria-invalid:border-destructive/64 focus-within:has-aria-invalid:ring-destructive/16 dark:not-has-disabled:bg-input/32 dark:has-aria-invalid:ring-destructive/24 relative inline-flex min-h-8 w-full flex-wrap gap-1 rounded-lg border p-[calc(--spacing(1)-1px)] text-sm shadow-xs/5 transition-shadow outline-none *:min-h-6 not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] not-has-disabled:not-focus-within:not-aria-invalid:before:shadow-[0_1px_--theme(--color-black/4%)] focus-within:ring-[3px] has-disabled:pointer-events-none has-disabled:opacity-64 has-data-[size=lg]:min-h-9 has-data-[size=lg]:*:min-h-7 has-data-[size=sm]:min-h-7 has-data-[size=sm]:*:min-h-5 has-[:disabled,:focus-within,[aria-invalid]]:shadow-none dark:not-has-disabled:not-focus-within:not-aria-invalid:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 const comboboxChipsStartAddonVariants = cva({
-  base: "flex shrink-0 items-center ps-2 opacity-80 has-[~[data-size=sm]]:has-[+[data-slot=combobox-chip]]:pe-1.5 has-[~[data-size=sm]]:ps-1.5 has-[+[data-slot=combobox-chip]]:pe-2 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:-ms-0.5 [&_svg]:-me-1.5",
+  base: "flex shrink-0 items-center ps-2 opacity-80 has-[+[data-slot=combobox-chip]]:pe-2 has-[~[data-size=sm]]:ps-1.5 has-[~[data-size=sm]]:has-[+[data-slot=combobox-chip]]:pe-1.5 [&_svg]:pointer-events-none [&_svg]:-ms-0.5 [&_svg]:-me-1.5 [&_svg:not([class*='size-'])]:size-4",
 });
 
 const comboboxChipVariants = cva({
-  base: "flex items-center rounded-[calc(var(--radius-md)-1px)] bg-accent ps-2 font-medium text-accent-foreground text-xs/(--text-xs--line-height) outline-none [&_svg:not([class*='size-'])]:size-3.5",
+  base: "bg-accent text-accent-foreground flex items-center rounded-[calc(var(--radius-md)-1px)] ps-2 text-xs/(--text-xs--line-height) font-medium outline-none [&_svg:not([class*='size-'])]:size-3.5",
 });
 
 const comboboxChipRemoveVariants = cva({
@@ -334,7 +334,7 @@ function ComboboxPopupPrimitive({
       >
         <span className={frameClassName}>
           <BaseUICombobox.Popup
-            className="flex max-h-[min(var(--available-height),23rem)] flex-1 flex-col text-foreground"
+            className="text-foreground flex max-h-[min(var(--available-height),23rem)] flex-1 flex-col"
             data-slot="combobox-popup"
             {...props}
           >
@@ -381,7 +381,7 @@ function ComboboxItemPrimitive({
           <path d="M5.252 12.7 10.2 18.63 18.748 5.37" />
         </svg>
       </BaseUICombobox.ItemIndicator>
-      <div className="wrap-anywhere col-start-2 min-w-0">{children}</div>
+      <div className="col-start-2 min-w-0 wrap-anywhere">{children}</div>
     </BaseUICombobox.Item>
   );
 }

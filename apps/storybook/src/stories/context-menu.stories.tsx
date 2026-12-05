@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   ContextMenu,
   ContextMenuCheckboxItem,
@@ -12,6 +11,7 @@ import {
   ContextMenuShortcut,
   ContextMenuTrigger,
 } from "@tilli.dev/ui-atoms/context-menu";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, fireEvent, screen, waitFor, within } from "storybook/test";
 
 const meta = {
@@ -26,7 +26,7 @@ type Story = StoryObj<typeof meta>;
 
 function Area() {
   return (
-    <ContextMenuTrigger className="flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm">
+    <ContextMenuTrigger className="text-muted-foreground flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-sm">
       Right-click here
     </ContextMenuTrigger>
   );

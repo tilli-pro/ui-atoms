@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Alert,
   AlertAction,
@@ -6,6 +5,7 @@ import {
   AlertTitle,
 } from "@tilli.dev/ui-atoms/alert";
 import { Button } from "@tilli.dev/ui-atoms/button";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const VARIANTS = ["default", "info", "success", "warning", "error"] as const;
 

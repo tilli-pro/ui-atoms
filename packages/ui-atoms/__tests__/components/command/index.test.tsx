@@ -1,3 +1,4 @@
+// biome-ignore-all lint/correctness/noComponentHookFactories: a test declares its fixture component inside the test that uses it.
 import { act } from "react";
 import { fireEvent } from "@testing-library/react";
 import { describe, expect, it } from "vitest";

@@ -44,7 +44,7 @@ const sheetViewportVariants = cva({
 });
 
 const sheetPopupVariants = cva({
-  base: "relative flex max-h-full min-h-0 w-full min-w-0 flex-col bg-popover not-dark:bg-clip-padding text-popover-foreground shadow-lg/5 transition-[opacity,translate] duration-200 ease-in-out will-change-transform before:pointer-events-none before:absolute before:inset-0 before:shadow-[0_1px_--theme(--color-black/4%)] data-ending-style:opacity-0 data-starting-style:opacity-0 max-sm:before:hidden dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "bg-popover text-popover-foreground relative flex max-h-full min-h-0 w-full min-w-0 flex-col shadow-lg/5 transition-[opacity,translate] duration-200 ease-in-out will-change-transform not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:shadow-[0_1px_--theme(--color-black/4%)] data-ending-style:opacity-0 data-starting-style:opacity-0 max-sm:before:hidden dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
   defaultVariants: { side: "right", variant: "default" },
   variants: {
     side: {
@@ -72,14 +72,14 @@ const sheetFooterVariants = cva({
   defaultVariants: { variant: "default" },
   variants: {
     variant: {
-      bare: "in-[[data-slot=sheet-popup]:has([data-slot=sheet-panel])]:pt-3 pt-4 pb-6",
-      default: "border-t bg-muted/72 py-4",
+      bare: "pt-4 pb-6 in-[[data-slot=sheet-popup]:has([data-slot=sheet-panel])]:pt-3",
+      default: "bg-muted/72 border-t py-4",
     },
   },
 });
 
 const sheetTitleVariants = cva({
-  base: "font-bold font-heading text-xl leading-none",
+  base: "font-heading text-xl leading-none font-bold",
 });
 
 const sheetDescriptionVariants = cva({
@@ -87,7 +87,7 @@ const sheetDescriptionVariants = cva({
 });
 
 const sheetPanelVariants = cva({
-  base: "p-6 in-[[data-slot=sheet-popup]:has([data-slot=sheet-header])]:pt-1 in-[[data-slot=sheet-popup]:has([data-slot=sheet-footer]:not(.border-t))]:pb-1",
+  base: "p-6 in-[[data-slot=sheet-popup]:has([data-slot=sheet-footer]:not(.border-t))]:pb-1 in-[[data-slot=sheet-popup]:has([data-slot=sheet-header])]:pt-1",
 });
 
 const Sheet = BaseUISheet.Root;

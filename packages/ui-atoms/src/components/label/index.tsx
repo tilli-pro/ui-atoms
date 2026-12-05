@@ -13,7 +13,7 @@ import { cn } from "../../utils.js";
  * base has it (same reasoning as fieldset's legend).
  */
 const labelVariants = cva({
-  base: "inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground sm:text-sm/4",
+  base: "text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium sm:text-sm/4",
 });
 
 export type LabelPrimitiveProps = useRender.ComponentProps<"label">;

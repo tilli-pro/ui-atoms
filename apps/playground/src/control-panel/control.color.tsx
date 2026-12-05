@@ -122,7 +122,7 @@ const ColorPicker: React.FC<{
         aria-valuemin={0}
         aria-valuenow={Math.round(hsv.s * 100)}
         aria-valuetext={`saturation ${Math.round(hsv.s * 100)}%, brightness ${Math.round(hsv.v * 100)}%`}
-        className="relative h-28 w-full touch-none rounded outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="focus-visible:ring-ring relative h-28 w-full touch-none rounded outline-none focus-visible:ring-2"
         onKeyDown={onSvKey}
         onPointerDown={onSvDrag}
         role="slider"
@@ -145,7 +145,7 @@ const ColorPicker: React.FC<{
         aria-valuemax={360}
         aria-valuemin={0}
         aria-valuenow={Math.round(hsv.h)}
-        className="rgb-spectrum relative h-3 w-full touch-none rounded outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        className="rgb-spectrum focus-visible:ring-ring relative h-3 w-full touch-none rounded outline-none focus-visible:ring-2"
         onKeyDown={onHueKey}
         onPointerDown={onHueDrag}
         role="slider"
@@ -157,7 +157,7 @@ const ColorPicker: React.FC<{
         />
       </div>
 
-      <div className="text-center font-mono text-[10px] text-muted-foreground uppercase">
+      <div className="text-muted-foreground text-center font-mono text-[10px] uppercase">
         #{hex}
       </div>
     </div>
@@ -194,13 +194,13 @@ export const ControlColor: React.FC<{
           <PopoverTrigger
             render={
               <button
-                className="group/color-control-panel flex h-5 items-center justify-center bg-background px-2"
+                className="group/color-control-panel bg-background flex h-5 items-center justify-center px-2"
                 type="button"
               />
             }
           >
             <div
-              className="perspective-distant h-3 w-5 rounded border-border border-x border-t-0 border-b group-hover/color-control-panel:-rotate-x-15 group-hover/color-control-panel:border-x-[0.75px] group-hover/color-control-panel:border-b-[0.5px]"
+              className="border-border h-3 w-5 rounded border-x border-t-0 border-b perspective-distant group-hover/color-control-panel:-rotate-x-15 group-hover/color-control-panel:border-x-[0.75px] group-hover/color-control-panel:border-b-[0.5px]"
               style={{ backgroundColor: hexColor }}
             />
           </PopoverTrigger>

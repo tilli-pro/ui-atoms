@@ -64,7 +64,7 @@ export function ChatMemberSection({
   return (
     <section aria-label={label} className="flex flex-col gap-4">
       {heading && (
-        <h3 className="m-0 flex items-center gap-2 font-medium text-muted-foreground text-xs">
+        <h3 className="text-muted-foreground m-0 flex items-center gap-2 text-xs font-medium">
           {heading}
         </h3>
       )}

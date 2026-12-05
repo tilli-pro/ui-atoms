@@ -9,13 +9,15 @@ interface VariantMatrixProps<V extends string, S extends string> {
   props?: Record<string, unknown>;
 }
 
+const NO_PROPS: Record<string, unknown> = {};
+
 export function VariantMatrix<V extends string, S extends string>({
   component: Component,
   variantProp,
   variants,
   sizeProp,
   sizes,
-  props = {},
+  props = NO_PROPS,
 }: VariantMatrixProps<V, S>) {
   if (sizes && sizeProp) {
     return (

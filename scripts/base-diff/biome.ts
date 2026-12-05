@@ -32,12 +32,46 @@ export function biomeFormat(
  * still trips them differs from house shape by that fix alone:
  *  - style/noImplicitBoolean          `<ScrollArea scrollFade>` → `scrollFade={true}`
  *  - complexity/useSimplifiedLogicExpression  `!a && !b` → `!(a || b)`
+ *  - the Tailwind class rules below: Tailwind 4 names, then the shared sort order
  * Applied to the base only, before formatting.
  */
+export const TAILWIND_NAME_FIXES = [
+  // `break-words` → `wrap-break-word`, `flex-shrink-0` → `shrink-0`, …
+  "nursery/noTailwindLegacyUtilities",
+  // `bg-[var(--x)]` → `bg-(--x)`
+  "nursery/useTailwindVariablesShorthand",
+] as const;
+
 export const LINT_FIXES = [
   "style/noImplicitBoolean",
   "complexity/useSimplifiedLogicExpression",
+  ...TAILWIND_NAME_FIXES,
+  "nursery/useTailwindSortedClasses",
 ] as const;
+
+/**
+ * The base with every class spelled the Tailwind 4 way and nothing else changed. Our tree is
+ * kept on those names by the linter, so a base that still says `break-words` where we say
+ * `wrap-break-word` has the same class under an older name. The class comparison reads
+ * this, not the raw bytes, so a rename is not recorded as a divergence.
+ */
+export function biomeTailwindNames(
+  code: string,
+  virtualPath: string,
+  root: string = ROOT,
+): Promise<string> {
+  return biome(
+    [
+      "lint",
+      "--write",
+      "--unsafe",
+      ...TAILWIND_NAME_FIXES.map((r) => `--only=${r}`),
+    ],
+    code,
+    virtualPath,
+    root,
+  );
+}
 
 export function biomeLintFix(
   code: string,

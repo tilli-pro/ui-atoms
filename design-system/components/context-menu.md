@@ -125,7 +125,7 @@ Takes `ContextMenuTriggerProps`: `BaseUIContextMenu.Trigger.Props`, with nothing
 <details><summary>Class sets</summary>
 
 ```text
-base: grid min-h-8 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default items-center gap-2 rounded-sm py-1 ps-2 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0
+base: text-foreground data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-8 cursor-default items-center gap-2 rounded-sm py-1 ps-2 text-base outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4
 variant=default: grid-cols-[.75rem_1fr] pe-4
 variant=switch: grid-cols-[1fr_auto] gap-4 pe-1.5
 ```
@@ -138,7 +138,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: px-2 py-1.5 font-medium text-muted-foreground text-xs data-inset:ps-9 sm:data-inset:ps-8
+base: text-muted-foreground px-2 py-1.5 text-xs font-medium data-inset:ps-9 sm:data-inset:ps-8
 ```
 
 </details>
@@ -149,7 +149,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: flex min-h-8 cursor-default select-none items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-inset:ps-8 data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&>svg:not([class*='opacity-'])]:opacity-80 [&>svg:not([class*='size-'])]:size-4.5 sm:[&>svg:not([class*='size-'])]:size-4 [&>svg]:pointer-events-none [&>svg]:-mx-0.5 [&>svg]:shrink-0
+base: text-foreground data-highlighted:bg-accent data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground flex min-h-8 cursor-default items-center gap-2 rounded-sm px-2 py-1 text-base outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&>svg]:pointer-events-none [&>svg]:-mx-0.5 [&>svg]:shrink-0 [&>svg:not([class*='opacity-'])]:opacity-80 [&>svg:not([class*='size-'])]:size-4.5 sm:[&>svg:not([class*='size-'])]:size-4
 ```
 
 </details>
@@ -160,7 +160,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: relative flex not-[class*='w-']:min-w-32 origin-(--transform-origin) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 outline-none transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-starting-style:scale-98 data-ending-style:opacity-0 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]
+base: bg-popover relative flex origin-(--transform-origin) rounded-lg border shadow-lg/5 transition-[scale,opacity] outline-none not-dark:bg-clip-padding not-[class*='w-']:min-w-32 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]
 ```
 
 </details>
@@ -171,7 +171,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: grid min-h-8 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0
+base: text-foreground data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-8 cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4
 ```
 
 </details>
@@ -182,7 +182,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: mx-2 my-1 h-px bg-border
+base: bg-border mx-2 my-1 h-px
 ```
 
 </details>
@@ -193,7 +193,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: ms-auto font-medium font-sans text-muted-foreground/72 text-xs tracking-widest
+base: text-muted-foreground/72 ms-auto font-sans text-xs font-medium tracking-widest
 ```
 
 </details>
@@ -204,7 +204,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: flex min-h-8 items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-popup-open:bg-accent data-inset:ps-8 data-highlighted:text-accent-foreground data-popup-open:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&>svg:not(:last-child)]:-mx-0.5 [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none
+base: text-foreground data-highlighted:bg-accent data-popup-open:bg-accent data-highlighted:text-accent-foreground data-popup-open:text-accent-foreground flex min-h-8 items-center gap-2 rounded-sm px-2 py-1 text-base outline-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4.5 sm:[&_svg:not([class*='size-'])]:size-4 [&>svg:not(:last-child)]:-mx-0.5
 ```
 
 </details>
@@ -233,13 +233,13 @@ base: flex min-h-8 items-center gap-2 rounded-sm px-2 py-1 text-base text-foregr
 Static markup (rendered from this story):
 
 ```html
-<div data-slot="context-menu-trigger" class="flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm">Right-click here</div>
+<div data-slot="context-menu-trigger" class="text-muted-foreground flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-sm">Right-click here</div>
 ```
 
 Popup markup (the story opened through its trigger):
 
 ```html
-<div data-side="bottom" data-align="center" data-open="" data-instant="click" tabindex="-1" data-base-ui-focusable="" id="ds-id-1" role="menu" data-slot="context-menu-popup" data-rootownerid="ds-id-2" class="relative flex not-[class*='w-']:min-w-32 origin-(--transform-origin) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 outline-none transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-starting-style:scale-98 data-ending-style:opacity-0 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]"><div class="max-h-(--available-height) w-full overflow-y-auto p-1"><div role="menuitem" id="ds-id-3" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="flex min-h-8 cursor-default select-none items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-inset:ps-8 data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0">Copy <kbd data-slot="context-menu-shortcut" class="ms-auto font-medium font-sans text-muted-foreground/72 text-xs tracking-widest">⌘C</kbd></div><div role="menuitem" id="ds-id-4" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="flex min-h-8 cursor-default select-none items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-inset:ps-8 data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0">Paste <kbd data-slot="context-menu-shortcut" class="ms-auto font-medium font-sans text-muted-foreground/72 text-xs tracking-widest">⌘V</kbd></div><div data-orientation="horizontal" role="separator" aria-orientation="horizontal" data-slot="context-menu-separator" class="mx-2 my-1 h-px bg-border"></div><div role="menuitem" id="ds-id-5" tabindex="-1" data-slot="context-menu-item" data-variant="destructive" class="flex min-h-8 cursor-default select-none items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-inset:ps-8 data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0">Delete</div></div></div>
+<div data-side="bottom" data-align="center" data-open="" data-instant="click" tabindex="-1" data-base-ui-focusable="" id="ds-id-1" role="menu" data-slot="context-menu-popup" data-rootownerid="ds-id-2" class="bg-popover relative flex origin-(--transform-origin) rounded-lg border shadow-lg/5 transition-[scale,opacity] outline-none not-dark:bg-clip-padding not-[class*='w-']:min-w-32 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]"><div class="max-h-(--available-height) w-full overflow-y-auto p-1"><div role="menuitem" id="ds-id-3" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="text-foreground data-highlighted:bg-accent data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground flex min-h-8 cursor-default items-center gap-2 rounded-sm px-2 py-1 text-base outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0 [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4">Copy <kbd data-slot="context-menu-shortcut" class="text-muted-foreground/72 ms-auto font-sans text-xs font-medium tracking-widest">⌘C</kbd></div><div role="menuitem" id="ds-id-4" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="text-foreground data-highlighted:bg-accent data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground flex min-h-8 cursor-default items-center gap-2 rounded-sm px-2 py-1 text-base outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0 [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4">Paste <kbd data-slot="context-menu-shortcut" class="text-muted-foreground/72 ms-auto font-sans text-xs font-medium tracking-widest">⌘V</kbd></div><div data-orientation="horizontal" role="separator" aria-orientation="horizontal" data-slot="context-menu-separator" class="bg-border mx-2 my-1 h-px"></div><div role="menuitem" id="ds-id-5" tabindex="-1" data-slot="context-menu-item" data-variant="destructive" class="text-foreground data-highlighted:bg-accent data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground flex min-h-8 cursor-default items-center gap-2 rounded-sm px-2 py-1 text-base outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0 [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4">Delete</div></div></div>
 ```
 
 ### WithCheckboxItems
@@ -272,7 +272,7 @@ A checkbox item shows a tick by default; `variant="switch"` swaps it for a switc
 Static markup (rendered from this story):
 
 ```html
-<div data-slot="context-menu-trigger" class="flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm">Right-click here</div>
+<div data-slot="context-menu-trigger" class="text-muted-foreground flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-sm">Right-click here</div>
 ```
 
 Popup markup: in [the recipe page](../recipes/context-menu.html#context-menu--withcheckboxitems-open).
@@ -299,13 +299,13 @@ Popup markup: in [the recipe page](../recipes/context-menu.html#context-menu--wi
 Static markup (rendered from this story):
 
 ```html
-<div data-slot="context-menu-trigger" class="flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm">Right-click here</div>
+<div data-slot="context-menu-trigger" class="text-muted-foreground flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-sm">Right-click here</div>
 ```
 
 Popup markup (the story opened through its trigger):
 
 ```html
-<div data-side="bottom" data-align="center" data-open="" data-instant="click" tabindex="-1" data-base-ui-focusable="" id="ds-id-1" role="menu" data-slot="context-menu-popup" data-rootownerid="ds-id-2" class="relative flex not-[class*='w-']:min-w-32 origin-(--transform-origin) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 outline-none transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-starting-style:scale-98 data-ending-style:opacity-0 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]"><div class="max-h-(--available-height) w-full overflow-y-auto p-1"><div role="group" data-slot="context-menu-group" aria-labelledby="ds-id-3"><div id="ds-id-3" aria-hidden="true" data-slot="context-menu-label" class="px-2 py-1.5 font-medium text-muted-foreground text-xs data-inset:ps-9 sm:data-inset:ps-8">Sort by</div><div role="group" data-slot="context-menu-radio-group"><div data-checked="" role="menuitemradio" id="ds-id-4" tabindex="-1" aria-checked="true" data-slot="context-menu-radio-item" class="grid min-h-8 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;_svg:not([class*='size-'])]:size-4.5 sm:[&amp;_svg:not([class*='size-'])]:size-4 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0"><span data-checked="" aria-hidden="true" class="col-start-1 -ms-0.5"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5.252 12.7 10.2 18.63 18.748 5.37"></path></svg></span><span class="col-start-2">Date</span></div><div data-unchecked="" role="menuitemradio" id="ds-id-5" tabindex="-1" aria-checked="false" data-slot="context-menu-radio-item" class="grid min-h-8 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;_svg:not([class*='size-'])]:size-4.5 sm:[&amp;_svg:not([class*='size-'])]:size-4 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0"><span class="col-start-2">Amount</span></div><div data-unchecked="" role="menuitemradio" id="ds-id-6" tabindex="-1" aria-checked="false" data-slot="context-menu-radio-item" class="grid min-h-8 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;_svg:not([class*='size-'])]:size-4.5 sm:[&amp;_svg:not([class*='size-'])]:size-4 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0"><span class="col-start-2">Status</span></div></div></div></div></div>
+<div data-side="bottom" data-align="center" data-open="" data-instant="click" tabindex="-1" data-base-ui-focusable="" id="ds-id-1" role="menu" data-slot="context-menu-popup" data-rootownerid="ds-id-2" class="bg-popover relative flex origin-(--transform-origin) rounded-lg border shadow-lg/5 transition-[scale,opacity] outline-none not-dark:bg-clip-padding not-[class*='w-']:min-w-32 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]"><div class="max-h-(--available-height) w-full overflow-y-auto p-1"><div role="group" data-slot="context-menu-group" aria-labelledby="ds-id-3"><div id="ds-id-3" aria-hidden="true" data-slot="context-menu-label" class="text-muted-foreground px-2 py-1.5 text-xs font-medium data-inset:ps-9 sm:data-inset:ps-8">Sort by</div><div role="group" data-slot="context-menu-radio-group"><div data-checked="" role="menuitemradio" id="ds-id-4" tabindex="-1" aria-checked="true" data-slot="context-menu-radio-item" class="text-foreground data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-8 cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4.5 sm:[&amp;_svg:not([class*='size-'])]:size-4"><span data-checked="" aria-hidden="true" class="col-start-1 -ms-0.5"><svg aria-hidden="true" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M5.252 12.7 10.2 18.63 18.748 5.37"></path></svg></span><span class="col-start-2">Date</span></div><div data-unchecked="" role="menuitemradio" id="ds-id-5" tabindex="-1" aria-checked="false" data-slot="context-menu-radio-item" class="text-foreground data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-8 cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4.5 sm:[&amp;_svg:not([class*='size-'])]:size-4"><span class="col-start-2">Amount</span></div><div data-unchecked="" role="menuitemradio" id="ds-id-6" tabindex="-1" aria-checked="false" data-slot="context-menu-radio-item" class="text-foreground data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-8 cursor-default grid-cols-[.75rem_1fr] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-base outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*='size-'])]:size-4.5 sm:[&amp;_svg:not([class*='size-'])]:size-4"><span class="col-start-2">Status</span></div></div></div></div></div>
 ```
 
 ### Interactive
@@ -324,13 +324,13 @@ Popup markup (the story opened through its trigger):
 Static markup (rendered from this story):
 
 ```html
-<div data-slot="context-menu-trigger" class="flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm">Right-click here</div>
+<div data-slot="context-menu-trigger" class="text-muted-foreground flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-sm">Right-click here</div>
 ```
 
 Popup markup (the story opened through its trigger):
 
 ```html
-<div data-side="bottom" data-align="center" data-open="" data-instant="click" tabindex="-1" data-base-ui-focusable="" id="ds-id-1" role="menu" data-slot="context-menu-popup" data-rootownerid="ds-id-2" class="relative flex not-[class*='w-']:min-w-32 origin-(--transform-origin) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 outline-none transition-[scale,opacity] before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-starting-style:scale-98 data-ending-style:opacity-0 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]"><div class="max-h-(--available-height) w-full overflow-y-auto p-1"><div role="menuitem" id="ds-id-3" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="flex min-h-8 cursor-default select-none items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-inset:ps-8 data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0">Copy</div><div role="menuitem" id="ds-id-4" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="flex min-h-8 cursor-default select-none items-center gap-2 rounded-sm px-2 py-1 text-base text-foreground outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-inset:ps-8 data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground data-disabled:opacity-64 sm:min-h-7 sm:text-sm [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4 [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0">Paste</div></div></div>
+<div data-side="bottom" data-align="center" data-open="" data-instant="click" tabindex="-1" data-base-ui-focusable="" id="ds-id-1" role="menu" data-slot="context-menu-popup" data-rootownerid="ds-id-2" class="bg-popover relative flex origin-(--transform-origin) rounded-lg border shadow-lg/5 transition-[scale,opacity] outline-none not-dark:bg-clip-padding not-[class*='w-']:min-w-32 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] focus:outline-none data-ending-style:scale-98 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0 dark:before:shadow-[0_-1px_--theme(--color-white/6%)]"><div class="max-h-(--available-height) w-full overflow-y-auto p-1"><div role="menuitem" id="ds-id-3" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="text-foreground data-highlighted:bg-accent data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground flex min-h-8 cursor-default items-center gap-2 rounded-sm px-2 py-1 text-base outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0 [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4">Copy</div><div role="menuitem" id="ds-id-4" tabindex="-1" data-slot="context-menu-item" data-variant="default" class="text-foreground data-highlighted:bg-accent data-[variant=destructive]:text-destructive-foreground data-highlighted:text-accent-foreground flex min-h-8 cursor-default items-center gap-2 rounded-sm px-2 py-1 text-base outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-64 data-inset:ps-8 sm:min-h-7 sm:text-sm [&amp;&gt;svg]:pointer-events-none [&amp;&gt;svg]:-mx-0.5 [&amp;&gt;svg]:shrink-0 [&amp;&gt;svg:not([class*='opacity-'])]:opacity-80 [&amp;&gt;svg:not([class*='size-'])]:size-4.5 sm:[&amp;&gt;svg:not([class*='size-'])]:size-4">Paste</div></div></div>
 ```
 
 <details><summary>Helpers and imports used by `context-menu.stories.tsx`</summary>
@@ -352,7 +352,7 @@ import {
 
 function Area() {
   return (
-    <ContextMenuTrigger className="flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-muted-foreground text-sm">
+    <ContextMenuTrigger className="text-muted-foreground flex h-32 w-72 items-center justify-center rounded-lg border border-dashed text-sm">
       Right-click here
     </ContextMenuTrigger>
   );

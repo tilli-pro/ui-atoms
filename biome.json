@@ -1,6 +1,15 @@
 {
   "root": true,
-  "extends": ["@tilli-pro/biome"],
+  "extends": [
+    "@tilli.dev/biome/react",
+    "@tilli.dev/biome/tailwind",
+    "@tilli.dev/biome/json",
+    "@tilli.dev/biome/types",
+    "@tilli.dev/biome/project",
+    "@tilli.dev/biome/test",
+    "@tilli.dev/biome/playwright",
+    "@tilli.dev/biome/turbo"
+  ],
   "overrides": [
     {
       "includes": [
@@ -12,14 +21,24 @@
       ],
       "linter": {
         "rules": {
-          "suspicious": { "noExplicitAny": "off" },
-          "style": { "noDefaultExport": "off" }
+          "suspicious": {
+            "noExplicitAny": "off"
+          },
+          "style": {
+            "noDefaultExport": "off"
+          }
         }
       }
     },
     {
       "includes": ["**/*.test.ts", "**/*.test.tsx"],
-      "linter": { "rules": { "suspicious": { "noExplicitAny": "off" } } }
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noExplicitAny": "off"
+          }
+        }
+      }
     },
     {
       "includes": [
@@ -29,15 +48,27 @@
         "**/.cache/**",
         "design-system/**"
       ],
-      "linter": { "enabled": false },
-      "assist": { "enabled": false },
-      "formatter": { "enabled": false }
+      "linter": {
+        "enabled": false
+      },
+      "assist": {
+        "enabled": false
+      },
+      "formatter": {
+        "enabled": false
+      }
     },
     {
       "includes": [".coss-base/**", ".shadcn-base/**"],
-      "linter": { "enabled": false },
-      "assist": { "enabled": false },
-      "formatter": { "enabled": false }
+      "linter": {
+        "enabled": false
+      },
+      "assist": {
+        "enabled": false
+      },
+      "formatter": {
+        "enabled": false
+      }
     }
   ]
 }

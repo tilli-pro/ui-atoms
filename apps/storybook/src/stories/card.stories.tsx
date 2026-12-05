@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   Card,
@@ -8,6 +7,7 @@ import {
   CardPanel,
   CardTitle,
 } from "@tilli.dev/ui-atoms/card";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Card",

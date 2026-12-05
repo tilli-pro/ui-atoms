@@ -1,5 +1,4 @@
 import type { CSSProperties } from "react";
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   Card,
@@ -11,6 +10,7 @@ import {
 } from "@tilli.dev/ui-atoms/card";
 import { Input } from "@tilli.dev/ui-atoms/input";
 import { Tabs, TabsList, TabsPanel, TabsTab } from "@tilli.dev/ui-atoms/tabs";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/SeededTheme",
@@ -37,7 +37,7 @@ const seeds = (primary: string, background: string) =>
 
 function Sample({ label }: { label: string }) {
   return (
-    <div className="flex w-80 flex-col gap-4 bg-background p-6 text-foreground">
+    <div className="bg-background text-foreground flex w-80 flex-col gap-4 p-6">
       <Tabs defaultValue="account">
         <TabsList>
           <TabsTab value="account">Account</TabsTab>

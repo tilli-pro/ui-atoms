@@ -1,5 +1,9 @@
 import { describe, expect, it } from "vitest";
-import { biomeFormat } from "../../scripts/base-diff/biome.js";
+import {
+  biomeFormat,
+  biomeLintFix,
+  biomeTailwindNames,
+} from "../../scripts/base-diff/biome.js";
 import {
   alignImportAliases,
   cvaObjectSyntax,
@@ -372,5 +376,29 @@ describe("sortJsxAttributes", () => {
     expect(() =>
       assertNoDuplicateAttributes("const x = <A render={1} render={2} />;", F),
     ).toThrow(DUPLICATED);
+  });
+});
+
+describe("Tailwind class rules on the base", () => {
+  const base =
+    'export function X() {\n  return <p className="break-words text-sm flex-shrink-0">x</p>;\n}\n';
+
+  it("spells legacy utilities the Tailwind 4 way and changes nothing else", async () => {
+    const out = await biomeTailwindNames(base, BADGE);
+    expect(out).toContain("wrap-break-word");
+    expect(out).toContain("shrink-0");
+    expect(out).not.toContain("break-words");
+    expect(out).not.toContain("flex-shrink-0");
+    expect(out.split("\n")).toHaveLength(base.split("\n").length);
+  });
+
+  it("puts the base's classes in the order the linter keeps ours in", async () => {
+    const ours =
+      'export function X() {\n  return <p className="shrink-0 text-sm wrap-break-word">x</p>;\n}\n';
+    const [fixedBase, fixedOurs] = await Promise.all([
+      biomeLintFix(base, BADGE),
+      biomeLintFix(ours, BADGE),
+    ]);
+    expect(fixedBase).toBe(fixedOurs);
   });
 });

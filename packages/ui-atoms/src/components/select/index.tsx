@@ -22,7 +22,7 @@ import { cn } from "../../utils.js";
 const Select = BaseUISelect.Root;
 
 const selectTriggerVariants = cva({
-  base: "relative inline-flex min-h-8 w-full min-w-36 select-none items-center justify-between gap-2 rounded-lg border border-input bg-background not-dark:bg-clip-padding px-[calc(--spacing(3)-1px)] text-left text-sm text-foreground shadow-xs/5 outline-none ring-ring/24 transition-shadow before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] not-data-disabled:not-focus-visible:not-aria-invalid:not-data-pressed:before:shadow-[0_1px_--theme(--color-black/4%)] pointer-coarse:after:absolute pointer-coarse:after:size-full pointer-coarse:after:min-h-11 focus-visible:border-ring focus-visible:ring-[3px] aria-invalid:border-destructive/36 focus-visible:aria-invalid:border-destructive/64 focus-visible:aria-invalid:ring-destructive/16 data-disabled:pointer-events-none data-disabled:opacity-64 dark:bg-input/32 dark:aria-invalid:ring-destructive/24 dark:not-data-disabled:not-focus-visible:not-aria-invalid:not-data-pressed:before:shadow-[0_-1px_--theme(--color-white/6%)] [&_svg:not([class*='opacity-'])]:opacity-80 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0 [[data-disabled],:focus-visible,[aria-invalid],[data-pressed]]:shadow-none",
+  base: "border-input bg-background text-foreground ring-ring/24 focus-visible:border-ring aria-invalid:border-destructive/36 focus-visible:aria-invalid:border-destructive/64 focus-visible:aria-invalid:ring-destructive/16 dark:bg-input/32 dark:aria-invalid:ring-destructive/24 relative inline-flex min-h-8 w-full min-w-36 items-center justify-between gap-2 rounded-lg border px-[calc(--spacing(3)-1px)] text-left text-sm shadow-xs/5 transition-shadow outline-none select-none not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] not-data-disabled:not-focus-visible:not-aria-invalid:not-data-pressed:before:shadow-[0_1px_--theme(--color-black/4%)] focus-visible:ring-[3px] data-disabled:pointer-events-none data-disabled:opacity-64 dark:not-data-disabled:not-focus-visible:not-aria-invalid:not-data-pressed:before:shadow-[0_-1px_--theme(--color-white/6%)] pointer-coarse:after:absolute pointer-coarse:after:size-full pointer-coarse:after:min-h-11 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='opacity-'])]:opacity-80 [&_svg:not([class*='size-'])]:size-4 [[data-disabled],:focus-visible,[aria-invalid],[data-pressed]]:shadow-none",
   variants: {
     size: {
       default: "",
@@ -56,7 +56,7 @@ function SelectButton({
   const defaultProps = {
     children: (
       <>
-        <span className="flex-1 truncate in-data-placeholder:text-muted-foreground/72">
+        <span className="in-data-placeholder:text-muted-foreground/72 flex-1 truncate">
           {children}
         </span>
         <ChevronsUpDownIcon className={selectTriggerIconClassName} />
@@ -165,7 +165,6 @@ function SelectTriggerPrimitive({
       return;
     }
     const el = elementRef.current;
-    // biome-ignore lint/suspicious/noUnnecessaryConditions: elementRef.current is genuinely HTMLButtonElement | null at runtime — assigned by mergeRefs' ref callback, which biome's narrowing doesn't trace through.
     if (el && !el.hasAttribute("aria-labelledby")) {
       el.setAttribute("aria-labelledby", generatedId);
     }
@@ -222,7 +221,7 @@ function SelectValuePrimitive(props: SelectValuePrimitiveProps) {
 }
 
 const selectValueVariants = cva({
-  base: "flex-1 truncate data-placeholder:text-muted-foreground",
+  base: "data-placeholder:text-muted-foreground flex-1 truncate",
 });
 
 export type SelectValueProps = SelectValuePrimitiveProps;
@@ -240,13 +239,13 @@ function SelectValue({ className, ...props }: SelectValueProps) {
 // carve-out that was never applied). Base UI sets data-starting-style /
 // data-ending-style on the Select Popup part, not on the chrome `<div>` or the List.
 const selectPopupVariants = cva({
-  base: "origin-(--transform-origin) text-foreground outline-none transition-[scale,opacity] data-ending-style:scale-98 data-starting-style:scale-98 data-ending-style:opacity-0 data-starting-style:opacity-0",
+  base: "text-foreground origin-(--transform-origin) transition-[scale,opacity] outline-none data-ending-style:scale-98 data-ending-style:opacity-0 data-starting-style:scale-98 data-starting-style:opacity-0",
 });
 
 /** The popup's inner chrome `<div>`: the border, surface and shadow that make
  *  the list look like a popover. Exported so a fork can compose over it. */
 const selectPopupChromeVariants = cva({
-  base: "relative h-full min-w-(--anchor-width) rounded-lg border bg-popover not-dark:bg-clip-padding shadow-lg/5 before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
+  base: "bg-popover relative h-full min-w-(--anchor-width) rounded-lg border shadow-lg/5 not-dark:bg-clip-padding before:pointer-events-none before:absolute before:inset-0 before:rounded-[calc(var(--radius-lg)-1px)] before:shadow-[0_1px_--theme(--color-black/4%)] dark:before:shadow-[0_-1px_--theme(--color-white/6%)]",
 });
 
 /** The scroll box itself. The caller's `className` on `SelectPopup` merges
@@ -256,7 +255,7 @@ const selectListVariants = cva({
 });
 
 const selectScrollArrowVariants = cva({
-  base: "z-50 flex h-6 w-full cursor-default items-center justify-center before:pointer-events-none before:absolute before:inset-x-px before:h-[200%] before:from-50% before:from-popover",
+  base: "before:from-popover z-50 flex h-6 w-full cursor-default items-center justify-center before:pointer-events-none before:absolute before:inset-x-px before:h-[200%] before:from-50%",
   variants: {
     direction: {
       down: "bottom-0 before:bottom-px before:rounded-b-[calc(var(--radius-lg)-1px)] before:bg-linear-to-t",
@@ -375,7 +374,7 @@ function SelectItemPrimitive({ children, ...props }: SelectItemPrimitiveProps) {
           <path d="M5.252 12.7 10.2 18.63 18.748 5.37" />
         </svg>
       </BaseUISelect.ItemIndicator>
-      <BaseUISelect.ItemText className="wrap-anywhere col-start-2 min-w-0">
+      <BaseUISelect.ItemText className="col-start-2 min-w-0 wrap-anywhere">
         {children}
       </BaseUISelect.ItemText>
     </BaseUISelect.Item>
@@ -383,7 +382,7 @@ function SelectItemPrimitive({ children, ...props }: SelectItemPrimitiveProps) {
 }
 
 const selectItemVariants = cva({
-  base: "grid min-h-7 in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] cursor-default grid-cols-[1rem_minmax(0,1fr)] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-sm outline-none data-disabled:pointer-events-none data-highlighted:bg-accent data-highlighted:text-accent-foreground data-disabled:opacity-64 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "data-highlighted:bg-accent data-highlighted:text-accent-foreground grid min-h-7 cursor-default grid-cols-[1rem_minmax(0,1fr)] items-center gap-2 rounded-sm py-1 ps-2 pe-4 text-sm outline-none in-data-[side=none]:min-w-[calc(var(--anchor-width)+1.25rem)] data-disabled:pointer-events-none data-disabled:opacity-64 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
 });
 
 export type SelectItemProps = SelectItemPrimitiveProps;
@@ -397,7 +396,7 @@ function SelectItem({ className, ...props }: SelectItemProps) {
   );
 }
 
-const selectSeparatorVariants = cva({ base: "mx-2 my-1 h-px bg-border" });
+const selectSeparatorVariants = cva({ base: "bg-border mx-2 my-1 h-px" });
 
 export type SelectSeparatorProps = BaseUISelect.Separator.Props;
 
@@ -418,7 +417,7 @@ function SelectGroup(props: SelectGroupProps) {
 }
 
 const selectGroupLabelVariants = cva({
-  base: "px-2 py-1.5 font-medium text-muted-foreground text-xs",
+  base: "text-muted-foreground px-2 py-1.5 text-xs font-medium",
 });
 
 export type SelectGroupLabelProps = BaseUISelect.GroupLabel.Props;
@@ -434,7 +433,7 @@ function SelectGroupLabel({ className, ...props }: SelectGroupLabelProps) {
 }
 
 const selectLabelVariants = cva({
-  base: "not-in-data-[slot=field]:mb-2 inline-flex cursor-default items-center gap-2 font-medium text-sm/4 text-foreground",
+  base: "text-foreground inline-flex cursor-default items-center gap-2 text-sm/4 font-medium not-in-data-[slot=field]:mb-2",
 });
 
 export type SelectLabelProps = BaseUISelect.Label.Props;
