@@ -11,7 +11,7 @@
     "explained": 0,
     "exports": 15,
     "moved": 1,
-    "text": "+80 -23"
+    "text": "+79 -22"
   },
   "exports": {
     "added": [
@@ -40,8 +40,8 @@
     "@AccordionTrigger > Accordion.Header": "@AccordionTriggerPrimitive > Accordion.Header"
   },
   "text": {
-    "added": 80,
-    "removed": 23,
-    "digest": "sha256:dfb30e98ae9aadf0"
+    "added": 79,
+    "removed": 22,
+    "digest": "sha256:04934dad0e714cd3"
   }
 }

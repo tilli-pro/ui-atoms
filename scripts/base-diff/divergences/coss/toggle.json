@@ -11,7 +11,7 @@
     "explained": 16,
     "exports": 2,
     "moved": 0,
-    "text": "+20 -19"
+    "text": "+19 -18"
   },
   "types": {
     "added": ["TogglePrimitiveProps", "ToggleProps"]
@@ -44,8 +44,8 @@
     }
   },
   "text": {
-    "added": 20,
-    "removed": 19,
-    "digest": "sha256:cef40af90f47a15b"
+    "added": 19,
+    "removed": 18,
+    "digest": "sha256:a20f461ab00685cf"
   }
 }

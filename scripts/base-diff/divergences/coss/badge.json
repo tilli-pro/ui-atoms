@@ -11,7 +11,7 @@
     "explained": 22,
     "exports": 2,
     "moved": 0,
-    "text": "+24 -20"
+    "text": "+23 -19"
   },
   "exports": {
     "added": ["BadgePrimitive"]
@@ -53,8 +53,8 @@
     }
   },
   "text": {
-    "added": 24,
-    "removed": 20,
-    "digest": "sha256:e645cd45c3c8d9ef"
+    "added": 23,
+    "removed": 19,
+    "digest": "sha256:93df08c688d6c08e"
   }
 }

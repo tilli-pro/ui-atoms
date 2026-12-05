@@ -5,7 +5,7 @@
 import { readFileSync } from "node:fs";
 import { join, posix } from "node:path";
 import { parseSource, walk } from "./ast.js";
-import { biomeFormat, biomeLintFix } from "./biome.js";
+import { biomeFormat, biomeLintFix, biomeTailwindNames } from "./biome.js";
 import { compareStructure, counts, type StructuralDiff } from "./compare.js";
 import { extractStructure, type Structure } from "./extract.js";
 import {
@@ -190,7 +190,8 @@ export async function analyse(target: Target, env: Env): Promise<Analysis> {
   const ops = diffLines(toLines(normalisedBase), toLines(normalisedOurs));
   const text = measure(ops);
 
-  const base = structureOf(baseCode, target.base);
+  const namedBase = await biomeTailwindNames(baseCode, target.ours, env.root);
+  const base = structureOf(namedBase, target.base);
   const ours = structureOf(oursCode, target.ours);
   const held = env.rule.files.has(target.ours);
   const exceptions = env.rule.exceptions[target.ours] ?? [];
@@ -200,7 +201,7 @@ export async function analyse(target: Target, env: Env): Promise<Analysis> {
     held
       ? {
           rule: SIZE_RAMP,
-          base: structureOf(baseCode, target.base, (toks) =>
+          base: structureOf(namedBase, target.base, (toks) =>
             collapseSizeRamp(toks, exceptions),
           ),
         }

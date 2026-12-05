@@ -10,14 +10,14 @@
     "explained": 0,
     "exports": 1,
     "moved": 0,
-    "text": "+2 -3"
+    "text": "+0 -1"
   },
   "exports": {
     "removed": ["ProgressPrimitive"]
   },
   "text": {
-    "added": 2,
-    "removed": 3,
-    "digest": "sha256:2a1eb17a51491bd4"
+    "added": 0,
+    "removed": 1,
+    "digest": "sha256:4d78bfd5ad87f718"
   }
 }

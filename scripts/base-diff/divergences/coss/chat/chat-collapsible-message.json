@@ -6,21 +6,15 @@
   "disposition": "take-upstream-wholesale",
   "shape": "house",
   "summary": {
-    "unexplained": 2,
+    "unexplained": 0,
     "explained": 0,
     "exports": 0,
     "moved": 0,
-    "text": "+3 -3"
-  },
-  "slots": {
-    "@renderPlainText > p": {
-      "added": ["wrap-break-word"],
-      "removed": ["break-words"]
-    }
+    "text": "+0 -0"
   },
   "text": {
-    "added": 3,
-    "removed": 3,
-    "digest": "sha256:e68f24e405129b80"
+    "added": 0,
+    "removed": 0,
+    "digest": "sha256:e3b0c44298fc1c14"
   }
 }

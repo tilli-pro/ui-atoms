@@ -107,16 +107,19 @@ What it does, in two halves:
   import aliases renamed to ours (`XPrimitive` → `BaseUIX`). JSX attributes are sorted in
   Biome's order before Biome sees them: its 2.5 sort assist corrupts an element whose
   attribute value holds another unsorted element (a guard fails the run if an attribute
-  ever comes out duplicated). Biome then applies the two
-  lint fixes our tree is clean on (`noImplicitBoolean`, `useSimplifiedLogicExpression`)
-  and formats and organises imports with the repository's configuration; our file goes
+  ever comes out duplicated). Biome then applies the
+  lint fixes our tree is clean on (`noImplicitBoolean`, `useSimplifiedLogicExpression`,
+  and the Tailwind class rules: Tailwind 4 names for legacy utilities, the variable
+  shorthand, and the shared class order) and formats and organises imports with the repository's configuration; our file goes
   through the same formatting. The record keeps the added/removed line counts and a
   digest of the changed lines, so drift outside class strings is caught too.
 - **Structure.** Both sides are read for their exports (values and types) and for the
   class tokens on each `data-slot` — from `cn(…)`, `cva` base/variants/compound
   variants in either syntax, plain `className` strings, interpolated constants and
   record lookups, following a styled part's classes through its `<Part>Primitive`
-  (including `inputClassName`-style props) to the slot they land on. Tokens are compared
+  (including `inputClassName`-style props) to the slot they land on. The base is read
+  with its classes spelled the Tailwind 4 way first (`break-words` → `wrap-break-word`),
+  as the linter keeps ours, so a renamed utility is not a divergence. Tokens are compared
   as sets per slot, and per variant where both sides derive the same condition; a class
   set that only moved to another element is reported as moved. A value imported from
   another module is one reference token (`{components/button#buttonVariants()}`), so a
