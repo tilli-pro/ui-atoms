@@ -9,6 +9,48 @@
 
 `Sheet` is the `@tilli.dev/ui-atoms/sheet` entry: 12 styled parts built on Base UI's `dialog`.
 
+## Imports and options
+
+```tsx
+import {
+  Sheet,
+  SheetBackdrop,
+  SheetClose,
+  SheetDescription,
+  SheetFooter,
+  SheetHeader,
+  SheetPanel,
+  SheetPopup,
+  SheetPortal,
+  SheetTitle,
+  SheetTrigger,
+  SheetViewport,
+} from "@tilli.dev/ui-atoms/sheet";
+
+// Unstyled parts, same entry: SheetBackdropPrimitive, SheetDescriptionPrimitive, SheetFooterPrimitive, SheetHeaderPrimitive, SheetPanelPrimitive, SheetPopupPrimitive, SheetTitlePrimitive, SheetViewportPrimitive
+
+// sheetBackdropVariants (the classes of SheetBackdrop): one class set, no options
+
+// sheetDescriptionVariants (the classes of SheetDescription): one class set, no options
+
+// sheetFooterVariants (the classes of SheetFooter)
+//   variant: "bare" | "default", default "default"
+
+// sheetHeaderVariants (the classes of SheetHeader): one class set, no options
+
+// sheetPanelVariants (the classes of SheetPanel): one class set, no options
+
+// sheetPopupVariants (the classes of SheetPopup)
+//   side: "bottom" | "left" | "right" | "top", default "right"
+//   variant: "default" | "inset", default "default"
+
+// sheetTitleVariants (the classes of SheetTitle): one class set, no options
+
+// sheetViewportVariants (the classes of SheetViewport)
+//   side: "bottom" | "left" | "right" | "top"
+//   variant: "default" | "inset", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

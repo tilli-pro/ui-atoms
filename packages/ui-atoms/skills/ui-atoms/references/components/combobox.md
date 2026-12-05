@@ -7,6 +7,72 @@
 
 `Combobox` is the `@tilli.dev/ui-atoms/combobox` entry: 19 styled parts built on Base UI's `combobox`.
 
+## Imports and options
+
+```tsx
+import {
+  Combobox,
+  ComboboxChip,
+  ComboboxChipRemove,
+  ComboboxChips,
+  ComboboxChipsInput,
+  ComboboxClear,
+  ComboboxCollection,
+  ComboboxEmpty,
+  ComboboxGroup,
+  ComboboxGroupLabel,
+  ComboboxInput,
+  ComboboxItem,
+  ComboboxList,
+  ComboboxPopup,
+  ComboboxRow,
+  ComboboxSeparator,
+  ComboboxStatus,
+  ComboboxTrigger,
+  ComboboxValue,
+} from "@tilli.dev/ui-atoms/combobox";
+
+// Unstyled parts, same entry: ComboboxChipPrimitive, ComboboxChipsPrimitive, ComboboxChipsInputPrimitive, ComboboxEmptyPrimitive, ComboboxGroupPrimitive, ComboboxGroupLabelPrimitive, ComboboxInputPrimitive, ComboboxItemPrimitive, ComboboxListPrimitive, ComboboxPopupPrimitive, ComboboxSeparatorPrimitive, ComboboxStatusPrimitive
+
+// comboboxAffordanceVariants
+//   size: "default" | "sm", default "default"
+
+// comboboxChipRemoveVariants (the classes of ComboboxChipRemove): one class set, no options
+
+// comboboxChipVariants (the classes of ComboboxChip): one class set, no options
+
+// comboboxChipsInputVariants (the classes of ComboboxChipsInput)
+//   size: "default" | "sm", default "default"
+
+// comboboxChipsStartAddonVariants: one class set, no options
+
+// comboboxChipsVariants (the classes of ComboboxChips): one class set, no options
+
+// comboboxEmptyVariants (the classes of ComboboxEmpty): one class set, no options
+
+// comboboxGroupLabelVariants (the classes of ComboboxGroupLabel): one class set, no options
+
+// comboboxGroupVariants (the classes of ComboboxGroup): one class set, no options
+
+// comboboxInputGroupVariants: one class set, no options
+
+// comboboxInputVariants (the classes of ComboboxInput)
+//   size: "default" | "sm", default "default"
+//   startAddon: false | true, default false
+
+// comboboxItemVariants (the classes of ComboboxItem): one class set, no options
+
+// comboboxListVariants (the classes of ComboboxList): one class set, no options
+
+// comboboxPopupFrameVariants: one class set, no options
+
+// comboboxSeparatorVariants (the classes of ComboboxSeparator): one class set, no options
+
+// comboboxStartAddonVariants: one class set, no options
+
+// comboboxStatusVariants (the classes of ComboboxStatus): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

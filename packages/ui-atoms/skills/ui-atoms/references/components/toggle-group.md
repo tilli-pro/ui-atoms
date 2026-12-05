@@ -7,6 +7,20 @@
 
 `ToggleGroup` is the `@tilli.dev/ui-atoms/toggle-group` entry: 3 styled parts built on Base UI's `toggle-group`.
 
+## Imports and options
+
+```tsx
+import { ToggleGroup, ToggleGroupItem, ToggleGroupSeparator } from "@tilli.dev/ui-atoms/toggle-group";
+
+// Unstyled parts, same entry: ToggleGroupPrimitive
+
+// toggleGroupSeparatorVariants (the classes of ToggleGroupSeparator): one class set, no options
+
+// toggleGroupVariants (the classes of ToggleGroup)
+//   orientation: "horizontal" | "vertical", default "horizontal"
+//   variant: "default" | "outline", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

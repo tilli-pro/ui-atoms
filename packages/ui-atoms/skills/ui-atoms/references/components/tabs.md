@@ -7,6 +7,31 @@
 
 `Tabs` is the `@tilli.dev/ui-atoms/tabs` entry: 4 styled parts built on Base UI's `tabs`.
 
+## Imports and options
+
+```tsx
+import {
+  Tabs,
+  TabsList,
+  TabsPanel,
+  TabsTab,
+} from "@tilli.dev/ui-atoms/tabs";
+
+// Unstyled parts, same entry: TabsPrimitive, TabsListPrimitive, TabsPanelPrimitive, TabsTabPrimitive
+
+// tabsIndicatorVariants
+//   variant: "default" | "underline", default "default"
+
+// tabsListVariants (the classes of TabsList)
+//   variant: "default" | "underline", default "default"
+
+// tabsPanelVariants (the classes of TabsPanel): one class set, no options
+
+// tabsTabVariants (the classes of TabsTab): one class set, no options
+
+// tabsVariants (the classes of Tabs): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

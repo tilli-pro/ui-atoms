@@ -9,6 +9,58 @@
 
 `Command` is the `@tilli.dev/ui-atoms/command` entry: 19 styled parts built on Base UI's `dialog`.
 
+## Imports and options
+
+```tsx
+import {
+  Command,
+  CommandCollection,
+  CommandCreateHandle,
+  CommandDialog,
+  CommandDialogBackdrop,
+  CommandDialogPopup,
+  CommandDialogPortal,
+  CommandDialogTrigger,
+  CommandDialogViewport,
+  CommandEmpty,
+  CommandFooter,
+  CommandGroup,
+  CommandGroupLabel,
+  CommandInput,
+  CommandItem,
+  CommandList,
+  CommandPanel,
+  CommandSeparator,
+  CommandShortcut,
+} from "@tilli.dev/ui-atoms/command";
+
+// Unstyled parts, same entry: CommandDialogBackdropPrimitive, CommandDialogPopupPrimitive, CommandDialogViewportPrimitive
+
+// commandDialogBackdropVariants (the classes of CommandDialogBackdrop): one class set, no options
+
+// commandDialogPopupVariants (the classes of CommandDialogPopup): one class set, no options
+
+// commandDialogViewportVariants (the classes of CommandDialogViewport): one class set, no options
+
+// commandEmptyVariants (the classes of CommandEmpty): one class set, no options
+
+// commandFooterVariants (the classes of CommandFooter): one class set, no options
+
+// commandInputFrameVariants: one class set, no options
+
+// commandInputVariants (the classes of CommandInput): one class set, no options
+
+// commandItemVariants (the classes of CommandItem): one class set, no options
+
+// commandListVariants (the classes of CommandList): one class set, no options
+
+// commandPanelVariants (the classes of CommandPanel): one class set, no options
+
+// commandSeparatorVariants (the classes of CommandSeparator): one class set, no options
+
+// commandShortcutVariants (the classes of CommandShortcut): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

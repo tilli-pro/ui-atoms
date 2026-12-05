@@ -17,6 +17,12 @@ Needs the optional peer `motion` (package README).
 
 No upstream counterpart: no coss counterpart; built on `motion` (package README).
 
+## Imports and options
+
+```tsx
+import { NumberTicker } from "@tilli.dev/ui-atoms/number-ticker";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

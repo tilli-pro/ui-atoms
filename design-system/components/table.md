@@ -9,6 +9,41 @@
 
 `Table` is the `@tilli.dev/ui-atoms/table` entry: 8 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Table,
+  TableBody,
+  TableCaption,
+  TableCell,
+  TableFooter,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@tilli.dev/ui-atoms/table";
+
+// Unstyled parts, same entry: TablePrimitive, TableBodyPrimitive, TableCaptionPrimitive, TableCellPrimitive, TableFooterPrimitive, TableHeadPrimitive, TableHeaderPrimitive, TableRowPrimitive
+
+// tableBodyVariants (the classes of TableBody): one class set, no options
+
+// tableCaptionVariants (the classes of TableCaption): one class set, no options
+
+// tableCellVariants (the classes of TableCell): one class set, no options
+
+// tableContainerVariants: one class set, no options
+
+// tableFooterVariants (the classes of TableFooter): one class set, no options
+
+// tableHeadVariants (the classes of TableHead): one class set, no options
+
+// tableHeaderVariants (the classes of TableHeader): one class set, no options
+
+// tableRowVariants (the classes of TableRow): one class set, no options
+
+// tableVariants (the classes of Table): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -7,6 +7,16 @@
 
 `Form` is the `@tilli.dev/ui-atoms/form` entry: 1 styled part built on Base UI's `form`.
 
+## Imports and options
+
+```tsx
+import { Form } from "@tilli.dev/ui-atoms/form";
+
+// Unstyled parts, same entry: FormPrimitive
+
+// formVariants (the classes of Form): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

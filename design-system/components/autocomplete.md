@@ -9,6 +9,59 @@
 
 `Autocomplete` is the `@tilli.dev/ui-atoms/autocomplete` entry: 15 styled parts built on Base UI's `autocomplete`.
 
+## Imports and options
+
+```tsx
+import {
+  Autocomplete,
+  AutocompleteClear,
+  AutocompleteCollection,
+  AutocompleteEmpty,
+  AutocompleteGroup,
+  AutocompleteGroupLabel,
+  AutocompleteInput,
+  AutocompleteItem,
+  AutocompleteList,
+  AutocompletePopup,
+  AutocompleteRow,
+  AutocompleteSeparator,
+  AutocompleteStatus,
+  AutocompleteTrigger,
+  AutocompleteValue,
+} from "@tilli.dev/ui-atoms/autocomplete";
+
+// Unstyled parts, same entry: AutocompleteClearPrimitive, AutocompleteEmptyPrimitive, AutocompleteGroupPrimitive, AutocompleteGroupLabelPrimitive, AutocompleteInputPrimitive, AutocompleteItemPrimitive, AutocompleteListPrimitive, AutocompletePopupPrimitive, AutocompleteSeparatorPrimitive, AutocompleteStatusPrimitive
+
+// autocompleteAffordanceVariants
+//   size: "default" | "sm", default "default"
+
+// autocompleteClearVariants (the classes of AutocompleteClear): one class set, no options
+
+// autocompleteEmptyVariants (the classes of AutocompleteEmpty): one class set, no options
+
+// autocompleteGroupLabelVariants (the classes of AutocompleteGroupLabel): one class set, no options
+
+// autocompleteGroupVariants (the classes of AutocompleteGroup): one class set, no options
+
+// autocompleteInputGroupVariants: one class set, no options
+
+// autocompleteInputVariants (the classes of AutocompleteInput)
+//   size: "default" | "sm", default "default"
+//   startAddon: false | true, default false
+
+// autocompleteItemVariants (the classes of AutocompleteItem): one class set, no options
+
+// autocompleteListVariants (the classes of AutocompleteList): one class set, no options
+
+// autocompletePopupFrameVariants: one class set, no options
+
+// autocompleteSeparatorVariants (the classes of AutocompleteSeparator): one class set, no options
+
+// autocompleteStartAddonVariants: one class set, no options
+
+// autocompleteStatusVariants (the classes of AutocompleteStatus): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

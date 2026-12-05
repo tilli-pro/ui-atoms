@@ -13,6 +13,12 @@
 
 No upstream counterpart: no coss counterpart; re-authored on base-ui `useRender` (package README).
 
+## Imports and options
+
+```tsx
+import { AspectRatio } from "@tilli.dev/ui-atoms/aspect-ratio";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

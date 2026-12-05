@@ -9,6 +9,18 @@
 
 `Badge` is the `@tilli.dev/ui-atoms/badge` entry: 1 styled part.
 
+## Imports and options
+
+```tsx
+import { Badge } from "@tilli.dev/ui-atoms/badge";
+
+// Unstyled parts, same entry: BadgePrimitive
+
+// badgeVariants (the classes of Badge)
+//   size: "default" | "lg" | "sm", default "default"
+//   variant: "default" | "destructive" | "error" | "info" | "outline" | "secondary" | "success" | "warning", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -9,6 +9,12 @@
 
 `Spinner` is the `@tilli.dev/ui-atoms/spinner` entry: 1 styled part.
 
+## Imports and options
+
+```tsx
+import { Spinner } from "@tilli.dev/ui-atoms/spinner";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

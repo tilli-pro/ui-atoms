@@ -9,6 +9,28 @@
 
 `Alert` is the `@tilli.dev/ui-atoms/alert` entry: 4 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Alert,
+  AlertAction,
+  AlertDescription,
+  AlertTitle,
+} from "@tilli.dev/ui-atoms/alert";
+
+// Unstyled parts, same entry: AlertPrimitive, AlertActionPrimitive, AlertDescriptionPrimitive, AlertTitlePrimitive
+
+// alertActionVariants (the classes of AlertAction): one class set, no options
+
+// alertDescriptionVariants (the classes of AlertDescription): one class set, no options
+
+// alertTitleVariants (the classes of AlertTitle): one class set, no options
+
+// alertVariants (the classes of Alert)
+//   variant: "default" | "error" | "info" | "success" | "warning", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

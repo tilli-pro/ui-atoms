@@ -13,6 +13,20 @@
 
 No upstream counterpart: no coss counterpart (package README).
 
+## Imports and options
+
+```tsx
+import { FormRootError } from "@tilli.dev/ui-atoms/form-root-error";
+
+// Unstyled parts, same entry: FormRootErrorPrimitive
+
+// formRootErrorCardHeaderVariants: one class set, no options
+
+// formRootErrorVariants (the classes of FormRootError)
+//   variant: "default" | "card", default "default"
+//   size: "default" | "sm" | "md" | "lg", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

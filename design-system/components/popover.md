@@ -9,6 +9,32 @@
 
 `Popover` is the `@tilli.dev/ui-atoms/popover` entry: 7 styled parts built on Base UI's `popover`.
 
+## Imports and options
+
+```tsx
+import {
+  Popover,
+  PopoverClose,
+  PopoverCreateHandle,
+  PopoverDescription,
+  PopoverPopup,
+  PopoverTitle,
+  PopoverTrigger,
+} from "@tilli.dev/ui-atoms/popover";
+
+// Unstyled parts, same entry: PopoverDescriptionPrimitive, PopoverPopupPrimitive, PopoverTitlePrimitive
+
+// popoverDescriptionVariants (the classes of PopoverDescription): one class set, no options
+
+// popoverPopupVariants (the classes of PopoverPopup)
+//   tooltipStyle: false | true, default false
+
+// popoverTitleVariants (the classes of PopoverTitle): one class set, no options
+
+// popoverViewportVariants
+//   tooltipStyle: false | true, default false
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -7,6 +7,49 @@
 
 `Menu` is the `@tilli.dev/ui-atoms/menu` entry: 17 styled parts built on Base UI's `menu`.
 
+## Imports and options
+
+```tsx
+import {
+  Menu,
+  MenuCheckboxItem,
+  MenuCreateHandle,
+  MenuGroup,
+  MenuGroupLabel,
+  MenuItem,
+  MenuLinkItem,
+  MenuPopup,
+  MenuPortal,
+  MenuRadioGroup,
+  MenuRadioItem,
+  MenuSeparator,
+  MenuShortcut,
+  MenuSub,
+  MenuSubPopup,
+  MenuSubTrigger,
+  MenuTrigger,
+} from "@tilli.dev/ui-atoms/menu";
+
+// Unstyled parts, same entry: MenuCheckboxItemPrimitive, MenuGroupLabelPrimitive, MenuItemPrimitive, MenuLinkItemPrimitive, MenuPopupPrimitive, MenuRadioItemPrimitive, MenuSeparatorPrimitive, MenuShortcutPrimitive, MenuSubTriggerPrimitive
+
+// menuCheckboxItemVariants (the classes of MenuCheckboxItem)
+//   variant: "default" | "switch", default "default"
+
+// menuGroupLabelVariants (the classes of MenuGroupLabel): one class set, no options
+
+// menuItemVariants (the classes of MenuItem): one class set, no options
+
+// menuPopupVariants (the classes of MenuPopup): one class set, no options
+
+// menuRadioItemVariants (the classes of MenuRadioItem): one class set, no options
+
+// menuSeparatorVariants (the classes of MenuSeparator): one class set, no options
+
+// menuShortcutVariants (the classes of MenuShortcut): one class set, no options
+
+// menuSubTriggerVariants (the classes of MenuSubTrigger): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

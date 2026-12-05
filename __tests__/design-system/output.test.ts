@@ -190,6 +190,27 @@ describe("the skill shipped in the package", () => {
     }
   });
 
+  it("states imports, options and token values in code blocks", () => {
+    // Indexers that keep code blocks and drop tables (Context7) must still get these.
+    const button = skills.get("ui-atoms/references/components/button.md") ?? "";
+    expect(button).toContain(
+      'import { Button } from "@tilli.dev/ui-atoms/button";',
+    );
+    expect(button).toContain("// Unstyled parts, same entry: ButtonPrimitive");
+    expect(button).toMatch(/\/\/ {3}variant: .*"brand".*, default "default"/);
+    const dialog = skills.get("ui-atoms/references/components/dialog.md") ?? "";
+    expect(dialog).toMatch(
+      /\/\/ {3}bottomStickOnMobile: false \| true, default true/,
+    );
+    const tokens = skills.get("ui-atoms/references/tokens.md") ?? "";
+    for (const theme of ["tilli", "neutral", "nudge", "beacon"])
+      for (const set of ["light", "dark", "contrast-light", "contrast-dark"])
+        expect(tokens).toContain(`@utility theme-${theme}-${set} {`);
+    expect(tokens).toMatch(
+      /^ {2}--background: oklch\([^)]+\); \/\* #[0-9a-f]{6} \*\/$/m,
+    );
+  });
+
   it("leaves out what only the static and one-page routes use", () => {
     for (const [path, content] of skills) {
       expect(content.includes("```html"), path).toBe(false);

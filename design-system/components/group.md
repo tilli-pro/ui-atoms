@@ -9,6 +9,21 @@
 
 `Group` is the `@tilli.dev/ui-atoms/group` entry: 3 styled parts.
 
+## Imports and options
+
+```tsx
+import { Group, GroupSeparator, GroupText } from "@tilli.dev/ui-atoms/group";
+
+// Unstyled parts, same entry: GroupPrimitive, GroupTextPrimitive
+
+// groupSeparatorVariants (the classes of GroupSeparator): one class set, no options
+
+// groupTextVariants (the classes of GroupText): one class set, no options
+
+// groupVariants (the classes of Group)
+//   orientation: "horizontal" | "vertical", default "horizontal"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

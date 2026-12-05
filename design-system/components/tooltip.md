@@ -9,6 +9,22 @@
 
 `Tooltip` is the `@tilli.dev/ui-atoms/tooltip` entry: 5 styled parts built on Base UI's `tooltip`.
 
+## Imports and options
+
+```tsx
+import {
+  Tooltip,
+  TooltipCreateHandle,
+  TooltipPopup,
+  TooltipProvider,
+  TooltipTrigger,
+} from "@tilli.dev/ui-atoms/tooltip";
+
+// Unstyled parts, same entry: TooltipPopupPrimitive
+
+// tooltipPopupVariants (the classes of TooltipPopup): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

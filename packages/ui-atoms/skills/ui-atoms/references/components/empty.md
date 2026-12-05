@@ -7,6 +7,36 @@
 
 `Empty` is the `@tilli.dev/ui-atoms/empty` entry: 6 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Empty,
+  EmptyContent,
+  EmptyDescription,
+  EmptyHeader,
+  EmptyMedia,
+  EmptyTitle,
+} from "@tilli.dev/ui-atoms/empty";
+
+// Unstyled parts, same entry: EmptyPrimitive, EmptyContentPrimitive, EmptyDescriptionPrimitive, EmptyHeaderPrimitive, EmptyMediaPrimitive, EmptyTitlePrimitive
+
+// emptyContentVariants (the classes of EmptyContent): one class set, no options
+
+// emptyDescriptionVariants (the classes of EmptyDescription): one class set, no options
+
+// emptyHeaderVariants (the classes of EmptyHeader): one class set, no options
+
+// emptyMediaFrameVariants: one class set, no options
+
+// emptyMediaVariants (the classes of EmptyMedia)
+//   variant: "default" | "icon", default "default"
+
+// emptyTitleVariants (the classes of EmptyTitle): one class set, no options
+
+// emptyVariants (the classes of Empty): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -17,6 +17,25 @@ Needs the optional peer `react-resizable-panels` (package README).
 
 No upstream counterpart: no coss counterpart; built on `react-resizable-panels` (package README).
 
+## Imports and options
+
+```tsx
+import {
+  ResizableHandle,
+  ResizableHandleGrip,
+  ResizablePanel,
+  ResizablePanelGroup,
+} from "@tilli.dev/ui-atoms/resizable";
+
+// Unstyled parts, same entry: ResizableHandlePrimitive, ResizableHandleGripPrimitive, ResizablePanelGroupPrimitive
+
+// resizableHandleGripVariants (the classes of ResizableHandleGrip): one class set, no options
+
+// resizableHandleVariants (the classes of ResizableHandle): one class set, no options
+
+// resizablePanelGroupVariants (the classes of ResizablePanelGroup): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

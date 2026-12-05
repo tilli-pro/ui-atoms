@@ -7,6 +7,19 @@
 
 `NumberField` is the `@tilli.dev/ui-atoms/number-field` entry: 6 styled parts built on Base UI's `number-field`.
 
+## Imports and options
+
+```tsx
+import {
+  NumberField,
+  NumberFieldDecrement,
+  NumberFieldGroup,
+  NumberFieldIncrement,
+  NumberFieldInput,
+  NumberFieldScrubArea,
+} from "@tilli.dev/ui-atoms/number-field";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

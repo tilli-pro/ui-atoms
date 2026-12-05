@@ -9,6 +9,20 @@
 
 `RadioGroup` is the `@tilli.dev/ui-atoms/radio-group` entry: 2 styled parts built on Base UI's `radio`, `radio-group`.
 
+## Imports and options
+
+```tsx
+import { Radio, RadioGroup } from "@tilli.dev/ui-atoms/radio-group";
+
+// Unstyled parts, same entry: RadioPrimitive, RadioGroupPrimitive
+
+// radioGroupVariants (the classes of RadioGroup): one class set, no options
+
+// radioIndicatorVariants: one class set, no options
+
+// radioVariants (the classes of Radio): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

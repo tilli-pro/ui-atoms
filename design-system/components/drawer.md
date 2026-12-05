@@ -9,6 +9,89 @@
 
 `Drawer` is the `@tilli.dev/ui-atoms/drawer` entry: 25 styled parts built on Base UI's `checkbox`, `drawer`, `radio`, `radio-group`.
 
+## Imports and options
+
+```tsx
+import {
+  Drawer,
+  DrawerBackdrop,
+  DrawerBar,
+  DrawerClose,
+  DrawerContent,
+  DrawerCreateHandle,
+  DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerMenu,
+  DrawerMenuCheckboxItem,
+  DrawerMenuGroup,
+  DrawerMenuGroupLabel,
+  DrawerMenuItem,
+  DrawerMenuRadioGroup,
+  DrawerMenuRadioItem,
+  DrawerMenuSeparator,
+  DrawerMenuTrigger,
+  DrawerPanel,
+  DrawerPopup,
+  DrawerPortal,
+  DrawerSwipeArea,
+  DrawerTitle,
+  DrawerTrigger,
+  DrawerViewport,
+} from "@tilli.dev/ui-atoms/drawer";
+
+// Unstyled parts, same entry: DrawerBackdropPrimitive, DrawerBarPrimitive, DrawerDescriptionPrimitive, DrawerFooterPrimitive, DrawerHeaderPrimitive, DrawerMenuPrimitive, DrawerMenuCheckboxItemPrimitive, DrawerMenuGroupPrimitive, DrawerMenuGroupLabelPrimitive, DrawerMenuItemPrimitive, DrawerMenuRadioGroupPrimitive, DrawerMenuRadioItemPrimitive, DrawerMenuSeparatorPrimitive, DrawerPanelPrimitive, DrawerPopupPrimitive, DrawerSwipeAreaPrimitive, DrawerTitlePrimitive, DrawerViewportPrimitive
+
+// drawerBackdropVariants (the classes of DrawerBackdrop): one class set, no options
+
+// drawerBarVariants (the classes of DrawerBar)
+//   position: "bottom" | "left" | "right" | "top", default "bottom"
+
+// drawerDescriptionVariants (the classes of DrawerDescription): one class set, no options
+
+// drawerFooterVariants (the classes of DrawerFooter)
+//   allowSelection: false | true, default true
+//   variant: "bare" | "default", default "default"
+
+// drawerHeaderVariants (the classes of DrawerHeader)
+//   allowSelection: false | true, default false
+
+// drawerMenuCheckboxItemVariants (the classes of DrawerMenuCheckboxItem)
+//   variant: "default" | "switch", default "default"
+
+// drawerMenuGroupLabelVariants (the classes of DrawerMenuGroupLabel): one class set, no options
+
+// drawerMenuGroupVariants (the classes of DrawerMenuGroup): one class set, no options
+
+// drawerMenuItemVariants (the classes of DrawerMenuItem): one class set, no options
+
+// drawerMenuRadioGroupVariants (the classes of DrawerMenuRadioGroup): one class set, no options
+
+// drawerMenuRadioItemVariants (the classes of DrawerMenuRadioItem): one class set, no options
+
+// drawerMenuSeparatorVariants (the classes of DrawerMenuSeparator): one class set, no options
+
+// drawerMenuTriggerVariants (the classes of DrawerMenuTrigger): one class set, no options
+
+// drawerMenuVariants (the classes of DrawerMenu): one class set, no options
+
+// drawerPanelVariants (the classes of DrawerPanel)
+//   allowSelection: false | true, default true
+
+// drawerPopupVariants (the classes of DrawerPopup)
+//   position: "bottom" | "left" | "right" | "top", default "bottom"
+//   variant: "default" | "inset" | "straight", default "default"
+
+// drawerSwipeAreaVariants (the classes of DrawerSwipeArea)
+//   position: "bottom" | "left" | "right" | "top", default "bottom"
+
+// drawerTitleVariants (the classes of DrawerTitle): one class set, no options
+
+// drawerViewportVariants (the classes of DrawerViewport)
+//   position: "bottom" | "left" | "right" | "top", default "bottom"
+//   variant: "default" | "inset" | "straight", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -9,6 +9,44 @@
 
 `AlertDialog` is the `@tilli.dev/ui-atoms/alert-dialog` entry: 12 styled parts built on Base UI's `alert-dialog`.
 
+## Imports and options
+
+```tsx
+import {
+  AlertDialog,
+  AlertDialogBackdrop,
+  AlertDialogClose,
+  AlertDialogCreateHandle,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogPopup,
+  AlertDialogPortal,
+  AlertDialogTitle,
+  AlertDialogTrigger,
+  AlertDialogViewport,
+} from "@tilli.dev/ui-atoms/alert-dialog";
+
+// Unstyled parts, same entry: AlertDialogBackdropPrimitive, AlertDialogDescriptionPrimitive, AlertDialogFooterPrimitive, AlertDialogHeaderPrimitive, AlertDialogPopupPrimitive, AlertDialogTitlePrimitive, AlertDialogViewportPrimitive
+
+// alertDialogBackdropVariants (the classes of AlertDialogBackdrop): one class set, no options
+
+// alertDialogDescriptionVariants (the classes of AlertDialogDescription): one class set, no options
+
+// alertDialogFooterVariants (the classes of AlertDialogFooter)
+//   variant: "bare" | "default", default "default"
+
+// alertDialogHeaderVariants (the classes of AlertDialogHeader): one class set, no options
+
+// alertDialogPopupVariants (the classes of AlertDialogPopup)
+//   bottomStickOnMobile: false | true, default true
+
+// alertDialogTitleVariants (the classes of AlertDialogTitle): one class set, no options
+
+// alertDialogViewportVariants (the classes of AlertDialogViewport)
+//   bottomStickOnMobile: false | true, default false
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

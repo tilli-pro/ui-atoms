@@ -9,6 +9,47 @@
 
 `Dialog` is the `@tilli.dev/ui-atoms/dialog` entry: 13 styled parts built on Base UI's `dialog`.
 
+## Imports and options
+
+```tsx
+import {
+  Dialog,
+  DialogBackdrop,
+  DialogClose,
+  DialogCreateHandle,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogPanel,
+  DialogPopup,
+  DialogPortal,
+  DialogTitle,
+  DialogTrigger,
+  DialogViewport,
+} from "@tilli.dev/ui-atoms/dialog";
+
+// Unstyled parts, same entry: DialogBackdropPrimitive, DialogDescriptionPrimitive, DialogFooterPrimitive, DialogHeaderPrimitive, DialogPanelPrimitive, DialogPopupPrimitive, DialogTitlePrimitive, DialogViewportPrimitive
+
+// dialogBackdropVariants (the classes of DialogBackdrop): one class set, no options
+
+// dialogDescriptionVariants (the classes of DialogDescription): one class set, no options
+
+// dialogFooterVariants (the classes of DialogFooter)
+//   variant: "bare" | "default", default "default"
+
+// dialogHeaderVariants (the classes of DialogHeader): one class set, no options
+
+// dialogPanelVariants (the classes of DialogPanel): one class set, no options
+
+// dialogPopupVariants (the classes of DialogPopup)
+//   bottomStickOnMobile: false | true, default true
+
+// dialogTitleVariants (the classes of DialogTitle): one class set, no options
+
+// dialogViewportVariants (the classes of DialogViewport)
+//   bottomStickOnMobile: false | true, default false
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

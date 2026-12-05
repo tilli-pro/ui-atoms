@@ -15,6 +15,20 @@ Needs the optional peer `@daypicker/react` (package README).
 
 No upstream counterpart: coss's calendar plus an optional 24-hour time field (`showTime`, `CalendarTime`); no upstream component ships one, so it follows coss's `p-calendar-25` particle (package README).
 
+## Imports and options
+
+```tsx
+import { Calendar, CalendarTime } from "@tilli.dev/ui-atoms/calendar";
+
+// Unstyled parts, same entry: CalendarTimePrimitive
+
+// calendarButtonVariants: one class set, no options
+
+// calendarTimeVariants (the classes of CalendarTime): one class set, no options
+
+// calendarVariants (the classes of Calendar): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

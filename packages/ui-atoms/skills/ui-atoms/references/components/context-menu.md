@@ -7,6 +7,48 @@
 
 `ContextMenu` is the `@tilli.dev/ui-atoms/context-menu` entry: 16 styled parts built on Base UI's `context-menu`.
 
+## Imports and options
+
+```tsx
+import {
+  ContextMenu,
+  ContextMenuCheckboxItem,
+  ContextMenuGroup,
+  ContextMenuGroupLabel,
+  ContextMenuItem,
+  ContextMenuLinkItem,
+  ContextMenuPopup,
+  ContextMenuPortal,
+  ContextMenuRadioGroup,
+  ContextMenuRadioItem,
+  ContextMenuSeparator,
+  ContextMenuShortcut,
+  ContextMenuSub,
+  ContextMenuSubPopup,
+  ContextMenuSubTrigger,
+  ContextMenuTrigger,
+} from "@tilli.dev/ui-atoms/context-menu";
+
+// Unstyled parts, same entry: ContextMenuCheckboxItemPrimitive, ContextMenuGroupLabelPrimitive, ContextMenuItemPrimitive, ContextMenuLinkItemPrimitive, ContextMenuPopupPrimitive, ContextMenuRadioItemPrimitive, ContextMenuSeparatorPrimitive, ContextMenuShortcutPrimitive, ContextMenuSubTriggerPrimitive
+
+// contextMenuCheckboxItemVariants (the classes of ContextMenuCheckboxItem)
+//   variant: "default" | "switch", default "default"
+
+// contextMenuGroupLabelVariants (the classes of ContextMenuGroupLabel): one class set, no options
+
+// contextMenuItemVariants (the classes of ContextMenuItem): one class set, no options
+
+// contextMenuPopupVariants (the classes of ContextMenuPopup): one class set, no options
+
+// contextMenuRadioItemVariants (the classes of ContextMenuRadioItem): one class set, no options
+
+// contextMenuSeparatorVariants (the classes of ContextMenuSeparator): one class set, no options
+
+// contextMenuShortcutVariants (the classes of ContextMenuShortcut): one class set, no options
+
+// contextMenuSubTriggerVariants (the classes of ContextMenuSubTrigger): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

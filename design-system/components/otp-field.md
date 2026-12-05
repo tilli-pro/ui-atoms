@@ -9,6 +9,20 @@
 
 `OTPField` is the `@tilli.dev/ui-atoms/otp-field` entry: 3 styled parts built on Base UI's `otp-field`.
 
+## Imports and options
+
+```tsx
+import { OTPField, OTPFieldInput, OTPFieldSeparator } from "@tilli.dev/ui-atoms/otp-field";
+
+// Unstyled parts, same entry: OTPFieldPrimitive, OTPFieldInputPrimitive
+
+// otpFieldInputVariants: one class set, no options
+
+// otpFieldSeparatorVariants: one class set, no options
+
+// otpFieldVariants: one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

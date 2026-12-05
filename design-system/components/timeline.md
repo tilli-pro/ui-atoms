@@ -13,6 +13,21 @@
 
 No upstream counterpart: no coss counterpart (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Timeline,
+  TimelineContent,
+  TimelineDate,
+  TimelineHeader,
+  TimelineIndicator,
+  TimelineItem,
+  TimelineSeparator,
+  TimelineTitle,
+} from "@tilli.dev/ui-atoms/timeline";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

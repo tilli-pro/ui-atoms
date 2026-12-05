@@ -13,6 +13,20 @@
 
 No upstream counterpart: no coss counterpart (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Stepper,
+  StepperDescription,
+  StepperIndicator,
+  StepperItem,
+  StepperSeparator,
+  StepperTitle,
+  StepperTrigger,
+} from "@tilli.dev/ui-atoms/stepper";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

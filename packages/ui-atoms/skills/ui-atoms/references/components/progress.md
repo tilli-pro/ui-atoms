@@ -11,6 +11,18 @@
 
 No upstream counterpart: ours is kept over upstream's (accessibility and radius-token fixes) (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Progress,
+  ProgressIndicator,
+  ProgressLabel,
+  ProgressTrack,
+  ProgressValue,
+} from "@tilli.dev/ui-atoms/progress";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

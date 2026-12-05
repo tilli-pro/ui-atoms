@@ -7,6 +7,26 @@
 
 `Slider` is the `@tilli.dev/ui-atoms/slider` entry: 2 styled parts built on Base UI's `slider`.
 
+## Imports and options
+
+```tsx
+import { Slider, SliderValue } from "@tilli.dev/ui-atoms/slider";
+
+// Unstyled parts, same entry: SliderPrimitive, SliderValuePrimitive
+
+// sliderControlVariants: one class set, no options
+
+// sliderIndicatorVariants: one class set, no options
+
+// sliderThumbVariants: one class set, no options
+
+// sliderTrackVariants: one class set, no options
+
+// sliderValueVariants (the classes of SliderValue): one class set, no options
+
+// sliderVariants (the classes of Slider): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

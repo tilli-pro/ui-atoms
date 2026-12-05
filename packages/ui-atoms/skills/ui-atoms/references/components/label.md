@@ -7,6 +7,16 @@
 
 `Label` is the `@tilli.dev/ui-atoms/label` entry: 1 styled part.
 
+## Imports and options
+
+```tsx
+import { Label } from "@tilli.dev/ui-atoms/label";
+
+// Unstyled parts, same entry: LabelPrimitive
+
+// labelVariants (the classes of Label): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

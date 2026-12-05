@@ -13,6 +13,12 @@
 
 No upstream counterpart: no coss counterpart; a currency preset of `./number-field` — the Base UI root's own `format` + `locale` (package README).
 
+## Imports and options
+
+```tsx
+import { CurrencyInput } from "@tilli.dev/ui-atoms/currency-input";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

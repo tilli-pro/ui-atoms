@@ -9,6 +9,14 @@
 
 `ScrollArea` is the `@tilli.dev/ui-atoms/scroll-area` entry: 2 styled parts built on Base UI's `scroll-area`.
 
+## Imports and options
+
+```tsx
+import { ScrollArea, ScrollBar } from "@tilli.dev/ui-atoms/scroll-area";
+
+// Unstyled parts, same entry: ScrollAreaPrimitive
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -9,6 +9,30 @@
 
 `Pagination` is the `@tilli.dev/ui-atoms/pagination` entry: 7 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Pagination,
+  PaginationContent,
+  PaginationEllipsis,
+  PaginationItem,
+  PaginationLink,
+  PaginationNext,
+  PaginationPrevious,
+} from "@tilli.dev/ui-atoms/pagination";
+
+// Unstyled parts, same entry: PaginationPrimitive, PaginationContentPrimitive, PaginationEllipsisPrimitive, PaginationLinkPrimitive
+
+// paginationContentVariants (the classes of PaginationContent): one class set, no options
+
+// paginationEllipsisVariants (the classes of PaginationEllipsis): one class set, no options
+
+// paginationStepVariants: one class set, no options
+
+// paginationVariants (the classes of Pagination): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |
