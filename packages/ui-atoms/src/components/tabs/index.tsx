@@ -3,22 +3,22 @@
 import * as React from "react";
 import { Tabs as BaseUITabs } from "@base-ui/react/tabs";
 import { cva } from "cva";
+import { cn } from "../../utils.js";
 import {
   type SegmentedControlSize,
   segmentedControlIndicatorSurfaceClassName,
   segmentedControlItemLayoutClassName,
   segmentedControlItemSizeClassNames,
-} from "../../lib/segmented-control.js";
-import { cn } from "../../utils.js";
+} from "../segmented-control/index.js";
 
 // coss base `.coss-base/tabs.tsx` @b2336c4 plus TAB-2: the `size` prop and the
 // segmented-control size context. TAB-1 (`data-active`) and TAB-3
 // (`tabs-trigger` → `tabs-tab`) come with the base. The size ramp is collapsed
 // to its `sm:` member both in this file's own strings and in the shared
-// `../../lib/segmented-control.js` records this file pastes onto every tab —
+// `../segmented-control/index.js` records this file pastes onto every tab —
 // `tabs` is one of the fourteen components the hold-back names, so no `sm:`
 // size pair reaches it from either source. See that file's header for the
-// TAB-2 "verbatim" deviation this implies. Upstream the shared strings now come
+// TAB-2 "verbatim" deviation this implies. As upstream, the shared strings come
 // from the segmented-control component file; the indicator's surface is one of
 // them (`segmentedControlIndicatorSurfaceClassName`).
 

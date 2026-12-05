@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Radio } from "@base-ui/react/radio";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   Empty,
@@ -12,7 +13,11 @@ import {
   MenuPopup,
   MenuTrigger,
 } from "@tilli.dev/ui-atoms/menu";
-import { SegmentedControl } from "@tilli.dev/ui-atoms/segmented-control";
+import { RadioGroupPrimitive } from "@tilli.dev/ui-atoms/radio-group";
+import {
+  SegmentedControl,
+  SegmentedControlItem,
+} from "@tilli.dev/ui-atoms/segmented-control";
 import {
   Table,
   TableBody,
@@ -95,13 +100,24 @@ function TabBody<D>({
     <div className="flex flex-col gap-4">
       {tab.segments.length > 1 ? (
         <SegmentedControl
-          onChange={setSegmentKey}
-          options={tab.segments.map((s) => ({
-            label: t(s.label),
-            value: s.key,
-          }))}
-          value={segment.key}
-        />
+          render={
+            <RadioGroupPrimitive
+              onValueChange={(value) => {
+                setSegmentKey(String(value));
+              }}
+              value={segment.key}
+            />
+          }
+        >
+          {tab.segments.map((s) => (
+            <SegmentedControlItem
+              key={s.key}
+              render={<Radio.Root value={s.key} />}
+            >
+              {t(s.label)}
+            </SegmentedControlItem>
+          ))}
+        </SegmentedControl>
       ) : null}
       <TabContentView
         content={segment.content}

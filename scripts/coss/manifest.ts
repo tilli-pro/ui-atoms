@@ -261,9 +261,8 @@ export const COMPONENTS: readonly ComponentEntry[] = [
   coss("scroll-area", "take-upstream-wholesale", 6, {
     note: "prerequisite of card, dialog, drawer, combobox, autocomplete, command",
   }),
-  v2("segmented-control", "measure-first", 10, {
-    registry: "segmented-control",
-    note: "coss turned its segmented-control cva lib into a registry:ui component (SegmentedControl + SegmentedControlItem, a styling shell with a sliding indicator and no state of its own) between 8163481 and b2336c4. The base is fetched for reference; ours — the data-driven options/value/onChange radiogroup published in 1.0.0 — still ships. The strings tabs needs from the base stay in src/lib/segmented-control.ts (TAB-2).",
+  coss("segmented-control", "take-upstream-wholesale", 11, {
+    note: "coss turned its segmented-control cva lib into a registry:ui component (SegmentedControl + SegmentedControlItem, a styling shell with a sliding indicator and no state of its own) between 8163481 and b2336c4. Taken in 2026-12, replacing the data-driven options/value/onChange radiogroup published in 1.0.0, which was ours and unrelated. tabs imports its shared strings from the component file, as upstream (TAB-2); src/lib/segmented-control.ts is gone.",
   }),
   coss("select", "merge-selectively", 7),
   coss("separator", "merge-selectively", 5),
@@ -449,7 +448,7 @@ export const LIVE_IDS: Readonly<Record<string, LiveId>> = {
   "TAB-2": {
     resolution:
       "reset — take coss's size prop and the segmented-control size context",
-    why: "tabs pastes coss's segmented-control size records, item layout string and indicator surface onto its own parts. Upstream those now live in the segmented-control component file (.coss-base/segmented-control.tsx); here they stay in src/lib/segmented-control.ts so tabs does not import our unrelated segmented-control component. Existing lists shift slightly.",
+    why: "tabs pastes coss's segmented-control size records, item layout string and indicator surface onto its own parts. As upstream, those live in the segmented-control component file (.coss-base/segmented-control.tsx → src/components/segmented-control/index.tsx) and tabs imports them from there. Existing lists shift slightly.",
   },
   "INP-1": {
     resolution:

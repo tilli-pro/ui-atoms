@@ -72,7 +72,7 @@ divergence is deliberate rather than drift — a future audit should not re-open
 | `./number-ticker` | no coss counterpart; built on `motion` |
 | `./aspect-ratio` | no coss counterpart; re-authored on base-ui `useRender` |
 | `./currency-input` | no coss counterpart; a currency preset of `./number-field` — the Base UI root's own `format` + `locale` |
-| `./segmented-control`, `./spinning-text`, `./stepper`, `./timeline`, `./tree`, `./form-root-error` | no coss counterpart |
+| `./spinning-text`, `./stepper`, `./timeline`, `./tree`, `./form-root-error` | no coss counterpart |
 | `./breadcrumb`, `./collapsible`, `./kbd`, `./meter`, `./progress` | ours is kept over upstream's (accessibility and radius-token fixes) |
 | `./calendar` | coss's calendar plus an optional 24-hour time field (`showTime`, `CalendarTime`); no upstream component ships one, so it follows coss's `p-calendar-25` particle |
 

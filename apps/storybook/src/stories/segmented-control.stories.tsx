@@ -1,8 +1,18 @@
-import { useState } from "react";
+import { Radio } from "@base-ui/react/radio";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { SegmentedControl } from "@tilli.dev/ui-atoms/segmented-control";
+import { RadioGroupPrimitive } from "@tilli.dev/ui-atoms/radio-group";
+import {
+  SegmentedControl,
+  SegmentedControlItem,
+} from "@tilli.dev/ui-atoms/segmented-control";
+import { TogglePrimitive } from "@tilli.dev/ui-atoms/toggle";
+import { ToggleGroupPrimitive } from "@tilli.dev/ui-atoms/toggle-group";
 import { expect, userEvent, within } from "storybook/test";
 
+// A segmented control is a look, not a behaviour: the element passed to
+// `render` supplies the semantics and the state. Radio group for one required
+// value, toggle group for a filter that can be cleared, `<nav>` and links for
+// navigation. Behaviour props go on the rendered element.
 const meta = {
   title: "Components/SegmentedControl",
   component: SegmentedControl,
@@ -19,58 +29,93 @@ const PERIODS = [
   { label: "Month", value: "month" },
 ];
 
-function Demo({
+function Periods({
   disabled = false,
-  options = PERIODS,
+  grow = false,
+  size = "default",
 }: {
   disabled?: boolean;
-  options?: { label: string; value: string }[];
+  grow?: boolean;
+  size?: "default" | "lg" | "sm";
 }) {
-  const [value, setValue] = useState(options[0]?.value ?? "");
   return (
-    <div className="flex w-72 flex-col gap-2">
-      <span className="font-medium text-sm" id="period-label">
-        Period
-      </span>
-      <SegmentedControl
-        ariaLabelledBy="period-label"
-        disabled={disabled}
-        onChange={setValue}
-        options={options}
-        value={value}
-      />
-    </div>
+    <SegmentedControl
+      aria-label="Period"
+      className={grow ? "w-full" : undefined}
+      render={<RadioGroupPrimitive defaultValue="day" disabled={disabled} />}
+      size={size}
+    >
+      {PERIODS.map((period) => (
+        <SegmentedControlItem
+          className={grow ? "grow" : undefined}
+          key={period.value}
+          render={<Radio.Root value={period.value} />}
+        >
+          {period.label}
+        </SegmentedControlItem>
+      ))}
+    </SegmentedControl>
   );
 }
 
-const noop = () => undefined;
-const baseArgs = { onChange: noop, options: PERIODS, value: "day" };
-
 export const Default: Story = {
-  args: baseArgs,
-  render: () => <Demo />,
+  render: () => <Periods />,
 };
 
-export const TwoOptions: Story = {
-  args: baseArgs,
+export const Sizes: Story = {
   render: () => (
-    <Demo
-      options={[
-        { label: "Monthly", value: "monthly" },
-        { label: "Yearly", value: "yearly" },
-      ]}
-    />
+    <div className="flex flex-col items-start gap-4">
+      <Periods size="sm" />
+      <Periods />
+      <Periods size="lg" />
+    </div>
+  ),
+};
+
+export const FullWidth: Story = {
+  render: () => (
+    <div className="w-72">
+      <Periods grow={true} />
+    </div>
   ),
 };
 
 export const Disabled: Story = {
-  args: baseArgs,
-  render: () => <Demo disabled={true} />,
+  render: () => <Periods disabled={true} />,
+};
+
+export const Navigation: Story = {
+  render: () => (
+    <SegmentedControl aria-label="Project sections" render={<nav />}>
+      <SegmentedControlItem render={<a aria-current="page" href="#overview" />}>
+        Overview
+      </SegmentedControlItem>
+      <SegmentedControlItem render={<a href="#activity" />}>
+        Activity
+      </SegmentedControlItem>
+    </SegmentedControl>
+  ),
+};
+
+export const ClearableFilter: Story = {
+  render: () => (
+    <SegmentedControl
+      render={
+        <ToggleGroupPrimitive aria-label="Status" defaultValue={["open"]} />
+      }
+    >
+      <SegmentedControlItem render={<TogglePrimitive value="open" />}>
+        Open
+      </SegmentedControlItem>
+      <SegmentedControlItem render={<TogglePrimitive value="closed" />}>
+        Closed
+      </SegmentedControlItem>
+    </SegmentedControl>
+  ),
 };
 
 export const Interactive: Story = {
-  args: baseArgs,
-  render: () => <Demo />,
+  render: () => <Periods />,
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const week = canvas.getByRole("radio", { name: "Week" });
