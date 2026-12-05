@@ -157,7 +157,9 @@ copy is stale. The same run writes `packages/ui-atoms/skills/ui-atoms/`, the age
 published inside the npm package (`scripts/design-system/skill.ts`): the component pages
 without their static markup, the tokens and the guidelines, under a `SKILL.md`. It is
 generated and checked with the rest, and `version-packages` stamps it with the released
-version. Pages serves `design-system/` at `/design-system/`; `llms.txt` is the entry point for
+version. `context7.json` at the root points Context7 at that folder and the themes README, so
+its index is the same generated reference; its `rules` repeat the skill's and are kept by hand.
+Pages serves `design-system/` at `/design-system/`; `llms.txt` is the entry point for
 agents. The committed copy carries no font files (the content scan forbids them in the repository) and loads the faces from Google Fonts. To publish the artifact, run `pnpm design-system --publish <a directory outside the repository>`, which writes the same `project/` tree with the Sora, DM Sans and DM Mono files added, and upload that.
 
 ## Setup
