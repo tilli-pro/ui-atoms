@@ -21,7 +21,7 @@
     "test": "turbo run test && pnpm test:scripts",
     "test:scripts": "vitest run --config vitest.config.ts",
     "typecheck": "turbo run typecheck",
-    "version-packages": "changeset version"
+    "version-packages": "changeset version && pnpm build && pnpm design-system"
   },
   "devDependencies": {
     "@babel/parser": "catalog:",
