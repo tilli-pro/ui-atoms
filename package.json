@@ -23,7 +23,7 @@
     "design-system": "tsx scripts/design-system/index.ts",
     "check-provisional": "tsx scripts/check-provisional.ts",
     "changeset": "changeset",
-    "version-packages": "changeset version",
+    "version-packages": "changeset version && pnpm build && pnpm design-system",
     "pack:tarball": "pnpm content-scan && pnpm check-provisional && pnpm build && pnpm -C packages/ui-atoms pack --pack-destination ../../.tarballs",
     "release": "pnpm content-scan && pnpm check-provisional && pnpm build && changeset publish",
     "prepare": "lefthook install"
