@@ -46,7 +46,8 @@
         "**/coverage/**",
         "**/storybook-static/**",
         "**/.cache/**",
-        "design-system/**"
+        "design-system/**",
+        "packages/ui-atoms/skills/**"
       ],
       "linter": {
         "enabled": false

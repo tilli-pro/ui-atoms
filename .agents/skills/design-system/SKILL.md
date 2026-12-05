@@ -35,6 +35,7 @@ invent a part, prop, variant or token it does not list.
 ## Changing it
 
 Never edit `design-system/` by hand. After changing a component, story, theme or doc:
-`pnpm build`, then `pnpm design-system`, and commit the result with the change. CI runs
-`pnpm design-system --check`. The generator is `scripts/design-system/`; its tests are
+`pnpm build`, then `pnpm design-system`, and commit the result with the change. The same run
+writes `packages/ui-atoms/skills/`, the skill published inside the npm package for agents in
+consuming apps: never edit that by hand either. CI runs `pnpm design-system --check`. The generator is `scripts/design-system/`; its tests are
 `__tests__/design-system/`.
