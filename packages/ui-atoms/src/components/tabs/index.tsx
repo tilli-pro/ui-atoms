@@ -27,7 +27,7 @@ const tabsVariants = cva({
 });
 
 const tabsListVariants = cva({
-  base: "relative z-0 flex w-fit items-center justify-center gap-x-0.5 text-muted-foreground data-[orientation=vertical]:flex-col",
+  base: "text-muted-foreground relative z-0 flex w-fit items-center justify-center gap-x-0.5 data-[orientation=vertical]:flex-col",
   defaultVariants: { variant: "default" },
   variants: {
     variant: {
@@ -35,9 +35,9 @@ const tabsListVariants = cva({
       // contrast against `bg-muted` (#f5f5f5) to 2.67:1, well under 4.5:1 AA —
       // no darkening of `--muted-foreground` closes that gap at 72% alpha, so
       // the fix is full-strength text, matching the `underline` variant.
-      default: "rounded-lg bg-muted p-0.5 text-muted-foreground",
+      default: "bg-muted text-muted-foreground rounded-lg p-0.5",
       underline:
-        "data-[orientation=vertical]:px-1 data-[orientation=horizontal]:py-1 *:data-[slot=tabs-tab]:hover:bg-accent",
+        "*:data-[slot=tabs-tab]:hover:bg-accent data-[orientation=horizontal]:py-1 data-[orientation=vertical]:px-1",
     },
   },
 });
@@ -49,13 +49,13 @@ const tabsIndicatorVariants = cva({
     variant: {
       default: ["-z-1", segmentedControlIndicatorSurfaceClassName],
       underline:
-        "z-10 bg-primary data-[orientation=horizontal]:h-0.5 data-[orientation=vertical]:w-0.5 data-[orientation=vertical]:-translate-x-px data-[orientation=horizontal]:translate-y-px",
+        "bg-primary z-10 data-[orientation=horizontal]:h-0.5 data-[orientation=horizontal]:translate-y-px data-[orientation=vertical]:w-0.5 data-[orientation=vertical]:-translate-x-px",
     },
   },
 });
 
 const tabsTabVariants = cva({
-  base: "relative flex shrink-0 grow cursor-pointer items-center justify-center whitespace-nowrap rounded-md border border-transparent font-medium text-sm outline-none transition-[color,background-color,box-shadow] hover:text-muted-foreground focus-visible:ring-2 focus-visible:ring-ring data-disabled:pointer-events-none data-[orientation=vertical]:w-full data-[orientation=vertical]:justify-start data-active:text-foreground data-disabled:opacity-64",
+  base: "hover:text-muted-foreground focus-visible:ring-ring data-active:text-foreground relative flex shrink-0 grow cursor-pointer items-center justify-center rounded-md border border-transparent text-sm font-medium whitespace-nowrap transition-[color,background-color,box-shadow] outline-none focus-visible:ring-2 data-disabled:pointer-events-none data-disabled:opacity-64 data-[orientation=vertical]:w-full data-[orientation=vertical]:justify-start",
 });
 
 const tabsPanelVariants = cva({ base: "flex-1 outline-none" });

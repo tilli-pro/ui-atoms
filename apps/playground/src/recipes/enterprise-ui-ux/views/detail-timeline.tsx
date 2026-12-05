@@ -108,7 +108,7 @@ export function TabTimeline<D>({
             return (
               <Fragment key={event.id}>
                 {newDay ? (
-                  <p className="pt-2 pb-1 text-muted-foreground text-xs uppercase">
+                  <p className="text-muted-foreground pt-2 pb-1 text-xs uppercase">
                     {dayHeading.format(event.at)}
                   </p>
                 ) : null}

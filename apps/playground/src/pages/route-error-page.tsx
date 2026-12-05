@@ -11,8 +11,8 @@ export function RouteErrorPage() {
   return (
     <main className="mx-auto flex max-w-xl flex-col items-start gap-4 p-8">
       <title>Error · ui-atoms recipes</title>
-      <h1 className="font-semibold text-2xl">Something went wrong</h1>
-      <pre className="whitespace-pre-wrap text-muted-foreground text-sm">
+      <h1 className="text-2xl font-semibold">Something went wrong</h1>
+      <pre className="text-muted-foreground text-sm whitespace-pre-wrap">
         {message}
       </pre>
       <Button render={<Link to="/" />} variant="outline">

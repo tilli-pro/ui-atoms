@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Toolbar,
   ToolbarButton,
@@ -6,6 +5,7 @@ import {
   ToolbarLink,
   ToolbarSeparator,
 } from "@tilli.dev/ui-atoms/toolbar";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Toolbar",

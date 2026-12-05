@@ -33,11 +33,11 @@ const resizablePanelGroupVariants = cva({
 // A separator's own `aria-orientation` is the axis of the LINE, so a handle
 // between stacked panels reports `horizontal`.
 const resizableHandleVariants = cva({
-  base: "relative flex w-px items-center justify-center bg-border outline-none transition-colors after:absolute after:inset-y-0 after:left-1/2 after:w-1 after:-translate-x-1/2 focus-visible:bg-ring focus-visible:ring-[3px] focus-visible:ring-ring/24 aria-[orientation=horizontal]:h-px aria-[orientation=horizontal]:w-full aria-[orientation=horizontal]:after:left-0 aria-[orientation=horizontal]:after:h-1 aria-[orientation=horizontal]:after:w-full aria-[orientation=horizontal]:after:translate-x-0 aria-[orientation=horizontal]:after:-translate-y-1/2 data-[separator=active]:bg-ring data-[separator=hover]:bg-ring/64 data-[separator=disabled]:opacity-64 [&[aria-orientation=horizontal]>[data-slot=resizable-handle-grip]]:rotate-90",
+  base: "bg-border focus-visible:bg-ring focus-visible:ring-ring/24 data-[separator=active]:bg-ring data-[separator=hover]:bg-ring/64 relative flex w-px items-center justify-center transition-colors outline-none after:absolute after:inset-y-0 after:left-1/2 after:w-1 after:-translate-x-1/2 focus-visible:ring-[3px] aria-[orientation=horizontal]:h-px aria-[orientation=horizontal]:w-full aria-[orientation=horizontal]:after:left-0 aria-[orientation=horizontal]:after:h-1 aria-[orientation=horizontal]:after:w-full aria-[orientation=horizontal]:after:translate-x-0 aria-[orientation=horizontal]:after:-translate-y-1/2 data-[separator=disabled]:opacity-64 [&[aria-orientation=horizontal]>[data-slot=resizable-handle-grip]]:rotate-90",
 });
 
 const resizableHandleGripVariants = cva({
-  base: "z-10 flex h-4 w-3 items-center justify-center rounded-sm border bg-popover not-dark:bg-clip-padding text-muted-foreground shadow-xs/5 [&_svg:not([class*='size-'])]:size-2.5 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  base: "bg-popover text-muted-foreground z-10 flex h-4 w-3 items-center justify-center rounded-sm border shadow-xs/5 not-dark:bg-clip-padding [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-2.5",
 });
 
 export type ResizablePanelGroupPrimitiveProps = ResizablePrimitive.GroupProps;

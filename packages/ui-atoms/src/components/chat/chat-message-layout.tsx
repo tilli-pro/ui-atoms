@@ -22,7 +22,7 @@ export function ChatMessageLayout({
     "data-slot": "chat-message",
     "data-align": align,
     className: cn(
-      "group/message relative grid scroll-m-8 grid-cols-1 items-start rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-ring has-[>[data-slot=chat-message-avatar]]:grid-cols-[auto_minmax(0,1fr)] has-[>[data-slot=chat-message-avatar]]:gap-x-2 has-[>[data-slot=chat-message-header]]:gap-y-1",
+      "group/message focus-visible:ring-ring relative grid scroll-m-8 grid-cols-1 items-start rounded-xl outline-none focus-visible:ring-2 has-[>[data-slot=chat-message-avatar]]:grid-cols-[auto_minmax(0,1fr)] has-[>[data-slot=chat-message-avatar]]:gap-x-2 has-[>[data-slot=chat-message-header]]:gap-y-1",
       className,
     ),
   };
@@ -54,7 +54,7 @@ export function ChatMessageHeader({
   return (
     <div
       className={cn(
-        "col-start-1 in-[[data-slot=chat-message]:has(>[data-slot=chat-message-avatar])]:col-start-2 row-start-1 px-1 font-medium text-muted-foreground text-xs group-data-[align=end]/message:justify-self-end",
+        "text-muted-foreground col-start-1 row-start-1 px-1 text-xs font-medium group-data-[align=end]/message:justify-self-end in-[[data-slot=chat-message]:has(>[data-slot=chat-message-avatar])]:col-start-2",
         className,
       )}
       data-slot="chat-message-header"
@@ -70,7 +70,7 @@ export function ChatMessageContent({
   return (
     <div
       className={cn(
-        "col-start-1 in-[[data-slot=chat-message]:has(>[data-slot=chat-message-avatar])]:col-start-2 row-start-2 flex min-w-0 flex-col gap-1 group-data-[align=end]/message:items-end",
+        "col-start-1 row-start-2 flex min-w-0 flex-col gap-1 group-data-[align=end]/message:items-end in-[[data-slot=chat-message]:has(>[data-slot=chat-message-avatar])]:col-start-2",
         className,
       )}
       data-slot="chat-message-content"
@@ -86,7 +86,7 @@ export function ChatMessageFooter({
   return (
     <div
       className={cn(
-        "flex items-center gap-1.5 px-1 pt-0.5 text-[.625rem] text-muted-foreground",
+        "text-muted-foreground flex items-center gap-1.5 px-1 pt-0.5 text-[.625rem]",
         className,
       )}
       data-slot="chat-message-footer"

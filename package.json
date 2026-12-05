@@ -2,31 +2,26 @@
   "name": "@tilli.dev/ui-atoms-monorepo",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.19.0",
-  "engines": {
-    "node": ">=22",
-    "pnpm": ">=10"
-  },
   "scripts": {
-    "dev": "turbo run dev",
+    "base-diff": "tsx scripts/base-diff/base-diff.ts",
     "build": "turbo run build",
-    "typecheck": "turbo run typecheck",
-    "lint": "biome check .",
-    "lint:fix": "biome check --write .",
-    "test": "turbo run test && pnpm test:scripts",
-    "test:scripts": "vitest run --config vitest.config.ts",
+    "changeset": "changeset",
+    "check-provisional": "tsx scripts/check-provisional.ts",
     "content-scan": "tsx scripts/content-scan.ts",
+    "design-system": "tsx scripts/design-system/index.ts",
+    "dev": "turbo run dev",
     "fetch-coss": "tsx scripts/coss/fetch-coss.ts",
     "fetch-shadcn": "tsx scripts/shadcn/fetch-shadcn.ts",
-    "base-diff": "tsx scripts/base-diff/base-diff.ts",
     "gen-exports": "tsx scripts/gen-exports.ts",
-    "design-system": "tsx scripts/design-system/index.ts",
-    "check-provisional": "tsx scripts/check-provisional.ts",
-    "changeset": "changeset",
-    "version-packages": "changeset version",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
     "pack:tarball": "pnpm content-scan && pnpm check-provisional && pnpm build && pnpm -C packages/ui-atoms pack --pack-destination ../../.tarballs",
+    "prepare": "lefthook install",
     "release": "pnpm content-scan && pnpm check-provisional && pnpm build && changeset publish",
-    "prepare": "lefthook install"
+    "test": "turbo run test && pnpm test:scripts",
+    "test:scripts": "vitest run --config vitest.config.ts",
+    "typecheck": "turbo run typecheck",
+    "version-packages": "changeset version"
   },
   "devDependencies": {
     "@babel/parser": "catalog:",
@@ -40,7 +35,7 @@
     "@fontsource/dm-mono": "catalog:",
     "@tailwindcss/node": "catalog:",
     "@tailwindcss/oxide": "catalog:",
-    "@tilli-pro/biome": "catalog:",
+    "@tilli.dev/biome": "catalog:",
     "@types/node": "catalog:",
     "esbuild": "catalog:",
     "jsdom": "catalog:",
@@ -49,5 +44,10 @@
     "turbo": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:"
+  },
+  "packageManager": "pnpm@10.19.0",
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=10"
   }
 }

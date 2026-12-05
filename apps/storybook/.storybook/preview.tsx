@@ -1,6 +1,6 @@
 import { useEffect } from "react";
-import type { Decorator, Preview } from "@storybook/react-vite";
 import { defaultThemeStore } from "@tilli.dev/ui-atoms/theme";
+import type { Decorator, Preview } from "@storybook/react-vite";
 import "../src/styles/globals.css";
 import beaconStyles from "../src/styles/beacon.css?inline";
 import nudgeStyles from "../src/styles/nudge.css?inline";

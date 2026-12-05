@@ -137,7 +137,7 @@ function DetailViewInner<R extends Row, D>({
             <AvatarFallback>{header.initials}</AvatarFallback>
           </Avatar>
           <div className="flex min-w-0 flex-col">
-            <h1 className="flex flex-wrap items-center gap-2 font-semibold text-2xl [overflow-wrap:anywhere]">
+            <h1 className="flex flex-wrap items-center gap-2 text-2xl font-semibold [overflow-wrap:anywhere]">
               {header.title}
               {header.badges.map((b) => (
                 <Badge
@@ -149,7 +149,7 @@ function DetailViewInner<R extends Row, D>({
               ))}
             </h1>
             {header.subtitle ? (
-              <p className="break-words text-muted-foreground text-sm">
+              <p className="text-muted-foreground text-sm wrap-break-word">
                 {header.subtitle}
               </p>
             ) : null}
@@ -302,7 +302,7 @@ function FieldItem({ field, persona }: { field: Field; persona: Persona }) {
           value={field.value}
         />
         {field.hint ? (
-          <span className="block text-muted-foreground text-xs">
+          <span className="text-muted-foreground block text-xs">
             {resolveLabel(field.hint, persona.terms)}
           </span>
         ) : null}
@@ -370,7 +370,7 @@ function CardBody({
     case "list":
       return content.items.length === 0 ? (
         <ul className="divide-y">
-          <li className="py-2 text-muted-foreground text-sm">None</li>
+          <li className="text-muted-foreground py-2 text-sm">None</li>
         </ul>
       ) : (
         <ul className="divide-y">
@@ -380,7 +380,7 @@ function CardBody({
               key={`${item.label}:${item.value}`}
             >
               <div className="flex min-w-0 flex-col">
-                <span className="font-medium text-sm [overflow-wrap:anywhere]">
+                <span className="text-sm font-medium [overflow-wrap:anywhere]">
                   {item.label}
                 </span>
                 {item.hint ? (

@@ -1,6 +1,6 @@
+import { Calendar } from "@tilli.dev/ui-atoms/calendar";
 import { fr } from "@daypicker/react/locale";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { Calendar } from "@tilli.dev/ui-atoms/calendar";
 import { expect, screen, userEvent, waitFor, within } from "storybook/test";
 
 const meta = {
@@ -106,8 +106,8 @@ export const WithTimeKeyboard: Story = {
     await userEvent.keyboard("2");
     const options = await screen.findAllByRole("option");
     const labels = options.map((option) => option.textContent ?? "");
-    await expect(labels.length).toBeGreaterThan(0);
-    await expect(labels.every((label) => QUARTER_HOUR.test(label))).toBe(true);
+    expect(labels.length).toBeGreaterThan(0);
+    expect(labels.every((label) => QUARTER_HOUR.test(label))).toBe(true);
     await userEvent.keyboard("{ArrowDown}");
     const highlighted = await waitFor(() => {
       const option = document.querySelector<HTMLElement>(

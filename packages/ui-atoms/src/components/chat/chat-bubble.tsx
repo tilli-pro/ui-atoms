@@ -28,7 +28,7 @@ export function ChatBubble({
     "data-variant": variant,
     "data-grouped": grouped || undefined,
     className: cn(
-      "relative flex min-w-0 flex-col gap-2 rounded-2xl px-3.5 py-2.5 text-foreground",
+      "text-foreground relative flex min-w-0 flex-col gap-2 rounded-2xl px-3.5 py-2.5",
       variant === "default" ? "bg-foreground/12" : "bg-foreground/4",
       !grouped && (align === "end" ? "rounded-se-md" : "rounded-ss-md"),
       className,

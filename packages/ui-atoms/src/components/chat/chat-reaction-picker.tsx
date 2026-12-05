@@ -49,7 +49,7 @@ export function ChatReactionPicker({
       render={
         <Button
           aria-label={triggerLabel}
-          className="pointer-coarse:size-8 rounded-full before:rounded-full"
+          className="rounded-full before:rounded-full pointer-coarse:size-8"
           onMouseDown={(event) => {
             if (event.button === 0) event.preventDefault();
           }}

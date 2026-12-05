@@ -11,7 +11,7 @@ export function ChatDatePill({
   return (
     <div
       className={cn(
-        "pointer-events-none sticky top-4 z-20 mx-auto flex h-6 w-fit items-center justify-center rounded-full border bg-popover/90 px-2 font-medium text-foreground text-xs backdrop-blur-xs",
+        "bg-popover/90 text-foreground pointer-events-none sticky top-4 z-20 mx-auto flex h-6 w-fit items-center justify-center rounded-full border px-2 text-xs font-medium backdrop-blur-xs",
         className,
       )}
       data-slot="chat-date-pill"

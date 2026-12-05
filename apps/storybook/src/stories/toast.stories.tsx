@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   type ToastPosition,
   ToastProvider,
   toastManager,
 } from "@tilli.dev/ui-atoms/toast";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, userEvent, within } from "storybook/test";
 
 const POSITIONS: ToastPosition[] = [

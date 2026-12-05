@@ -15,5 +15,4 @@ export function legacyDarkPreference(
   } catch {
     /* not JSON: nothing to migrate */
   }
-  return;
 }

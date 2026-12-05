@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   AlertDialog,
   AlertDialogBackdrop,
@@ -11,6 +10,7 @@ import {
   AlertDialogTrigger,
 } from "@tilli.dev/ui-atoms/alert-dialog";
 import { Button } from "@tilli.dev/ui-atoms/button";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/AlertDialog",

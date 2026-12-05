@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Progress,
   ProgressIndicator,
   ProgressLabel,
   ProgressTrack,
 } from "@tilli.dev/ui-atoms/progress";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Progress",

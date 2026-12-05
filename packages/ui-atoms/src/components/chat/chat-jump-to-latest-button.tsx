@@ -20,7 +20,7 @@ export function ChatJumpToLatestButton({
 }: ChatJumpToLatestButtonProps): ReactElement {
   return (
     <div
-      className="rounded-full bg-popover/90 backdrop-blur-xs"
+      className="bg-popover/90 rounded-full backdrop-blur-xs"
       data-slot="chat-jump-to-latest"
     >
       <Button

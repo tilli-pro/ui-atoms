@@ -12,15 +12,15 @@ export function ChatUnreadDivider({
   return (
     <div
       className={cn(
-        "my-4 flex items-center gap-3 font-medium text-foreground text-xs",
+        "text-foreground my-4 flex items-center gap-3 text-xs font-medium",
         className,
       )}
       data-slot="chat-unread-divider"
       {...props}
     >
-      <span aria-hidden="true" className="h-px flex-1 bg-input" />
+      <span aria-hidden="true" className="bg-input h-px flex-1" />
       {children}
-      <span aria-hidden="true" className="h-px flex-1 bg-input" />
+      <span aria-hidden="true" className="bg-input h-px flex-1" />
     </div>
   );
 }

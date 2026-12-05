@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Fieldset, FieldsetLegend } from "@tilli.dev/ui-atoms/fieldset";
 import { Input } from "@tilli.dev/ui-atoms/input";
 import {
@@ -8,6 +7,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@tilli.dev/ui-atoms/select";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Fieldset",

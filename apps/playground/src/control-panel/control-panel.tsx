@@ -44,11 +44,11 @@ const readVisible = (): boolean => {
 const PanelBody: React.FC<{ hotkeyLabel: string }> = observer(
   ({ hotkeyLabel }) => (
     <>
-      <h4 className="mb-2 flex w-fit gap-2 rounded border border-border bg-background/25 px-4 py-1 text-right font-mono font-thin text-sm backdrop-blur-lg">
+      <h4 className="border-border bg-background/25 mb-2 flex w-fit gap-2 rounded border px-4 py-1 text-right font-mono text-sm font-thin backdrop-blur-lg">
         <span>control panel</span>
         <Kbd>{hotkeyLabel}</Kbd>
       </h4>
-      <ScrollArea className="h-[calc(100vh-14rem)] w-[calc(100vw-2rem)] rounded-lg border border-border bg-background/80 p-4 font-mono backdrop-blur-sm md:h-64 md:w-84 lg:w-96">
+      <ScrollArea className="border-border bg-background/80 h-[calc(100vh-14rem)] w-[calc(100vw-2rem)] rounded-lg border p-4 font-mono backdrop-blur-sm md:h-64 md:w-84 lg:w-96">
         <div className="flex flex-col gap-y-1.5">
           {controlContext
             .orderedGroups()

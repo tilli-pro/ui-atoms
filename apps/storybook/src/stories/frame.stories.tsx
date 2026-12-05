@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Frame,
   FrameDescription,
@@ -7,6 +6,7 @@ import {
   FramePanel,
   FrameTitle,
 } from "@tilli.dev/ui-atoms/frame";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Frame",

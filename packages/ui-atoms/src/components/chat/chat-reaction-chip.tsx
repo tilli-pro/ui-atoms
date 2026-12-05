@@ -69,7 +69,7 @@ export function ChatReactionChip({
     <Toggle
       aria-label={label}
       className={cn(
-        "h-6 min-w-0 gap-1 rounded-full px-2 text-xs shadow-none transition-transform duration-150 [-webkit-touch-callout:none] before:rounded-full active:scale-95 data-pressed:border-primary/48 data-pressed:bg-primary/12 motion-reduce:scale-100 motion-reduce:transition-none sm:h-6 sm:min-w-0 sm:text-xs dark:data-pressed:bg-primary/8",
+        "data-pressed:border-primary/48 data-pressed:bg-primary/12 dark:data-pressed:bg-primary/8 h-6 min-w-0 gap-1 rounded-full px-2 text-xs shadow-none transition-transform duration-150 [-webkit-touch-callout:none] before:rounded-full active:scale-95 motion-reduce:scale-100 motion-reduce:transition-none sm:h-6 sm:min-w-0 sm:text-xs",
         className,
       )}
       data-slot="chat-reaction-chip"

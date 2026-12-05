@@ -60,7 +60,7 @@ function Section({
   return (
     <section className="flex flex-col gap-5">
       <div className="flex max-w-2xl flex-col gap-2">
-        <h2 className="font-semibold text-2xl tracking-tight">{title}</h2>
+        <h2 className="text-2xl font-semibold tracking-tight">{title}</h2>
         {lead ? <p className="text-muted-foreground">{lead}</p> : null}
       </div>
       {children}
@@ -70,7 +70,7 @@ function Section({
 
 function Code({ children }: { children: ReactNode }) {
   return (
-    <code className="rounded-sm bg-muted px-1 py-0.5 font-mono text-[0.8125rem]">
+    <code className="bg-muted rounded-sm px-1 py-0.5 font-mono text-[0.8125rem]">
       {children}
     </code>
   );
@@ -170,7 +170,7 @@ const DONT: Pairing[] = [
 
 function PairingCard({ pairing }: { pairing: Pairing }) {
   return (
-    <div className="flex flex-col overflow-hidden rounded-lg border bg-card">
+    <div className="bg-card flex flex-col overflow-hidden rounded-lg border">
       {/* A specimen, not content: the "Avoid" ones fail on purpose. It is hidden from
           assistive technology and described by the label and ratio beneath it. */}
       <div
@@ -192,7 +192,7 @@ function PairingCard({ pairing }: { pairing: Pairing }) {
       </div>
       <div className="flex flex-col gap-1.5 p-3">
         <div className="flex items-center justify-between gap-2">
-          <span className="font-medium text-sm">
+          <span className="text-sm font-medium">
             {pairing.label}
             <span className="sr-only">
               {pairing.shape
@@ -220,21 +220,21 @@ export default function TilliColorGuide() {
 
   return (
     <main
-      className={cn("min-h-screen bg-background text-foreground", THEME[mode])}
+      className={cn("bg-background text-foreground min-h-screen", THEME[mode])}
       style={BRAND_GRADIENT}
     >
       <div className="mx-auto flex max-w-6xl flex-col gap-16 px-6 py-16">
         <header className="flex flex-col gap-6">
           <Lockup ink={ink} size="lg" />
           <div className="flex max-w-2xl flex-col gap-3">
-            <h1 className="font-semibold text-4xl tracking-tight">
+            <h1 className="text-4xl font-semibold tracking-tight">
               Colour guide
             </h1>
-            <p className="text-lg text-muted-foreground">
+            <p className="text-muted-foreground text-lg">
               One blue that carries every action, a cyan kept for illustration,
               and greys tinted to sit in the same family as the mark. This page
               is drawn in the palette it describes, in{" "}
-              <strong className="font-medium text-foreground">{mode}</strong>{" "}
+              <strong className="text-foreground font-medium">{mode}</strong>{" "}
               mode. Switch the theme from the control panel to see the other.
             </p>
           </div>
@@ -325,7 +325,7 @@ export default function TilliColorGuide() {
             <div className="grid grid-cols-3 gap-2">
               {cyanSteps.map((step) => (
                 <div
-                  className="flex flex-col overflow-hidden rounded-lg border bg-card"
+                  className="bg-card flex flex-col overflow-hidden rounded-lg border"
                   key={step.step}
                 >
                   <span
@@ -333,20 +333,20 @@ export default function TilliColorGuide() {
                     style={{ backgroundColor: toHex(step.color) }}
                   />
                   <span className="flex flex-col gap-0.5 p-2">
-                    <span className="font-heading font-semibold text-sm">
+                    <span className="font-heading text-sm font-semibold">
                       {step.step}
                     </span>
                     <span className="font-mono text-[0.6875rem] leading-tight">
                       {formatOklch(step.color)}
                     </span>
-                    <span className="font-mono text-[0.6875rem] text-muted-foreground uppercase">
+                    <span className="text-muted-foreground font-mono text-[0.6875rem] uppercase">
                       {toHex(step.color)}
                     </span>
                   </span>
                 </div>
               ))}
             </div>
-            <div className="flex flex-col overflow-hidden rounded-lg border bg-card">
+            <div className="bg-card flex flex-col overflow-hidden rounded-lg border">
               <div
                 className="flex h-32 items-center justify-center"
                 style={{ backgroundImage: "var(--brand-gradient)" }}
@@ -377,9 +377,9 @@ export default function TilliColorGuide() {
           lead="Components never use a ramp step directly. They use these roles, and each role points at one step per mode."
           title="Tokens"
         >
-          <div className="overflow-x-auto rounded-lg border bg-card">
+          <div className="bg-card overflow-x-auto rounded-lg border">
             <table className="w-full text-left text-sm">
-              <thead className="border-b text-muted-foreground">
+              <thead className="text-muted-foreground border-b">
                 <tr>
                   <th className="px-3 py-2 font-medium">Token</th>
                   <th className="px-3 py-2 font-medium">Role</th>
@@ -390,7 +390,7 @@ export default function TilliColorGuide() {
               <tbody>
                 {tokens.map((token) => (
                   <tr className="border-b last:border-b-0" key={token.name}>
-                    <td className="whitespace-nowrap px-3 py-2 font-mono text-[0.8125rem]">
+                    <td className="px-3 py-2 font-mono text-[0.8125rem] whitespace-nowrap">
                       --{token.name}
                       {token.proposed ? (
                         <Badge className="ms-2" variant="info">
@@ -398,13 +398,13 @@ export default function TilliColorGuide() {
                         </Badge>
                       ) : null}
                     </td>
-                    <td className="px-3 py-2 text-muted-foreground">
+                    <td className="text-muted-foreground px-3 py-2">
                       {token.role}
                     </td>
-                    <td className="whitespace-nowrap px-3 py-2">
+                    <td className="px-3 py-2 whitespace-nowrap">
                       <Chip color={token.light} />
                     </td>
-                    <td className="whitespace-nowrap px-3 py-2">
+                    <td className="px-3 py-2 whitespace-nowrap">
                       <Chip color={token.dark} />
                     </td>
                   </tr>
@@ -418,13 +418,13 @@ export default function TilliColorGuide() {
           lead="The ratios are computed from the values above. Text needs 4.5:1; large text and the edge of a control need 3:1."
           title="Pairings"
         >
-          <h3 className="font-medium text-lg">Use</h3>
+          <h3 className="text-lg font-medium">Use</h3>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {DO.map((pairing) => (
               <PairingCard key={pairing.label} pairing={pairing} />
             ))}
           </div>
-          <h3 className="font-medium text-lg">Avoid</h3>
+          <h3 className="text-lg font-medium">Avoid</h3>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {DONT.map((pairing) => (
               <PairingCard key={pairing.label} pairing={pairing} />
@@ -460,7 +460,7 @@ export default function TilliColorGuide() {
               />
             </div>
           </div>
-          <p className="max-w-2xl text-muted-foreground text-sm">
+          <p className="text-muted-foreground max-w-2xl text-sm">
             On the brand blue the mark drops its colours: white in front, blue
             200 behind. Blue and cyan are only 2.2:1 apart, so the fold reads by
             shape; never rely on the two to tell interface states apart.
@@ -491,7 +491,7 @@ export default function TilliColorGuide() {
                 <p className="text-muted-foreground text-sm">
                   "Pay now" is the <Code>brand</Code> button variant.{" "}
                   <a
-                    className="font-medium text-brand-foreground underline underline-offset-4"
+                    className="text-brand-foreground font-medium underline underline-offset-4"
                     href="#/recipes/tilli-color-guide"
                   >
                     A brand link

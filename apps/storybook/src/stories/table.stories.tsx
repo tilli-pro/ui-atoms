@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Table,
   TableBody,
@@ -8,6 +7,7 @@ import {
   TableHeader,
   TableRow,
 } from "@tilli.dev/ui-atoms/table";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const INVOICES = [
   { id: "INV001", status: "Paid", method: "Credit Card", amount: "$250.00" },

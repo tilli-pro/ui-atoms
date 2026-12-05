@@ -1,9 +1,9 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   ResizableHandle,
   ResizablePanel,
   ResizablePanelGroup,
 } from "@tilli.dev/ui-atoms/resizable";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Resizable Framing",

@@ -169,7 +169,6 @@ export function alignImportAliases(
   walk(ast.program, (node) => {
     if (node.type === "Identifier" || node.type === "JSXIdentifier")
       bound.add(node.name);
-    return;
   });
   const renames = new Map<string, string>();
   const edits: Edit[] = [];
@@ -232,7 +231,6 @@ export function alignImportAliases(
         text: renames.get(node.name) as string,
       });
     }
-    return;
   });
   return applyEdits(code, edits);
 }
@@ -256,7 +254,6 @@ export function stripComments(code: string, file: string): string {
       containers.push({ ...span(node), text: "" });
       return false;
     }
-    return;
   });
   const first = applyEdits(code, containers);
   const ast2 = parseSource(first, file);
@@ -472,7 +469,6 @@ export function dropDeclarationTypes(
     if (rt?.type !== "TSTypeAnnotation") return;
     if (exported.has(node) || isElementReturn(code, rt.typeAnnotation))
       edits.push({ ...span(rt), text: "" });
-    return;
   });
   return applyEdits(code, edits);
 }
@@ -647,7 +643,7 @@ export function naturalCompare(a: string, b: string): number {
 export function sortJsxAttributes(code: string, file: string): string {
   if (!file.endsWith(".tsx")) return code;
   let out = code;
-  for (;;) {
+  while (true) {
     const runs: t.JSXAttribute[][] = [];
     walk(parseSource(out, file), (node) => {
       if (node.type !== "JSXOpeningElement") return;

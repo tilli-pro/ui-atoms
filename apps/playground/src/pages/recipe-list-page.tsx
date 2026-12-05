@@ -28,7 +28,7 @@ function pageSearch(page: number): string {
 function RecipeCard({ recipe }: { recipe: Recipe }) {
   return (
     <Card
-      className="h-full transition-shadow hover:shadow-md focus-visible:outline-2 focus-visible:outline-ring"
+      className="focus-visible:outline-ring h-full transition-shadow hover:shadow-md focus-visible:outline-2"
       render={<Link to={`/recipes/${recipe.slug}`} />}
     >
       <CardHeader>
@@ -41,7 +41,7 @@ function RecipeCard({ recipe }: { recipe: Recipe }) {
         </CardAction>
       </CardHeader>
       {recipe.components.length > 0 && (
-        <CardFooter className="mt-auto pt-0 text-muted-foreground text-xs">
+        <CardFooter className="text-muted-foreground mt-auto pt-0 text-xs">
           {recipe.components.join(" · ")}
         </CardFooter>
       )}
@@ -118,7 +118,7 @@ export function RecipeListPage({ recipes }: { recipes: readonly Recipe[] }) {
     <main className="mx-auto flex w-full max-w-7xl flex-col gap-6 p-6 sm:p-8">
       <title>ui-atoms recipes</title>
       <header className="flex flex-col gap-1">
-        <h1 className="font-semibold text-2xl">ui-atoms recipes</h1>
+        <h1 className="text-2xl font-semibold">ui-atoms recipes</h1>
         <p className="text-muted-foreground text-sm">
           {recipes.length === 1 ? "1 recipe" : `${recipes.length} recipes`}{" "}
           composed from @tilli.dev/ui-atoms

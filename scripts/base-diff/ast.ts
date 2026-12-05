@@ -112,7 +112,6 @@ export function referencedNames(
     if (skip(node)) return false;
     if (node.type === "Identifier" || node.type === "JSXIdentifier")
       names.add(node.name);
-    return;
   });
   return names;
 }

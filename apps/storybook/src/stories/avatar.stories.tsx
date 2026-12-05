@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Avatar,
   AvatarFallback,
@@ -6,6 +5,7 @@ import {
   AvatarGroupCount,
   AvatarImage,
 } from "@tilli.dev/ui-atoms/avatar";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Avatar",

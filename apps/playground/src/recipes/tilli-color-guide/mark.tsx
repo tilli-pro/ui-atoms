@@ -51,8 +51,8 @@ export function Lockup({
       <span
         className={
           size === "lg"
-            ? "font-heading font-semibold text-5xl tracking-wide"
-            : "font-heading font-semibold text-2xl tracking-wide"
+            ? "font-heading text-5xl font-semibold tracking-wide"
+            : "font-heading text-2xl font-semibold tracking-wide"
         }
         style={{ color: toHex(ink) }}
       >

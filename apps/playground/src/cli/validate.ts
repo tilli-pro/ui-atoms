@@ -28,7 +28,6 @@ export function validateRecipeName(
   for (const existing of existingSlugs)
     if (existing === slug)
       return `A recipe with the slug "${slug}" already exists.`;
-  return;
 }
 
 export function validateDescription(
@@ -39,7 +38,6 @@ export function validateDescription(
     return `The description must be at most ${LIMITS.description} characters (got ${description.length}).`;
   if (hasControlCharacters(description))
     return "The description must not contain control characters.";
-  return;
 }
 
 export function validateChanges(value: string | undefined): ValidationResult {
@@ -49,5 +47,4 @@ export function validateChanges(value: string | undefined): ValidationResult {
     return `The changes must be at most ${LIMITS.changes} characters (got ${changes.length}).`;
   if (hasControlCharacters(changes))
     return "The changes must not contain control characters.";
-  return;
 }

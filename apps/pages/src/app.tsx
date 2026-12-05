@@ -138,7 +138,7 @@ export const App: React.FC = () => {
               initial={{ opacity: 0, translateY: 12 }}
               key="loaded"
             >
-              <Badge className="ml-2 font-header">@tilli.dev/ui-atoms</Badge>
+              <Badge className="font-header ml-2">@tilli.dev/ui-atoms</Badge>
               <div className="flex w-full items-stretch gap-4 max-sm:flex-col">
                 <Card className="w-full sm:max-w-80 lg:max-w-102">
                   <CardHeader>

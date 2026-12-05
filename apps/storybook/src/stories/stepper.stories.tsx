@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Stepper,
   StepperDescription,
@@ -8,6 +7,7 @@ import {
   StepperTitle,
   StepperTrigger,
 } from "@tilli.dev/ui-atoms/stepper";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Stepper",

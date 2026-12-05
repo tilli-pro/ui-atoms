@@ -29,7 +29,7 @@ export type ChatCollapsibleMessageProps = {
 
 function renderPlainText(text: string): ReactElement {
   return (
-    <p className="m-0 whitespace-pre-wrap break-words text-sm leading-[1.55]">
+    <p className="m-0 text-sm leading-[1.55] wrap-break-word whitespace-pre-wrap">
       {text}
     </p>
   );
@@ -112,7 +112,7 @@ function ExpandableChatMessage({
         <div
           aria-hidden={open || undefined}
           className={cn(
-            "mask-[linear-gradient(to_bottom,black_calc(100%-3rem),transparent)] col-start-1 row-start-1 self-start",
+            "col-start-1 row-start-1 self-start mask-[linear-gradient(to_bottom,black_calc(100%-3rem),transparent)]",
             open && "invisible",
           )}
           data-slot="chat-collapsible-preview"
@@ -130,7 +130,7 @@ function ExpandableChatMessage({
       </div>
       <CollapsibleTrigger
         className={cn(
-          "mt-2 flex w-fit items-center gap-1 text-start text-xs outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring",
+          "focus-visible:ring-ring mt-2 flex w-fit items-center gap-1 text-start text-xs transition-colors outline-none focus-visible:ring-2",
           side === "outgoing"
             ? "text-foreground/80 hover:text-foreground"
             : "text-muted-foreground hover:text-foreground",

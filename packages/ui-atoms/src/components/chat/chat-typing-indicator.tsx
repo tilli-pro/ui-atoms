@@ -75,7 +75,7 @@ function ChatTypingIndicatorContent({
             transform: isPresent || reduceMotion ? "scale(1)" : "scale(0.96)",
           }}
           aria-hidden="true"
-          className="flex origin-bottom-left items-center gap-1 rounded-2xl rounded-es-md bg-muted/72 px-3 py-3.5 rtl:origin-bottom-right"
+          className="bg-muted/72 flex origin-bottom-left items-center gap-1 rounded-2xl rounded-es-md px-3 py-3.5 rtl:origin-bottom-right"
           initial={{ transform: reduceMotion ? "scale(1)" : "scale(0.92)" }}
           transition={{
             duration: reduceMotion ? 0 : 0.2,
@@ -97,7 +97,7 @@ function ChatTypingIndicatorContent({
                       opacity: [0.4, 1, 0.4, 0.4],
                     }
               }
-              className="block size-1.5 rounded-full bg-muted-foreground"
+              className="bg-muted-foreground block size-1.5 rounded-full"
               initial={{
                 transform: "translateY(0px) scale(0.8)",
                 opacity: 0.4,
@@ -117,7 +117,7 @@ function ChatTypingIndicatorContent({
             />
           ))}
         </motion.div>
-        <span className="min-w-0 text-muted-foreground text-xs">{label}</span>
+        <span className="text-muted-foreground min-w-0 text-xs">{label}</span>
       </div>
     </motion.div>
   );

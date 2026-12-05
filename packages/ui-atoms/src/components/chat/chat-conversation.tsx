@@ -37,14 +37,14 @@ export function ChatConversation({
       {...props}
     >
       <ScrollAreaPrimitive.Root
-        className="size-full min-h-0 touch-auto before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:z-10 before:h-6 before:bg-linear-to-b before:from-popover before:to-transparent before:opacity-0 before:content-[''] after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:z-10 after:h-6 after:bg-linear-to-t after:from-popover after:to-transparent after:opacity-0 after:content-[''] data-overflow-y-end:after:opacity-100 data-overflow-y-start:before:opacity-100"
+        className="before:from-popover after:from-popover size-full min-h-0 touch-auto before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:z-10 before:h-6 before:bg-linear-to-b before:to-transparent before:opacity-0 before:content-[''] after:pointer-events-none after:absolute after:inset-x-0 after:bottom-0 after:z-10 after:h-6 after:bg-linear-to-t after:to-transparent after:opacity-0 after:content-[''] data-overflow-y-end:after:opacity-100 data-overflow-y-start:before:opacity-100"
         inert={inactive}
       >
         <ScrollAreaPrimitive.Viewport
           aria-label={label}
           aria-live={live}
           aria-relevant="additions text"
-          className="h-full rounded-[inherit] outline-none transition-shadow focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-inset data-has-overflow-y:overscroll-y-contain data-has-overflow-x:overscroll-x-contain"
+          className="focus-visible:ring-ring h-full rounded-[inherit] transition-shadow outline-none focus-visible:ring-2 focus-visible:ring-inset data-has-overflow-x:overscroll-x-contain data-has-overflow-y:overscroll-y-contain"
           data-slot="scroll-area-viewport"
           onScroll={scroll.onScroll}
           ref={scroll.viewportRef}

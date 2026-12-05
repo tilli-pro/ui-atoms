@@ -94,7 +94,7 @@ export function ModulePanel({
       >
         {overviewItem ? (
           // A plain label; the Overview row below carries the active state.
-          <h2 className="flex items-center gap-2 font-semibold text-sm">
+          <h2 className="flex items-center gap-2 text-sm font-semibold">
             <ActiveIcon className="size-4 shrink-0" />
             <span className="truncate">{homeOf(active).title}</span>
           </h2>

@@ -20,7 +20,7 @@ export function ChatMessageText({
   return (
     <p
       className={cn(
-        "m-0 whitespace-pre-wrap break-words text-sm leading-[1.55]",
+        "m-0 text-sm leading-[1.55] wrap-break-word whitespace-pre-wrap",
         className,
       )}
       {...props}

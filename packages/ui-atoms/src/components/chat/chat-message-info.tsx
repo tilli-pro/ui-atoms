@@ -24,7 +24,7 @@ export function ChatMessageInfo({
   return (
     <div data-slot="chat-message-info">
       <div className="mb-7 flex flex-col items-end gap-1">
-        <div className="w-fit min-w-0 max-w-[83%]">{message}</div>
+        <div className="w-fit max-w-[83%] min-w-0">{message}</div>
         <ChatMessageFooter>{metadata}</ChatMessageFooter>
       </div>
       <div className="flex flex-col gap-7">

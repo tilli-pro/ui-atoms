@@ -12,17 +12,17 @@ export const ControlRow: React.FC<{
   const disabled = control.pending || control.disabled?.get();
   return (
     <div className="relative flex w-full origin-center items-center gap-2 text-xs">
-      <div className="flex w-24 items-center justify-end gap-1 border-border border-r pr-2 lg:w-30">
+      <div className="border-border flex w-24 items-center justify-end gap-1 border-r pr-2 lg:w-30">
         <div className="ml-auto flex items-center justify-end gap-1.5">
           {control.pending && (
-            <LoaderCircle className="size-2.5 shrink-0 animate-spin text-muted-foreground" />
+            <LoaderCircle className="text-muted-foreground size-2.5 shrink-0 animate-spin" />
           )}
           {control.label ? (
             control.label
           ) : (
             <h5
               className={cn(
-                "text-right font-mono font-thin text-[10px] uppercase",
+                "text-right font-mono text-[10px] font-thin uppercase",
                 disabled && "opacity-50",
               )}
             >

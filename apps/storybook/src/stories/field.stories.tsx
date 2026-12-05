@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Field,
   FieldControl,
@@ -6,6 +5,7 @@ import {
   FieldError,
   FieldLabel,
 } from "@tilli.dev/ui-atoms/field";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/Field",

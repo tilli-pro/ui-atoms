@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   Drawer,
@@ -10,6 +9,7 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@tilli.dev/ui-atoms/drawer";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, userEvent, waitFor, within } from "storybook/test";
 
 const meta = {

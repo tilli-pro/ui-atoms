@@ -7,7 +7,7 @@ catalog:
   "@babel/parser": 7.29.15
   "@babel/types": 7.29.15
   "@base-ui/react": 1.9.0
-  "@biomejs/biome": 2.5.6
+  "@biomejs/biome": 2.6.8
   "@changesets/cli": 3.0.3
   "@clack/prompts": 1.9.0
   "@commitlint/cli": 21.2.4
@@ -28,7 +28,7 @@ catalog:
   "@testing-library/jest-dom": 8.0.0
   "@testing-library/react": 16.3.3
   "@testing-library/user-event": 14.6.13
-  "@tilli-pro/biome": 0.10.0
+  "@tilli.dev/biome": 0.11.1
   "@types/node": 26.6.6
   "@types/react": 19.3.0
   "@types/react-dom": 19.3.0

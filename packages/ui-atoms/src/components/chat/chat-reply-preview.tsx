@@ -66,7 +66,7 @@ export function ChatReplyPreview({
       <motion.button
         animate={{ opacity: isPresent ? 1 : 0 }}
         aria-label={cancelLabel}
-        className="absolute inset-0 z-40 cursor-default touch-none bg-popover/32 backdrop-blur-sm before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:h-6 before:bg-linear-to-b before:from-popover before:to-transparent before:content-['']"
+        className="bg-popover/32 before:from-popover absolute inset-0 z-40 cursor-default touch-none backdrop-blur-sm before:pointer-events-none before:absolute before:inset-x-0 before:top-0 before:h-6 before:bg-linear-to-b before:to-transparent before:content-['']"
         initial={{ opacity: 0 }}
         onClick={onCancel}
         onMouseDown={(event) => {
@@ -90,7 +90,7 @@ export function ChatReplyPreview({
             <motion.div
               animate={{ opacity: isPresent ? 1 : 0 }}
               aria-hidden="true"
-              className="absolute -inset-x-4 -top-20 -bottom-4 bg-linear-to-t from-[calc(100%-4rem)] from-popover to-transparent"
+              className="from-popover absolute -inset-x-4 -top-20 -bottom-4 bg-linear-to-t from-[calc(100%-4rem)] to-transparent"
               initial={{ opacity: 0 }}
               transition={{ duration: reduceMotion ? 0 : 0.22 }}
             />
@@ -150,7 +150,7 @@ export function ChatReplyPreview({
                   opacity: isPresent || (!own && target.firstInGroup) ? 1 : 0,
                 }}
                 className={cn(
-                  "flex h-lh min-w-0 max-w-full items-center gap-2 px-1 font-medium text-muted-foreground text-xs",
+                  "text-muted-foreground flex h-lh max-w-full min-w-0 items-center gap-2 px-1 text-xs font-medium",
                   own ? "justify-self-end" : "col-start-2 row-start-1",
                 )}
                 initial={{ opacity: !own && target.firstInGroup ? 1 : 0 }}
@@ -162,7 +162,7 @@ export function ChatReplyPreview({
               </motion.div>
               <div
                 className={cn(
-                  "pointer-events-auto relative row-start-2 max-w-full rounded-2xl bg-popover",
+                  "bg-popover pointer-events-auto relative row-start-2 max-w-full rounded-2xl",
                   own ? "justify-self-end" : "col-start-2",
                   target.firstInGroup &&
                     (own ? "rounded-se-md" : "rounded-ss-md"),
@@ -179,7 +179,7 @@ export function ChatReplyPreview({
                 <motion.div
                   animate={{ opacity: isPresent ? 1 : 0 }}
                   className={cn(
-                    "absolute -top-2.5 z-10 flex rounded-full bg-popover",
+                    "bg-popover absolute -top-2.5 z-10 flex rounded-full",
                     own ? "-start-2.5" : "-end-2.5",
                   )}
                   initial={{ opacity: 0 }}

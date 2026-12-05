@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Select,
   SelectGroup,
@@ -9,6 +8,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@tilli.dev/ui-atoms/select";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, userEvent, waitFor, within } from "storybook/test";
 
 const meta = {

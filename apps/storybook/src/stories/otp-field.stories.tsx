@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Field, FieldLabel } from "@tilli.dev/ui-atoms/field";
 import {
   OTPField,
   OTPFieldInput,
   OTPFieldSeparator,
 } from "@tilli.dev/ui-atoms/otp-field";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/OTPField",

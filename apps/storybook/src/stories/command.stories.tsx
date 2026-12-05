@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   Command,
   CommandEmpty,
@@ -9,6 +8,7 @@ import {
   CommandList,
   CommandSeparator,
 } from "@tilli.dev/ui-atoms/command";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { expect, screen, userEvent, waitFor, within } from "storybook/test";
 
 const meta = {

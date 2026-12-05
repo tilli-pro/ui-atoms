@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { Radio } from "@base-ui/react/radio";
 import { Button } from "@tilli.dev/ui-atoms/button";
 import {
   Empty,
@@ -28,6 +27,7 @@ import {
 } from "@tilli.dev/ui-atoms/table";
 import { Tabs, TabsList, TabsPanel, TabsTab } from "@tilli.dev/ui-atoms/tabs";
 import { cn } from "@tilli.dev/ui-atoms/utils";
+import { Radio } from "@base-ui/react/radio";
 import { Ellipsis } from "lucide-react";
 import {
   type Persona,

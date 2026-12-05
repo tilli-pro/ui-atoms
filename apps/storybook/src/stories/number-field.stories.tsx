@@ -1,4 +1,3 @@
-import type { Meta, StoryObj } from "@storybook/react-vite";
 import {
   NumberField,
   NumberFieldDecrement,
@@ -6,6 +5,7 @@ import {
   NumberFieldIncrement,
   NumberFieldInput,
 } from "@tilli.dev/ui-atoms/number-field";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 
 const meta = {
   title: "Components/NumberField",

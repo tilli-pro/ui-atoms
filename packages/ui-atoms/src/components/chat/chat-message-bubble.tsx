@@ -78,7 +78,7 @@ export function ChatMessageBubble({
         <motion.div
           animate={{ opacity: [0, 1, 0] }}
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 rounded-[inherit] ring-2 ring-foreground/25 ring-offset-2 ring-offset-background"
+          className="ring-foreground/25 ring-offset-background pointer-events-none absolute inset-0 rounded-[inherit] ring-2 ring-offset-2"
           initial={{ opacity: 0 }}
           transition={{ duration: 0.42, times: [0, 0.28, 1], ease: "easeOut" }}
         />

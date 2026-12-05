@@ -273,7 +273,6 @@ export function createControlContext<K extends string>() {
     } catch {
       /* no-op */
     }
-    return;
   };
 
   /**

@@ -174,7 +174,7 @@ async function remove(paths: PlaygroundPaths): Promise<void> {
 async function main(): Promise<void> {
   const paths = resolvePaths();
   intro("ui-atoms playground recipes");
-  for (;;) {
+  while (true) {
     const action = unlessCancelled(
       // biome-ignore lint/performance/noAwaitInLoops: an interactive menu is sequential by design
       await select<Action>({

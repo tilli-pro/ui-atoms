@@ -2,20 +2,17 @@
   "name": "@tilli.dev/ui-atoms",
   "version": "1.2.1",
   "description": "React 19 + Tailwind v4 components on @base-ui/react, coss ui conventions",
-  "type": "module",
-  "license": "MIT",
   "homepage": "https://tilli-pro.github.io/ui-atoms/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tilli-pro/ui-atoms.git",
     "directory": "packages/ui-atoms"
   },
-  "publishConfig": {
-    "access": "public",
-    "provenance": true
-  },
-  "sideEffects": ["**/*.css"],
-  "files": ["dist", "README.md", "LICENSE", "THIRD-PARTY-NOTICES.md"],
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "type": "module",
   "exports": {
     "./package.json": "./package.json",
     "./styles.css": "./dist/styles.css",
@@ -376,16 +373,22 @@
       "default": "./dist/components/tree/index.js"
     }
   },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
   "scripts": {
     "build": "tsup && tsc -p tsconfig.build.json && cp src/styles.css dist/styles.css && rm -rf dist/styles && cp -R src/styles dist/styles && cp ../../LICENSE ../../THIRD-PARTY-NOTICES.md .",
+    "clean": "rm -rf dist .cache LICENSE THIRD-PARTY-NOTICES.md",
     "dev": "tsup --watch --onSuccess \"cp src/styles.css dist/styles.css && rm -rf dist/styles && cp -R src/styles dist/styles\"",
     "dev:types": "tsc -p tsconfig.build.json --watch --preserveWatchOutput",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "biome check .",
+    "prepublishOnly": "tsx ../../scripts/content-scan.ts && pnpm exec publint --strict",
     "test": "vitest run",
     "test:watch": "vitest",
-    "clean": "rm -rf dist .cache LICENSE THIRD-PARTY-NOTICES.md",
-    "prepublishOnly": "tsx ../../scripts/content-scan.ts && pnpm exec publint --strict"
+    "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
     "clsx": "catalog:",
@@ -393,6 +396,31 @@
     "lucide-react": "catalog:",
     "tailwind-merge": "catalog:",
     "tw-animate-css": "catalog:"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "catalog:",
+    "@base-ui/react": "catalog:",
+    "@daypicker/react": "catalog:",
+    "@headless-tree/core": "catalog:",
+    "@tailwindcss/node": "catalog:",
+    "@testing-library/jest-dom": "catalog:",
+    "@testing-library/react": "catalog:",
+    "@testing-library/user-event": "catalog:",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "embla-carousel-react": "catalog:",
+    "jsdom": "catalog:",
+    "motion": "catalog:",
+    "publint": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "react-resizable-panels": "catalog:",
+    "tailwindcss": "catalog:",
+    "tsup": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:"
   },
   "peerDependencies": {
     "@base-ui/react": ">=1.8.0 <2",
@@ -422,29 +450,8 @@
       "optional": true
     }
   },
-  "devDependencies": {
-    "@arethetypeswrong/cli": "catalog:",
-    "@base-ui/react": "catalog:",
-    "@daypicker/react": "catalog:",
-    "@headless-tree/core": "catalog:",
-    "@tailwindcss/node": "catalog:",
-    "@testing-library/jest-dom": "catalog:",
-    "@testing-library/react": "catalog:",
-    "@testing-library/user-event": "catalog:",
-    "@types/node": "catalog:",
-    "@types/react": "catalog:",
-    "@types/react-dom": "catalog:",
-    "embla-carousel-react": "catalog:",
-    "jsdom": "catalog:",
-    "motion": "catalog:",
-    "publint": "catalog:",
-    "react": "catalog:",
-    "react-dom": "catalog:",
-    "react-resizable-panels": "catalog:",
-    "tailwindcss": "catalog:",
-    "tsup": "catalog:",
-    "tsx": "catalog:",
-    "typescript": "catalog:",
-    "vitest": "catalog:"
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }
