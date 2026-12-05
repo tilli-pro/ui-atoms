@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Sheet — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var T=Object.create;var d=Object.defineProperty;var k=Object.getOwnPropertyDescriptor;var D=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,F=Object.prototype.hasOwnProperty;var p=(r,n)=>()=>{try{return n||r((n={exports:{}}).exports,n),n.exports}catch(o){throw n=0,o}},O=(r,n)=>{for(var o in n)d(r,o,{get:n[o],enumerable:!0})},P=(r,n,o,h)=>{if(n&&typeof n=="object"||typeof n=="function")for(let a of D(n))!F.call(r,a)&&a!==o&&d(r,a,{get:()=>n[a],enumerable:!(h=k(n,a))||h.enumerable});return r};var l=(r,n,o)=>(o=r!=null?T(B(r)):{},P(n||!r||!r.__esModule?d(o,"default",{value:r,enumerable:!0}):o,r));var v=p((z,y)=>{y.exports=window.UiAtoms});var w=p((M,x)=>{x.exports=window.UiAtoms});var g=p(s=>{var C=window.React;s.Fragment=C.Fragment;s.jsx=s.jsxs=s.jsxDEV=function(r,n,o){return C.createElement(r,o===void 0?n:Object.assign({},n,{key:o}))}});var m={};O(m,{AllSides:()=>R,Inset:()=>j,Interactive:()=>U,Right:()=>H,ScrollingBody:()=>N,WithForm:()=>I,default:()=>E});var i=l(v(),1),t=l(w(),1);var S=function(){throw new Error("play functions do not run here")},c={},b=function(){return{}},u=function(){},f={};var e=l(g(),1),A={title:"Components/Sheet",component:t.Sheet,parameters:{layout:"centered"},tags:["autodocs"]},E=A,H={render:()=>(0,e.jsxs)(t.Sheet,{children:[(0,e.jsx)(t.SheetTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open Sheet"}),(0,e.jsxs)(t.SheetContent,{side:"right",children:[(0,e.jsxs)(t.SheetHeader,{children:[(0,e.jsx)(t.SheetTitle,{children:"Sheet Title"}),(0,e.jsx)(t.SheetDescription,{children:"Sheet description."})]}),(0,e.jsx)(t.SheetPanel,{children:(0,e.jsx)("p",{children:"Body content goes in `SheetPanel`: it is padded to line up with the header and scrolls when it is taller than the sheet."})})]})]})},I={render:()=>(0,e.jsxs)(t.Sheet,{children:[(0,e.jsx)(t.SheetTrigger,{render:(0,e.jsx)(i.Button,{}),children:"Notification Settings"}),(0,e.jsxs)(t.SheetContent,{side:"right",children:[(0,e.jsxs)(t.SheetHeader,{children:[(0,e.jsx)(t.SheetTitle,{children:"Notification Settings"}),(0,e.jsx)(t.SheetDescription,{children:"Choose how and when you receive notifications."})]}),(0,e.jsx)(t.SheetPanel,{style:{display:"flex",flexDirection:"column",gap:"1.25rem"},children:[{id:"sheet-billing",label:"Billing Alerts",description:"Get notified when a payment is due or processed",defaultChecked:!0},{id:"sheet-usage",label:"Usage Alerts",description:"Receive alerts when usage exceeds your threshold",defaultChecked:!0},{id:"sheet-outage",label:"Outage Notifications",description:"Be informed of planned and unplanned outages",defaultChecked:!1},{id:"sheet-promo",label:"Promotions",description:"Hear about special offers and rate changes",defaultChecked:!1}].map(({id:r,label:n,description:o,defaultChecked:h})=>(0,e.jsxs)("div",{style:{display:"flex",alignItems:"flex-start",gap:"0.75rem"},children:[(0,e.jsx)("input",{defaultChecked:h,id:r,style:{marginTop:"0.2rem"},type:"checkbox"}),(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:r,style:{display:"block",fontWeight:500,fontSize:"0.875rem",cursor:"pointer"},children:n}),(0,e.jsx)("p",{style:{fontSize:"0.75rem",color:"var(--muted-foreground)",margin:"0.125rem 0 0"},children:o})]})]},r))}),(0,e.jsxs)(t.SheetFooter,{children:[(0,e.jsx)(t.SheetClose,{render:(0,e.jsx)(i.Button,{variant:"ghost"}),children:"Cancel"}),(0,e.jsx)(i.Button,{children:"Save Preferences"})]})]})]})},R={render:()=>(0,e.jsx)("div",{style:{display:"flex",gap:"0.5rem"},children:["top","right","bottom","left"].map(r=>(0,e.jsxs)(t.Sheet,{children:[(0,e.jsx)(t.SheetTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:r}),(0,e.jsxs)(t.SheetContent,{side:r,children:[(0,e.jsxs)(t.SheetHeader,{children:[(0,e.jsxs)(t.SheetTitle,{children:[r," Sheet"]}),(0,e.jsxs)(t.SheetDescription,{children:["Opens from the ",r,"."]})]}),(0,e.jsx)(t.SheetPanel,{children:(0,e.jsx)("p",{children:"Sheet content."})})]})]},r))})},j={parameters:{docs:{description:{story:'`variant="inset"` floats the sheet as a rounded card with a margin from `sm:` up; below that it is edge to edge like the default.'}}},render:()=>(0,e.jsxs)(t.Sheet,{children:[(0,e.jsx)(t.SheetTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open Inset Sheet"}),(0,e.jsxs)(t.SheetContent,{side:"right",variant:"inset",children:[(0,e.jsxs)(t.SheetHeader,{children:[(0,e.jsx)(t.SheetTitle,{children:"Invoice 1042"}),(0,e.jsx)(t.SheetDescription,{children:"Issued 3 November 2026."})]}),(0,e.jsx)(t.SheetPanel,{children:(0,e.jsx)("p",{children:"Amount due: $240.00"})}),(0,e.jsx)(t.SheetFooter,{variant:"bare",children:(0,e.jsx)(t.SheetClose,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Close"})})]})]})},N={render:()=>(0,e.jsxs)(t.Sheet,{children:[(0,e.jsx)(t.SheetTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open Long Sheet"}),(0,e.jsxs)(t.SheetContent,{side:"right",children:[(0,e.jsxs)(t.SheetHeader,{children:[(0,e.jsx)(t.SheetTitle,{children:"Activity"}),(0,e.jsx)(t.SheetDescription,{children:"The last 40 events on this account."})]}),(0,e.jsx)(t.SheetPanel,{children:(0,e.jsx)("ul",{style:{display:"flex",flexDirection:"column",gap:"0.75rem"},children:Array.from({length:40},(r,n)=>`Event ${n+1}`).map(r=>(0,e.jsx)("li",{children:r},r))})}),(0,e.jsx)(t.SheetFooter,{children:(0,e.jsx)(t.SheetClose,{render:(0,e.jsx)(i.Button,{}),children:"Done"})})]})]})},U={render:()=>(0,e.jsxs)(t.Sheet,{children:[(0,e.jsx)(t.SheetTrigger,{render:(0,e.jsx)(i.Button,{variant:"outline"}),children:"Open"}),(0,e.jsx)(t.SheetContent,{side:"right",children:(0,e.jsxs)(t.SheetHeader,{children:[(0,e.jsx)(t.SheetTitle,{children:"Sheet Title"}),(0,e.jsx)(t.SheetDescription,{children:"Sheet description."})]})})]}),play:async({canvasElement:r})=>{await c.click(b(r).getByRole("button",{name:"Open"}));let n=await f.findByRole("dialog");await u(()=>S(n).toBeVisible()),await c.keyboard("{Escape}"),await u(()=>S(f.queryByRole("dialog")).not.toBeInTheDocument())}};window.__dsStories={sheet:m};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"sheet","name":"Right"},{"file":"sheet","name":"WithForm"},{"file":"sheet","name":"AllSides"},{"file":"sheet","name":"Inset"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.click();
+  }, 150);
+})();
+</script>
+</body>
+</html>

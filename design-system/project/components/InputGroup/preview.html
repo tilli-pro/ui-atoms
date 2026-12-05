@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=316 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>InputGroup — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var x=Object.create;var a=Object.defineProperty;var G=Object.getOwnPropertyDescriptor;var w=Object.getOwnPropertyNames;var S=Object.getPrototypeOf,v=Object.prototype.hasOwnProperty;var d=(n,o)=>()=>{try{return o||n((o={exports:{}}).exports,o),o.exports}catch(r){throw o=0,r}},A=(n,o)=>{for(var r in o)a(n,r,{get:o[r],enumerable:!0})},b=(n,o,r,c)=>{if(o&&typeof o=="object"||typeof o=="function")for(let p of w(o))!v.call(n,p)&&p!==r&&a(n,p,{get:()=>o[p],enumerable:!(c=G(o,p))||c.enumerable});return n};var u=(n,o,r)=>(r=n!=null?x(S(n)):{},b(o||!n||!n.__esModule?a(r,"default",{value:n,enumerable:!0}):r,n));var f=d((U,y)=>{y.exports=window.UiAtoms});var g=d((F,I)=>{I.exports=window.UiAtoms});var s=d(i=>{var h=window.React;i.Fragment=h.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(n,o,r){return h.createElement(n,r===void 0?o:Object.assign({},o,{key:r}))}});var m={};A(m,{Default:()=>z,Email:()=>D,WithButton:()=>E,default:()=>j});var l=u(f(),1),e=u(g(),1),t=u(s(),1),B={title:"Components/InputGroup",component:e.InputGroup,parameters:{layout:"centered"},tags:["autodocs"]},j=B,z={render:()=>(0,t.jsx)("div",{style:{width:"300px"},children:(0,t.jsxs)(e.InputGroup,{children:[(0,t.jsx)(e.InputGroupAddon,{align:"inline-start",children:"$"}),(0,t.jsx)(e.InputGroupInput,{placeholder:"0.00"}),(0,t.jsx)(e.InputGroupAddon,{align:"inline-end",children:"USD"})]})})},D={render:()=>(0,t.jsx)("div",{style:{width:"300px"},children:(0,t.jsxs)(e.InputGroup,{children:[(0,t.jsx)(e.InputGroupAddon,{align:"inline-start",children:"@"}),(0,t.jsx)(e.InputGroupInput,{placeholder:"username",type:"text"})]})})},E={render:()=>(0,t.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.75rem",width:"320px"},children:[(0,t.jsx)("p",{style:{fontSize:"0.75rem",color:"#666",marginBottom:"0"},children:"Input with submit button"}),(0,t.jsxs)(e.InputGroup,{children:[(0,t.jsx)(e.InputGroupInput,{placeholder:"Enter promo code"}),(0,t.jsx)(e.InputGroupAddon,{align:"inline-end",children:(0,t.jsx)(l.Button,{size:"sm",variant:"default",children:"Apply"})})]}),(0,t.jsx)("p",{style:{fontSize:"0.75rem",color:"#666",marginBottom:"0",marginTop:"0.5rem"},children:"Search input with button"}),(0,t.jsxs)(e.InputGroup,{children:[(0,t.jsx)(e.InputGroupInput,{placeholder:"Search..."}),(0,t.jsx)(e.InputGroupAddon,{align:"inline-end",children:(0,t.jsx)(l.Button,{size:"sm",variant:"ghost",children:"Search"})})]})]})};window.__dsStories={"input-group":m};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"input-group","name":"Default"},{"file":"input-group","name":"Email"},{"file":"input-group","name":"WithButton"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

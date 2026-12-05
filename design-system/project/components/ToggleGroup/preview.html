@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=336 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>ToggleGroup — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var y=Object.create;var n=Object.defineProperty;var I=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var b=Object.getPrototypeOf,w=Object.prototype.hasOwnProperty;var s=(r,o)=>()=>{try{return o||r((o={exports:{}}).exports,o),o.exports}catch(l){throw o=0,l}},S=(r,o)=>{for(var l in o)n(r,l,{get:o[l],enumerable:!0})},h=(r,o,l,m)=>{if(o&&typeof o=="object"||typeof o=="function")for(let a of x(o))!w.call(r,a)&&a!==l&&n(r,a,{get:()=>o[a],enumerable:!(m=I(o,a))||m.enumerable});return r};var g=(r,o,l)=>(l=r!=null?y(b(r)):{},h(o||!r||!r.__esModule?n(l,"default",{value:r,enumerable:!0}):l,r));var v=s((D,c)=>{c.exports=window.UiAtoms});var p=s(u=>{var f=window.React;u.Fragment=f.Fragment;u.jsx=u.jsxs=u.jsxDEV=function(r,o,l){return f.createElement(r,l===void 0?o:Object.assign({},o,{key:l}))}});var i={};S(i,{Default:()=>B,Disabled:()=>j,Interactive:()=>O,Large:()=>L,Outline:()=>E,Small:()=>C,default:()=>A});var e=g(v(),1);var G=function(){throw new Error("play functions do not run here")},T={},d=function(){return{}};var t=g(p(),1),R={title:"Components/ToggleGroup",component:e.ToggleGroup,parameters:{layout:"centered"},tags:["autodocs"]},A=R,B={render:()=>(0,t.jsxs)(e.ToggleGroup,{multiple:!0,children:[(0,t.jsx)(e.ToggleGroupItem,{value:"a",children:"A"}),(0,t.jsx)(e.ToggleGroupItem,{value:"b",children:"B"}),(0,t.jsx)(e.ToggleGroupItem,{value:"c",children:"C"})]})},E={render:()=>(0,t.jsxs)(e.ToggleGroup,{variant:"outline",children:[(0,t.jsx)(e.ToggleGroupItem,{value:"a",children:"A"}),(0,t.jsx)(e.ToggleGroupItem,{value:"b",children:"B"}),(0,t.jsx)(e.ToggleGroupItem,{value:"c",children:"C"})]})},j={render:()=>(0,t.jsxs)(e.ToggleGroup,{disabled:!0,multiple:!0,children:[(0,t.jsx)(e.ToggleGroupItem,{value:"a",children:"A"}),(0,t.jsx)(e.ToggleGroupItem,{value:"b",children:"B"}),(0,t.jsx)(e.ToggleGroupItem,{value:"c",children:"C"})]})},C={render:()=>(0,t.jsxs)(e.ToggleGroup,{size:"sm",children:[(0,t.jsx)(e.ToggleGroupItem,{value:"bold",children:"Bold"}),(0,t.jsx)(e.ToggleGroupItem,{value:"italic",children:"Italic"}),(0,t.jsx)(e.ToggleGroupItem,{value:"underline",children:"Underline"})]})},L={render:()=>(0,t.jsxs)(e.ToggleGroup,{size:"lg",children:[(0,t.jsx)(e.ToggleGroupItem,{value:"left",children:"Left"}),(0,t.jsx)(e.ToggleGroupItem,{value:"center",children:"Center"}),(0,t.jsx)(e.ToggleGroupItem,{value:"right",children:"Right"})]})},O={render:()=>(0,t.jsxs)(e.ToggleGroup,{"aria-label":"Align",children:[(0,t.jsx)(e.ToggleGroupItem,{"aria-label":"Left",value:"l",children:"L"}),(0,t.jsx)(e.ToggleGroupItem,{"aria-label":"Right",value:"r",children:"R"})]}),play:async({canvasElement:r})=>{let o=d(r);await T.click(o.getByRole("button",{name:"Right"})),await G(o.getByRole("button",{name:"Right"})).toHaveAttribute("aria-pressed","true")}};window.__dsStories={"toggle-group":i};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"toggle-group","name":"Default"},{"file":"toggle-group","name":"Outline"},{"file":"toggle-group","name":"Disabled"},{"file":"toggle-group","name":"Small"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

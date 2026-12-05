@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AlertDialog — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var f=Object.create;var g=Object.defineProperty;var w=Object.getOwnPropertyDescriptor;var b=Object.getOwnPropertyNames;var T=Object.getPrototypeOf,x=Object.prototype.hasOwnProperty;var D=(o,r)=>()=>{try{return r||o((r={exports:{}}).exports,r),r.exports}catch(l){throw r=0,l}},C=(o,r)=>{for(var l in r)g(o,l,{get:r[l],enumerable:!0})},S=(o,r,l,d)=>{if(r&&typeof r=="object"||typeof r=="function")for(let a of b(r))!x.call(o,a)&&a!==l&&g(o,a,{get:()=>r[a],enumerable:!(d=w(r,a))||d.enumerable});return o};var s=(o,r,l)=>(l=o!=null?f(T(o)):{},S(r||!o||!o.__esModule?g(l,"default",{value:o,enumerable:!0}):l,o));var p=D((O,u)=>{u.exports=window.UiAtoms});var y=D((P,m)=>{m.exports=window.UiAtoms});var c=D(n=>{var v=window.React;n.Fragment=v.Fragment;n.jsx=n.jsxs=n.jsxDEV=function(o,r,l){return v.createElement(o,l===void 0?r:Object.assign({},r,{key:l}))}});var A={};C(A,{Default:()=>h,Destructive:()=>H,default:()=>F});var e=s(p(),1),i=s(y(),1),t=s(c(),1),j={title:"Components/AlertDialog",component:e.AlertDialog,parameters:{layout:"centered"},tags:["autodocs"]},F=j,h={render:()=>(0,t.jsxs)(e.AlertDialog,{children:[(0,t.jsx)(e.AlertDialogTrigger,{render:(0,t.jsx)(i.Button,{variant:"destructive"}),children:"Delete"}),(0,t.jsx)(e.AlertDialogBackdrop,{}),(0,t.jsxs)(e.AlertDialogPopup,{children:[(0,t.jsxs)(e.AlertDialogHeader,{children:[(0,t.jsx)(e.AlertDialogTitle,{children:"Are you sure?"}),(0,t.jsx)(e.AlertDialogDescription,{children:"This action cannot be undone."})]}),(0,t.jsxs)(e.AlertDialogFooter,{children:[(0,t.jsx)(e.AlertDialogClose,{render:(0,t.jsx)(i.Button,{variant:"outline"}),children:"Cancel"}),(0,t.jsx)(e.AlertDialogClose,{render:(0,t.jsx)(i.Button,{variant:"destructive"}),children:"Delete"})]})]})]})},H={render:()=>(0,t.jsxs)(e.AlertDialog,{children:[(0,t.jsx)(e.AlertDialogTrigger,{render:(0,t.jsx)(i.Button,{variant:"destructive"}),children:"Delete Account"}),(0,t.jsx)(e.AlertDialogBackdrop,{}),(0,t.jsxs)(e.AlertDialogPopup,{children:[(0,t.jsxs)(e.AlertDialogHeader,{children:[(0,t.jsx)(e.AlertDialogTitle,{children:"Delete your account?"}),(0,t.jsx)(e.AlertDialogDescription,{children:"This will permanently delete your account and remove all your data from our servers. This action is irreversible and cannot be undone. All active subscriptions will be cancelled immediately."})]}),(0,t.jsxs)(e.AlertDialogFooter,{children:[(0,t.jsx)(e.AlertDialogClose,{render:(0,t.jsx)(i.Button,{variant:"outline"}),children:"Keep Account"}),(0,t.jsx)(e.AlertDialogClose,{render:(0,t.jsx)(i.Button,{variant:"destructive"}),children:"Yes, Delete My Account"})]})]})]})};window.__dsStories={"alert-dialog":A};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"alert-dialog","name":"Default"},{"file":"alert-dialog","name":"Destructive"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.click();
+  }, 150);
+})();
+</script>
+</body>
+</html>

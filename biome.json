@@ -26,7 +26,8 @@
         "**/dist/**",
         "**/coverage/**",
         "**/storybook-static/**",
-        "**/.cache/**"
+        "**/.cache/**",
+        "design-system/**"
       ],
       "linter": { "enabled": false },
       "assist": { "enabled": false },

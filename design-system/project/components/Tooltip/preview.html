@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Tooltip — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var P=Object.create;var s=Object.defineProperty;var S=Object.getOwnPropertyDescriptor;var j=Object.getOwnPropertyNames;var B=Object.getPrototypeOf,F=Object.prototype.hasOwnProperty;var u=(o,t)=>()=>{try{return t||o((t={exports:{}}).exports,t),t.exports}catch(e){throw t=0,e}},H=(o,t)=>{for(var e in t)s(o,e,{get:t[e],enumerable:!0})},O=(o,t,e,m)=>{if(t&&typeof t=="object"||typeof t=="function")for(let i of j(t))!F.call(o,i)&&i!==e&&s(o,i,{get:()=>t[i],enumerable:!(m=S(t,i))||m.enumerable});return o};var a=(o,t,e)=>(e=o!=null?P(B(o)):{},O(t||!o||!o.__esModule?s(e,"default",{value:o,enumerable:!0}):e,o));var d=u((U,v)=>{v.exports=window.UiAtoms});var y=u((V,T)=>{T.exports=window.UiAtoms});var l=u(p=>{var E=window.React;p.Fragment=E.Fragment;p.jsx=p.jsxs=p.jsxDEV=function(o,t,e){return E.createElement(o,e===void 0?t:Object.assign({},t,{key:e}))}});var f={};H(f,{Default:()=>A,Interactive:()=>D,default:()=>k});var c=a(d(),1),r=a(y(),1);var w=function(){throw new Error("play functions do not run here")},x={},g=function(){return{}},b=function(){},h={};var n=a(l(),1),R={title:"Components/Tooltip",component:r.Tooltip,parameters:{layout:"centered"},tags:["autodocs"]},k=R,A={render:()=>(0,n.jsx)(r.TooltipProvider,{children:(0,n.jsxs)(r.Tooltip,{children:[(0,n.jsx)(r.TooltipTrigger,{render:(0,n.jsx)(c.Button,{variant:"outline"}),children:"Hover me"}),(0,n.jsx)(r.TooltipPopup,{children:"Tooltip content"})]})})},D={render:()=>(0,n.jsx)(r.TooltipProvider,{children:(0,n.jsxs)(r.Tooltip,{children:[(0,n.jsx)(r.TooltipTrigger,{render:(0,n.jsx)(c.Button,{variant:"outline"}),children:"Hover"}),(0,n.jsx)(r.TooltipPopup,{children:"Tip"})]})}),play:async({canvasElement:o})=>{await x.hover(g(o).getByRole("button",{name:"Hover"})),await b(async()=>w(await h.findByText("Tip")).toBeVisible())}};window.__dsStories={tooltip:f};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"tooltip","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.dispatchEvent(new PointerEvent("pointerover", { bubbles: true, pointerType: "mouse" })); t.dispatchEvent(new MouseEvent("mouseover", { bubbles: true })); t.focus();
+  }, 150);
+})();
+</script>
+</body>
+</html>

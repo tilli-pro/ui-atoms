@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=120 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Label — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var n=Object.create;var a=Object.defineProperty;var y=Object.getOwnPropertyDescriptor;var b=Object.getOwnPropertyNames;var f=Object.getPrototypeOf,c=Object.prototype.hasOwnProperty;var d=(o,t)=>()=>{try{return t||o((t={exports:{}}).exports,t),t.exports}catch(e){throw t=0,e}},S=(o,t)=>{for(var e in t)a(o,e,{get:t[e],enumerable:!0})},u=(o,t,e,m)=>{if(t&&typeof t=="object"||typeof t=="function")for(let r of b(t))!c.call(o,r)&&r!==e&&a(o,r,{get:()=>t[r],enumerable:!(m=y(t,r))||m.enumerable});return o};var w=(o,t,e)=>(e=o!=null?n(f(o)):{},u(t||!o||!o.__esModule?a(e,"default",{value:o,enumerable:!0}):e,o));var i=d((M,p)=>{p.exports=window.UiAtoms});var s={};S(s,{Default:()=>g,default:()=>x});var l=w(i(),1),L={title:"Components/Label",component:l.Label,parameters:{layout:"centered"},tags:["autodocs"]},x=L,g={args:{children:"Form Label"}};window.__dsStories={label:s};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"label","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

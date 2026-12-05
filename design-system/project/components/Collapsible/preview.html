@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=232 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Collapsible — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var T=Object.create;var p=Object.defineProperty;var S=Object.getOwnPropertyDescriptor;var B=Object.getOwnPropertyNames;var E=Object.getPrototypeOf,j=Object.prototype.hasOwnProperty;var d=(o,e)=>()=>{try{return e||o((e={exports:{}}).exports,e),e.exports}catch(r){throw e=0,r}},k=(o,e)=>{for(var r in e)p(o,r,{get:e[r],enumerable:!0})},D=(o,e,r,m)=>{if(e&&typeof e=="object"||typeof e=="function")for(let n of B(e))!j.call(o,n)&&n!==r&&p(o,n,{get:()=>e[n],enumerable:!(m=S(e,n))||m.enumerable});return o};var s=(o,e,r)=>(r=o!=null?T(E(o)):{},D(e||!o||!o.__esModule?p(r,"default",{value:o,enumerable:!0}):r,o));var v=d((U,f)=>{f.exports=window.UiAtoms});var w=d((V,x)=>{x.exports=window.UiAtoms});var g=d(i=>{var h=window.React;i.Fragment=h.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(o,e,r){return h.createElement(o,r===void 0?e:Object.assign({},e,{key:r}))}});var y={};k(y,{Default:()=>F,DefaultOpen:()=>R,Disabled:()=>A,Interactive:()=>I,default:()=>P});var a=s(v(),1),l=s(w(),1);var c=function(){throw new Error("play functions do not run here")},u={},C=function(){return{}},b=function(){};var t=s(g(),1),O={title:"Components/Collapsible",component:l.Collapsible,parameters:{layout:"centered"},tags:["autodocs"]},P=O,F={render:()=>(0,t.jsxs)(l.Collapsible,{style:{width:"300px"},children:[(0,t.jsx)(l.CollapsibleTrigger,{render:(0,t.jsx)(a.Button,{variant:"outline"}),children:"Toggle"}),(0,t.jsx)(l.CollapsiblePanel,{children:(0,t.jsx)("div",{style:{padding:"0.5rem"},children:"Collapsible content here."})})]})},R={render:()=>(0,t.jsxs)(l.Collapsible,{defaultOpen:!0,style:{width:"300px"},children:[(0,t.jsx)(l.CollapsibleTrigger,{render:(0,t.jsx)(a.Button,{variant:"outline"}),children:"Toggle (starts open)"}),(0,t.jsx)(l.CollapsiblePanel,{children:(0,t.jsx)("div",{style:{padding:"0.5rem"},children:"This panel is open by default. Click the button to collapse it."})})]})},A={render:()=>(0,t.jsxs)(l.Collapsible,{disabled:!0,style:{width:"300px"},children:[(0,t.jsx)(l.CollapsibleTrigger,{render:(0,t.jsx)(a.Button,{variant:"outline"}),children:"Toggle (disabled)"}),(0,t.jsx)(l.CollapsiblePanel,{children:(0,t.jsx)("div",{style:{padding:"0.5rem"},children:"This content is not accessible while disabled."})})]})},I={render:()=>(0,t.jsxs)(l.Collapsible,{style:{width:"300px"},children:[(0,t.jsx)(l.CollapsibleTrigger,{render:(0,t.jsx)(a.Button,{variant:"outline"}),children:"Toggle"}),(0,t.jsx)(l.CollapsiblePanel,{children:(0,t.jsx)("div",{style:{padding:"0.5rem"},children:"Collapsible content here."})})]}),play:async({canvasElement:o})=>{let e=C(o);await u.click(e.getByRole("button",{name:"Toggle"})),await b(()=>c(e.getByText("Collapsible content here.")).toBeVisible()),await u.click(e.getByRole("button",{name:"Toggle"})),await b(()=>c(e.queryByText("Collapsible content here.")).not.toBeInTheDocument())}};window.__dsStories={collapsible:y};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"collapsible","name":"Default"},{"file":"collapsible","name":"DefaultOpen"},{"file":"collapsible","name":"Disabled"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

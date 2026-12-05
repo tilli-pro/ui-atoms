@@ -1,0 +1,18 @@
+# Chat
+
+`Chat` is the `@tilli.dev/ui-atoms/chat` entry: 28 styled parts built on `motion`.
+
+## What you supply
+
+- The parts, composed as in the example below: `ChatBubble`, `ChatBubbleReactions`, `ChatCollapsibleMessage`, `ChatConversation`, `ChatDatePill`, `ChatDeliveryIndicator`, `ChatEmptyState`, `ChatJumpToLatestButton`, `ChatLoadingState`, `ChatMemberList`, `ChatMemberSection`, `ChatMessage`, `ChatMessageActionToolbar`, `ChatMessageAvatar`, `ChatMessageBubble`, `ChatMessageContent`, `ChatMessageFooter`, `ChatMessageHeader`, `ChatMessageInfo`, `ChatMessageLayout`, `ChatMessageText`, `ChatReactionChip`, `ChatReactionPicker`, `ChatReplyPreview`, `ChatReplyReference`, `ChatStatusBar`, `ChatTypingIndicator`, `ChatUnreadDivider`. Each is on `window.UiAtoms` under the same name; in an app, import them from `@tilli.dev/ui-atoms/chat`.
+- Every part also comes unstyled (`<Part>Primitive`, behaviour and `data-slot` only) and as its class set (`<part>Variants`), where the package exports one.
+- In an app, the optional peer `motion`; the bundle already includes it.
+## Example
+
+The `Default` story ([Storybook](https://tilli-pro.github.io/ui-atoms/storybook/?path=/story/components-chat--default)):
+
+```tsx
+<Conversation />
+```
+
+The full reference (every story, class set and static markup) is design-system/components/chat.md in the repository.

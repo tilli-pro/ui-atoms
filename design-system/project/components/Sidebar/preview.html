@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=492 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Sidebar — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var f=Object.create;var o=Object.defineProperty;var g=Object.getOwnPropertyDescriptor;var M=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,c=Object.prototype.hasOwnProperty;var m=(t,i)=>()=>{try{return i||t((i={exports:{}}).exports,i),i.exports}catch(a){throw i=0,a}},v=(t,i)=>{for(var a in i)o(t,a,{get:i[a],enumerable:!0})},x=(t,i,a,l)=>{if(i&&typeof i=="object"||typeof i=="function")for(let n of M(i))!c.call(t,n)&&n!==a&&o(t,n,{get:()=>i[n],enumerable:!(l=g(i,n))||l.enumerable});return t};var b=(t,i,a)=>(a=t!=null?f(h(t)):{},x(i||!t||!t.__esModule?o(a,"default",{value:t,enumerable:!0}):a,t));var u=m((j,p)=>{p.exports=window.UiAtoms});var S=m(d=>{var y=window.React;d.Fragment=y.Fragment;d.jsx=d.jsxs=d.jsxDEV=function(t,i,a){return y.createElement(t,a===void 0?i:Object.assign({},i,{key:a}))}});var s={};v(s,{Default:()=>C,WithActiveItem:()=>w,default:()=>B});var r=b(u(),1),e=b(S(),1),G={title:"Components/Sidebar",component:r.Sidebar,parameters:{layout:"fullscreen"},tags:["autodocs"]},B=G,C={render:()=>(0,e.jsx)(r.SidebarProvider,{children:(0,e.jsxs)("div",{style:{display:"flex",minHeight:"400px"},children:[(0,e.jsxs)(r.Sidebar,{children:[(0,e.jsx)(r.SidebarHeader,{children:(0,e.jsx)("h3",{style:{padding:"0.5rem"},children:"App Name"})}),(0,e.jsx)(r.SidebarContent,{children:(0,e.jsxs)(r.SidebarGroup,{children:[(0,e.jsx)(r.SidebarGroupLabel,{children:"Navigation"}),(0,e.jsx)(r.SidebarGroupContent,{children:(0,e.jsxs)(r.SidebarMenu,{children:[(0,e.jsx)(r.SidebarMenuItem,{children:(0,e.jsx)(r.SidebarMenuButton,{children:"Dashboard"})}),(0,e.jsx)(r.SidebarMenuItem,{children:(0,e.jsx)(r.SidebarMenuButton,{children:"Settings"})}),(0,e.jsx)(r.SidebarMenuItem,{children:(0,e.jsx)(r.SidebarMenuButton,{children:"Users"})})]})})]})}),(0,e.jsx)(r.SidebarFooter,{children:(0,e.jsx)("p",{style:{padding:"0.5rem",fontSize:"0.75rem"},children:"v1.0.0"})})]}),(0,e.jsx)("main",{style:{flex:1,padding:"1rem"},children:"Main content area"})]})})},I=[{label:"Dashboard",href:"#"},{label:"Billing",href:"#"},{label:"Usage",href:"#"},{label:"Alerts",href:"#"},{label:"Settings",href:"#"}],w={render:()=>(0,e.jsx)(r.SidebarProvider,{children:(0,e.jsxs)("div",{style:{display:"flex",minHeight:"400px"},children:[(0,e.jsxs)(r.Sidebar,{children:[(0,e.jsx)(r.SidebarHeader,{children:(0,e.jsx)("h3",{style:{padding:"0.5rem"},children:"tilliX"})}),(0,e.jsx)(r.SidebarContent,{children:(0,e.jsxs)(r.SidebarGroup,{children:[(0,e.jsx)(r.SidebarGroupLabel,{children:"Main"}),(0,e.jsx)(r.SidebarGroupContent,{children:(0,e.jsx)(r.SidebarMenu,{children:I.map(({label:t})=>(0,e.jsx)(r.SidebarMenuItem,{children:(0,e.jsx)(r.SidebarMenuButton,{isActive:t==="Billing",children:t})},t))})})]})}),(0,e.jsx)(r.SidebarFooter,{children:(0,e.jsx)("p",{style:{padding:"0.5rem",fontSize:"0.75rem"},children:"v1.0.0"})})]}),(0,e.jsxs)("main",{style:{flex:1,padding:"1rem"},children:[(0,e.jsx)("h2",{style:{margin:0,fontSize:"1.25rem"},children:"Billing"}),(0,e.jsx)("p",{style:{color:"var(--muted-foreground)",fontSize:"0.875rem"},children:"Manage your billing and payment methods."})]})]})})};window.__dsStories={sidebar:s};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"sidebar","name":"Default"},{"file":"sidebar","name":"WithActiveItem"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

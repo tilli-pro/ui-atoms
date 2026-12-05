@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=260 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Meter — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var g=Object.create;var n=Object.defineProperty;var u=Object.getOwnPropertyDescriptor;var x=Object.getOwnPropertyNames;var f=Object.getPrototypeOf,w=Object.prototype.hasOwnProperty;var c=(a,t)=>()=>{try{return t||a((t={exports:{}}).exports,t),t.exports}catch(o){throw t=0,o}},S=(a,t)=>{for(var o in t)n(a,o,{get:t[o],enumerable:!0})},b=(a,t,o,M)=>{if(t&&typeof t=="object"||typeof t=="function")for(let s of x(t))!w.call(a,s)&&s!==o&&n(a,s,{get:()=>t[s],enumerable:!(M=u(t,s))||M.enumerable});return a};var d=(a,t,o)=>(o=a!=null?g(f(a)):{},b(t||!a||!a.__esModule?n(o,"default",{value:a,enumerable:!0}):o,a));var y=c((O,m)=>{m.exports=window.UiAtoms});var l=c(i=>{var v=window.React;i.Fragment=v.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(a,t,o){return v.createElement(a,o===void 0?t:Object.assign({},t,{key:o}))}});var p={};S(p,{Default:()=>L,HighUsage:()=>h,LowUsage:()=>T,default:()=>j});var e=d(y(),1),r=d(l(),1),k={title:"Components/Meter",component:e.Meter,parameters:{layout:"centered"},tags:["autodocs"],argTypes:{value:{control:{type:"range",min:0,max:100,step:1}}}},j=k,L={render:a=>(0,r.jsx)("div",{style:{width:"300px"},children:(0,r.jsxs)(e.Meter,{...a,children:[(0,r.jsx)(e.MeterLabel,{children:"Storage"}),(0,r.jsx)(e.MeterValue,{}),(0,r.jsx)(e.MeterTrack,{children:(0,r.jsx)(e.MeterIndicator,{})})]})}),args:{value:60}},T={render:()=>(0,r.jsx)("div",{style:{width:"300px"},children:(0,r.jsxs)(e.Meter,{value:15,children:[(0,r.jsx)(e.MeterLabel,{children:"Memory"}),(0,r.jsx)(e.MeterValue,{}),(0,r.jsx)(e.MeterTrack,{children:(0,r.jsx)(e.MeterIndicator,{})})]})}),args:{value:15}},h={render:()=>(0,r.jsx)("div",{style:{width:"300px"},children:(0,r.jsxs)(e.Meter,{value:92,children:[(0,r.jsx)(e.MeterLabel,{children:"Disk Space"}),(0,r.jsx)(e.MeterValue,{}),(0,r.jsx)(e.MeterTrack,{children:(0,r.jsx)(e.MeterIndicator,{})})]})}),args:{value:92}};window.__dsStories={meter:p};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"meter","name":"Default"},{"file":"meter","name":"LowUsage"},{"file":"meter","name":"HighUsage"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

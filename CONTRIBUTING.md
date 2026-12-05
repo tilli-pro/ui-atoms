@@ -142,6 +142,17 @@ either the point of the pull request or a change the file's header comment or a
 `LIVE_IDS` entry accounts for. A Biome upgrade can move the text digests; regenerate in
 that commit.
 
+## The design system (`scripts/design-system/`, `design-system/`)
+
+`design-system/` is generated, never edited by hand: tokens from the theme stylesheets,
+one reference page per component from its source and emitted types, examples and static
+markup from the Storybook stories, the standalone stylesheets, and `design-system/project/`
+(the claude.ai Design System artifact, with the IIFE bundle). After changing a component,
+a story, a theme or the docs, run `pnpm build` then `pnpm design-system`, and commit the
+result with the change. CI runs `pnpm design-system --check`, which fails when the committed
+copy is stale. Pages serves it at `/design-system/`; `llms.txt` is the entry point for
+agents. To publish the artifact, upload `design-system/project/` as it is.
+
 ## Setup
 
 Prerequisites: Node 24.22.2 and pnpm 10.19.0 (`packageManager`). The Node version is pinned in

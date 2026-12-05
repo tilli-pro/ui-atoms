@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=476 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Table — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var C=Object.create;var b=Object.defineProperty;var w=Object.getOwnPropertyDescriptor;var f=Object.getOwnPropertyNames;var h=Object.getPrototypeOf,H=Object.prototype.hasOwnProperty;var c=(t,l)=>()=>{try{return l||t((l={exports:{}}).exports,l),l.exports}catch(o){throw l=0,o}},x=(t,l)=>{for(var o in l)b(t,o,{get:l[o],enumerable:!0})},g=(t,l,o,s)=>{if(l&&typeof l=="object"||typeof l=="function")for(let d of f(l))!H.call(t,d)&&d!==o&&b(t,d,{get:()=>l[d],enumerable:!(s=w(l,d))||s.enumerable});return t};var r=(t,l,o)=>(o=t!=null?C(h(t)):{},g(l||!t||!t.__esModule?b(o,"default",{value:t,enumerable:!0}):o,t));var u=c((E,m)=>{m.exports=window.UiAtoms});var i=c(n=>{var y=window.React;n.Fragment=y.Fragment;n.jsx=n.jsxs=n.jsxDEV=function(t,l,o){return y.createElement(t,o===void 0?l:Object.assign({},l,{key:o}))}});var T={};x(T,{Default:()=>A,EmptyTable:()=>k,LargeDataset:()=>v,WithSelection:()=>B,default:()=>I});var e=r(u(),1),a=r(i(),1),p=[{id:"INV001",status:"Paid",method:"Credit Card",amount:"$250.00"},{id:"INV002",status:"Pending",method:"PayPal",amount:"$150.00"},{id:"INV003",status:"Unpaid",method:"Bank Transfer",amount:"$350.00"}],S={title:"Components/Table",component:e.Table,parameters:{layout:"centered"},tags:["autodocs"]},I=S;function R(){return(0,a.jsxs)(e.Table,{style:{width:"500px"},children:[(0,a.jsx)(e.TableCaption,{children:"Recent invoices"}),(0,a.jsx)(e.TableHeader,{children:(0,a.jsxs)(e.TableRow,{children:[(0,a.jsx)(e.TableHead,{children:"Invoice"}),(0,a.jsx)(e.TableHead,{children:"Status"}),(0,a.jsx)(e.TableHead,{children:"Method"}),(0,a.jsx)(e.TableHead,{children:"Amount"})]})}),(0,a.jsx)(e.TableBody,{children:p.map(t=>(0,a.jsxs)(e.TableRow,{children:[(0,a.jsx)(e.TableCell,{children:t.id}),(0,a.jsx)(e.TableCell,{children:t.status}),(0,a.jsx)(e.TableCell,{children:t.method}),(0,a.jsx)(e.TableCell,{children:t.amount})]},t.id))})]})}var A={render:()=>(0,a.jsx)(R,{})},k={render:()=>(0,a.jsxs)(e.Table,{style:{width:"500px"},children:[(0,a.jsx)(e.TableCaption,{children:"Recent invoices"}),(0,a.jsx)(e.TableHeader,{children:(0,a.jsxs)(e.TableRow,{children:[(0,a.jsx)(e.TableHead,{children:"Invoice"}),(0,a.jsx)(e.TableHead,{children:"Status"}),(0,a.jsx)(e.TableHead,{children:"Method"}),(0,a.jsx)(e.TableHead,{children:"Amount"})]})}),(0,a.jsx)(e.TableBody,{children:(0,a.jsx)(e.TableRow,{children:(0,a.jsx)(e.TableCell,{colSpan:4,style:{textAlign:"center",padding:"2rem",color:"var(--muted-foreground)"},children:"No invoices found."})})})]})},P=Array.from({length:20},(t,l)=>({id:`INV${String(l+1).padStart(3,"0")}`,status:["Paid","Pending","Unpaid"][l%3],method:["Credit Card","PayPal","Bank Transfer","ACH"][l%4],amount:`$${((l+1)*47.5).toFixed(2)}`})),v={render:()=>(0,a.jsx)("div",{"aria-label":"Invoices",role:"region",style:{maxHeight:"300px",overflowY:"auto",width:"550px"},tabIndex:0,children:(0,a.jsxs)(e.Table,{children:[(0,a.jsx)(e.TableCaption,{children:"All invoices"}),(0,a.jsx)(e.TableHeader,{children:(0,a.jsxs)(e.TableRow,{children:[(0,a.jsx)(e.TableHead,{children:"Invoice"}),(0,a.jsx)(e.TableHead,{children:"Status"}),(0,a.jsx)(e.TableHead,{children:"Method"}),(0,a.jsx)(e.TableHead,{children:"Amount"})]})}),(0,a.jsx)(e.TableBody,{children:P.map(t=>(0,a.jsxs)(e.TableRow,{children:[(0,a.jsx)(e.TableCell,{children:t.id}),(0,a.jsx)(e.TableCell,{children:t.status}),(0,a.jsx)(e.TableCell,{children:t.method}),(0,a.jsx)(e.TableCell,{children:t.amount})]},t.id))})]})})},B={render:()=>(0,a.jsxs)(e.Table,{style:{width:"500px"},children:[(0,a.jsx)(e.TableCaption,{children:"Select a row to view details"}),(0,a.jsx)(e.TableHeader,{children:(0,a.jsxs)(e.TableRow,{children:[(0,a.jsx)(e.TableHead,{children:"Invoice"}),(0,a.jsx)(e.TableHead,{children:"Status"}),(0,a.jsx)(e.TableHead,{children:"Method"}),(0,a.jsx)(e.TableHead,{children:"Amount"})]})}),(0,a.jsx)(e.TableBody,{children:p.map((t,l)=>(0,a.jsxs)(e.TableRow,{style:l===1?{background:"var(--accent)",fontWeight:600}:void 0,children:[(0,a.jsx)(e.TableCell,{children:t.id}),(0,a.jsx)(e.TableCell,{children:t.status}),(0,a.jsx)(e.TableCell,{children:t.method}),(0,a.jsx)(e.TableCell,{children:t.amount})]},t.id))})]})};window.__dsStories={table:T};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"table","name":"Default"},{"file":"table","name":"EmptyTable"},{"file":"table","name":"LargeDataset"},{"file":"table","name":"WithSelection"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

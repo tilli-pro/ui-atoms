@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Dialog — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var C=Object.create;var p=Object.defineProperty;var T=Object.getOwnPropertyDescriptor;var F=Object.getOwnPropertyNames;var k=Object.getPrototypeOf,B=Object.prototype.hasOwnProperty;var m=(i,r)=>()=>{try{return r||i((r={exports:{}}).exports,r),r.exports}catch(t){throw r=0,t}},P=(i,r)=>{for(var t in r)p(i,t,{get:r[t],enumerable:!0})},R=(i,r,t,l)=>{if(r&&typeof r=="object"||typeof r=="function")for(let n of F(r))!B.call(i,n)&&n!==t&&p(i,n,{get:()=>r[n],enumerable:!(l=T(r,n))||l.enumerable});return i};var g=(i,r,t)=>(t=i!=null?C(k(i)):{},R(r||!i||!i.__esModule?p(t,"default",{value:i,enumerable:!0}):t,i));var v=m((V,b)=>{b.exports=window.UiAtoms});var h=m((J,x)=>{x.exports=window.UiAtoms});var y=m(d=>{var S=window.React;d.Fragment=S.Fragment;d.jsx=d.jsxs=d.jsxDEV=function(i,r,t){return S.createElement(i,t===void 0?r:Object.assign({},r,{key:t}))}});var f={};P(f,{Default:()=>j,Interactive:()=>H,ScrollableContent:()=>A,WithForm:()=>O,default:()=>E});var a=g(v(),1),o=g(h(),1);var u=function(){throw new Error("play functions do not run here")},c={},w=function(){return{}},D=function(){},s={};var e=g(y(),1),z={title:"Components/Dialog",component:o.Dialog,parameters:{layout:"centered"},tags:["autodocs"]},E=z,j={render:()=>(0,e.jsxs)(o.Dialog,{children:[(0,e.jsx)(o.DialogTrigger,{render:(0,e.jsx)(a.Button,{}),children:"Open Dialog"}),(0,e.jsxs)(o.DialogPortal,{children:[(0,e.jsx)(o.DialogBackdrop,{}),(0,e.jsxs)(o.DialogPopup,{children:[(0,e.jsxs)(o.DialogHeader,{children:[(0,e.jsx)(o.DialogTitle,{children:"Dialog Title"}),(0,e.jsx)(o.DialogDescription,{children:"This is a dialog description."})]}),(0,e.jsx)("p",{style:{padding:"1rem 0"},children:"Dialog content goes here."}),(0,e.jsx)(o.DialogClose,{render:(0,e.jsx)(a.Button,{variant:"outline"}),children:"Close"})]})]})]})},O={render:()=>(0,e.jsxs)(o.Dialog,{children:[(0,e.jsx)(o.DialogTrigger,{render:(0,e.jsx)(a.Button,{}),children:"Edit Profile"}),(0,e.jsxs)(o.DialogPortal,{children:[(0,e.jsx)(o.DialogBackdrop,{}),(0,e.jsxs)(o.DialogPopup,{children:[(0,e.jsxs)(o.DialogHeader,{children:[(0,e.jsx)(o.DialogTitle,{children:"Edit Profile"}),(0,e.jsx)(o.DialogDescription,{children:"Update your profile information below."})]}),(0,e.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"0.75rem",padding:"1rem 0"},children:[(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:"dialog-name",style:{display:"block",fontSize:"0.875rem",marginBottom:"0.25rem"},children:"Full Name"}),(0,e.jsx)("input",{defaultValue:"Jane Doe",id:"dialog-name",style:{width:"100%",padding:"0.5rem",border:"1px solid var(--border)",borderRadius:"0.375rem",fontSize:"0.875rem",boxSizing:"border-box"}})]}),(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:"dialog-email",style:{display:"block",fontSize:"0.875rem",marginBottom:"0.25rem"},children:"Email"}),(0,e.jsx)("input",{defaultValue:"jane@example.com",id:"dialog-email",style:{width:"100%",padding:"0.5rem",border:"1px solid var(--border)",borderRadius:"0.375rem",fontSize:"0.875rem",boxSizing:"border-box"},type:"email"})]}),(0,e.jsxs)("div",{children:[(0,e.jsx)("label",{htmlFor:"dialog-phone",style:{display:"block",fontSize:"0.875rem",marginBottom:"0.25rem"},children:"Phone"}),(0,e.jsx)("input",{defaultValue:"+1 (555) 000-1234",id:"dialog-phone",style:{width:"100%",padding:"0.5rem",border:"1px solid var(--border)",borderRadius:"0.375rem",fontSize:"0.875rem",boxSizing:"border-box"},type:"tel"})]})]}),(0,e.jsxs)("div",{style:{display:"flex",gap:"0.5rem",justifyContent:"flex-end"},children:[(0,e.jsx)(o.DialogClose,{render:(0,e.jsx)(a.Button,{variant:"outline"}),children:"Cancel"}),(0,e.jsx)(o.DialogClose,{render:(0,e.jsx)(a.Button,{}),children:"Save Changes"})]})]})]})]})},A={render:()=>(0,e.jsxs)(o.Dialog,{children:[(0,e.jsx)(o.DialogTrigger,{render:(0,e.jsx)(a.Button,{variant:"outline"}),children:"View Full Report"}),(0,e.jsxs)(o.DialogPortal,{children:[(0,e.jsx)(o.DialogBackdrop,{}),(0,e.jsxs)(o.DialogPopup,{children:[(0,e.jsxs)(o.DialogHeader,{children:[(0,e.jsx)(o.DialogTitle,{children:"Annual Usage Report"}),(0,e.jsx)(o.DialogDescription,{children:"Detailed breakdown of your energy consumption for 2025."})]}),(0,e.jsx)("div",{style:{maxHeight:"300px",overflowY:"auto",padding:"1rem 0",display:"flex",flexDirection:"column",gap:"0.75rem",fontSize:"0.875rem"},children:Array.from({length:12},(i,r)=>{let t=["January","February","March","April","May","June","July","August","September","October","November","December"],l=Math.floor(400+Math.random()*300);return(0,e.jsxs)("div",{style:{display:"flex",justifyContent:"space-between",padding:"0.5rem",borderBottom:"1px solid var(--border)"},children:[(0,e.jsx)("span",{children:t[r]}),(0,e.jsxs)("span",{children:[l," kWh"]}),(0,e.jsxs)("span",{children:["$",(l*.12).toFixed(2)]})]},t[r])})}),(0,e.jsx)(o.DialogClose,{render:(0,e.jsx)(a.Button,{variant:"outline"}),style:{marginTop:"1rem"},children:"Close"})]})]})]})},H={render:()=>(0,e.jsxs)(o.Dialog,{children:[(0,e.jsx)(o.DialogTrigger,{render:(0,e.jsx)(a.Button,{variant:"outline"}),children:"Open"}),(0,e.jsxs)(o.DialogPopup,{children:[(0,e.jsxs)(o.DialogHeader,{children:[(0,e.jsx)(o.DialogTitle,{children:"Title"}),(0,e.jsx)(o.DialogDescription,{children:"Desc"})]}),(0,e.jsx)(o.DialogFooter,{children:(0,e.jsx)(o.DialogClose,{render:(0,e.jsx)(a.Button,{variant:"ghost"}),children:"Cancel"})})]})]}),play:async({canvasElement:i})=>{let r=w(i);await c.click(r.getByRole("button",{name:"Open"}));let t=await s.findByRole("dialog");await D(()=>u(t).toBeVisible()),await c.click(s.getByRole("button",{name:"Cancel"})),await D(()=>u(s.queryByRole("dialog")).not.toBeInTheDocument())}};window.__dsStories={dialog:f};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"dialog","name":"Default"},{"file":"dialog","name":"WithForm"},{"file":"dialog","name":"ScrollableContent"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.click();
+  }, 150);
+})();
+</script>
+</body>
+</html>

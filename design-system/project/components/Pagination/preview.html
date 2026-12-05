@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=122 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Pagination — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var u=Object.create;var g=Object.defineProperty;var l=Object.getOwnPropertyDescriptor;var I=Object.getOwnPropertyNames;var w=Object.getPrototypeOf,x=Object.prototype.hasOwnProperty;var p=(i,n)=>()=>{try{return n||i((n={exports:{}}).exports,n),n.exports}catch(o){throw n=0,o}},h=(i,n)=>{for(var o in n)g(i,o,{get:n[o],enumerable:!0})},j=(i,n,o,f)=>{if(n&&typeof n=="object"||typeof n=="function")for(let e of I(n))!x.call(i,e)&&e!==o&&g(i,e,{get:()=>n[e],enumerable:!(f=l(n,e))||f.enumerable});return i};var s=(i,n,o)=>(o=i!=null?u(w(i)):{},j(n||!i||!i.__esModule?g(o,"default",{value:i,enumerable:!0}):o,i));var d=p((L,c)=>{c.exports=window.UiAtoms});var m=p(r=>{var y=window.React;r.Fragment=y.Fragment;r.jsx=r.jsxs=r.jsxDEV=function(i,n,o){return y.createElement(i,o===void 0?n:Object.assign({},n,{key:o}))}});var P={};h(P,{Default:()=>b,default:()=>S});var t=s(d(),1),a=s(m(),1),k={title:"Components/Pagination",component:t.Pagination,parameters:{layout:"centered"},tags:["autodocs"]},S=k,b={render:()=>(0,a.jsx)(t.Pagination,{children:(0,a.jsxs)(t.PaginationContent,{children:[(0,a.jsx)(t.PaginationItem,{children:(0,a.jsx)(t.PaginationPrevious,{href:"#"})}),(0,a.jsx)(t.PaginationItem,{children:(0,a.jsx)(t.PaginationLink,{href:"#",children:"1"})}),(0,a.jsx)(t.PaginationItem,{children:(0,a.jsx)(t.PaginationLink,{href:"#",isActive:!0,children:"2"})}),(0,a.jsx)(t.PaginationItem,{children:(0,a.jsx)(t.PaginationLink,{href:"#",children:"3"})}),(0,a.jsx)(t.PaginationItem,{children:(0,a.jsx)(t.PaginationEllipsis,{})}),(0,a.jsx)(t.PaginationItem,{children:(0,a.jsx)(t.PaginationNext,{href:"#"})})]})})};window.__dsStories={pagination:P};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"pagination","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=532 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Resizable — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var u=Object.create;var o=Object.defineProperty;var y=Object.getOwnPropertyDescriptor;var P=Object.getOwnPropertyNames;var m=Object.getPrototypeOf,R=Object.prototype.hasOwnProperty;var z=(a,t)=>()=>{try{return t||a((t={exports:{}}).exports,t),t.exports}catch(n){throw t=0,n}},c=(a,t)=>{for(var n in t)o(a,n,{get:t[n],enumerable:!0})},x=(a,t,n,h)=>{if(t&&typeof t=="object"||typeof t=="function")for(let l of P(t))!R.call(a,l)&&l!==n&&o(a,l,{get:()=>t[l],enumerable:!(h=y(t,l))||h.enumerable});return a};var r=(a,t,n)=>(n=a!=null?u(m(a)):{},x(t||!a||!a.__esModule?o(n,"default",{value:a,enumerable:!0}):n,a));var g=z((D,v)=>{v.exports=window.UiAtoms});var s=z(d=>{var b=window.React;d.Fragment=b.Fragment;d.jsx=d.jsxs=d.jsxDEV=function(a,t,n){return b.createElement(a,n===void 0?t:Object.assign({},t,{key:n}))}});var p={};c(p,{Default:()=>w,DisabledHandle:()=>O,ThreePanels:()=>H,Vertical:()=>G,WithoutGrip:()=>j,default:()=>S});var i=r(g(),1),e=r(s(),1),f={title:"Components/Resizable",component:i.ResizablePanelGroup,parameters:{layout:"centered"},tags:["autodocs"]},S=f,w={render:()=>(0,e.jsx)("div",{style:{width:"500px",height:"200px"},children:(0,e.jsxs)(i.ResizablePanelGroup,{orientation:"horizontal",children:[(0,e.jsx)(i.ResizablePanel,{defaultSize:"50%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Panel One"})}),(0,e.jsx)(i.ResizableHandle,{withHandle:!0}),(0,e.jsx)(i.ResizablePanel,{defaultSize:"50%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Panel Two"})})]})}),args:{orientation:"horizontal"}},G={render:()=>(0,e.jsx)("div",{style:{width:"500px",height:"300px"},children:(0,e.jsxs)(i.ResizablePanelGroup,{orientation:"vertical",children:[(0,e.jsx)(i.ResizablePanel,{defaultSize:"40%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Top Panel"})}),(0,e.jsx)(i.ResizableHandle,{withHandle:!0}),(0,e.jsx)(i.ResizablePanel,{defaultSize:"60%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Bottom Panel"})})]})}),args:{orientation:"vertical"}},H={render:()=>(0,e.jsx)("div",{style:{width:"600px",height:"200px"},children:(0,e.jsxs)(i.ResizablePanelGroup,{orientation:"horizontal",children:[(0,e.jsx)(i.ResizablePanel,{defaultSize:"25%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Sidebar"})}),(0,e.jsx)(i.ResizableHandle,{withHandle:!0}),(0,e.jsx)(i.ResizablePanel,{defaultSize:"50%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Main Content"})}),(0,e.jsx)(i.ResizableHandle,{withHandle:!0}),(0,e.jsx)(i.ResizablePanel,{defaultSize:"25%",children:(0,e.jsx)("div",{style:{padding:"1rem",height:"100%"},children:"Panel"})})]})}),args:{orientation:"horizontal"}},j={args:{orientation:"horizontal"},render:()=>(0,e.jsx)("div",{style:{width:"500px",height:"200px",border:"1px solid #ccc"},children:(0,e.jsxs)(i.ResizablePanelGroup,{orientation:"horizontal",children:[(0,e.jsx)(i.ResizablePanel,{defaultSize:"50%",children:(0,e.jsx)("div",{style:{padding:"1rem"},children:"Panel A"})}),(0,e.jsx)(i.ResizableHandle,{}),(0,e.jsx)(i.ResizablePanel,{defaultSize:"50%",children:(0,e.jsx)("div",{style:{padding:"1rem"},children:"Panel B"})})]})})},O={args:{orientation:"horizontal"},render:()=>(0,e.jsx)("div",{style:{width:"500px",height:"200px",border:"1px solid #ccc"},children:(0,e.jsxs)(i.ResizablePanelGroup,{orientation:"horizontal",children:[(0,e.jsx)(i.ResizablePanel,{defaultSize:"30%",children:(0,e.jsx)("div",{style:{padding:"1rem"},children:"Fixed"})}),(0,e.jsx)(i.ResizableHandle,{disabled:!0,withHandle:!0}),(0,e.jsx)(i.ResizablePanel,{defaultSize:"70%",children:(0,e.jsx)("div",{style:{padding:"1rem"},children:"Content"})})]})})};window.__dsStories={resizable:p};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"resizable","name":"Default"},{"file":"resizable","name":"Vertical"},{"file":"resizable","name":"ThreePanels"},{"file":"resizable","name":"WithoutGrip"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

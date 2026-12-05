@@ -1,0 +1,50 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>tilli ui-atoms</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--background); color: var(--foreground); font-family: var(--font-body); overflow: hidden; }
+  .cover { position: relative; height: 288px; overflow: hidden; }
+  .art { position: absolute; top: 0; left: 480px; width: 480px; height: 288px; overflow: hidden; }
+  .art svg { display: block; width: 480px; height: 288px; }
+  .brand { fill: var(--brand); }
+  .illus { fill: var(--brand-illustration); }
+  .ink { fill: var(--primary); }
+  .deep { fill: var(--chart-3); }
+  .cut { fill: var(--background); }
+  .words { position: absolute; left: 32px; bottom: 32px; max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-header, var(--font-body)); font-size: 88px; line-height: 0.95; font-weight: 600; letter-spacing: -0.02em; }
+  /* The wordmark's own tracking (assets/tilli-wordmark.svg); the rest of the title keeps the heading's. */
+  .wordmark { letter-spacing: 0.025em; }
+  .tag { margin: 8px 0 0 2px; font-size: 14px; line-height: 20px; color: var(--muted-foreground); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      brand 160x256 bled off the top (the action blue, largest) · brand-illustration 120x176 (the mark's cyan) · primary 168x120 bleeding off the right (the neutral ink) · chart-3 72x72 (tilli's deep blue)
+  arrangement one tall brand slab with satellites, bottoms on one line 32px (space-8) above the edge, 16px (space-4) gutters
+  pattern     quarter-circles, from the mark: its two blades end in round bases; each cut is a radius-xl (14px) multiple, background-coloured, never more than one per block
+  scales      sides in 8px (space-2) multiples; gutters space-4; corners radius-lg 10px; cuts 56px = 4 x radius-xl
+-->
+<rect class="brand" x="16" y="-24" width="160" height="280" rx="10"/>
+<rect class="illus" x="192" y="80" width="120" height="176" rx="10"/>
+<rect class="ink" x="328" y="136" width="168" height="120" rx="10"/>
+<rect class="deep" x="328" y="48" width="72" height="72" rx="10"/>
+<path class="cut" d="M176 256 L176 200 A56 56 0 0 1 120 256 Z"/>
+<path class="cut" d="M312 80 L256 80 A56 56 0 0 0 312 136 Z"/>
+<path class="cut" d="M328 256 L384 256 A56 56 0 0 1 328 200 Z"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name"><span class="wordmark">tilli</span><br>ui-atoms</h1>
+<p class="tag">React 19 + Tailwind CSS v4 components on Base UI.</p>
+</div>
+</div>
+</body>
+</html>

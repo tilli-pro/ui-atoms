@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PreviewCard — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var P=Object.create;var n=Object.defineProperty;var g=Object.getOwnPropertyDescriptor;var C=Object.getOwnPropertyNames;var l=Object.getPrototypeOf,u=Object.prototype.hasOwnProperty;var v=(r,e)=>()=>{try{return e||r((e={exports:{}}).exports,e),e.exports}catch(t){throw e=0,t}},S=(r,e)=>{for(var t in e)n(r,t,{get:e[t],enumerable:!0})},j=(r,e,t,m)=>{if(e&&typeof e=="object"||typeof e=="function")for(let a of C(e))!u.call(r,a)&&a!==t&&n(r,a,{get:()=>e[a],enumerable:!(m=g(e,a))||m.enumerable});return r};var p=(r,e,t)=>(t=r!=null?P(l(r)):{},j(e||!r||!r.__esModule?n(t,"default",{value:r,enumerable:!0}):t,r));var y=v((h,f)=>{f.exports=window.UiAtoms});var s=v(d=>{var c=window.React;d.Fragment=c.Fragment;d.jsx=d.jsxs=d.jsxDEV=function(r,e,t){return c.createElement(r,t===void 0?e:Object.assign({},e,{key:t}))}});var w={};S(w,{Default:()=>O,default:()=>b});var i=p(y(),1),o=p(s(),1),x={title:"Components/PreviewCard",component:i.PreviewCard,parameters:{layout:"centered"},tags:["autodocs"]},b=x,O={render:()=>(0,o.jsxs)(i.PreviewCard,{children:[(0,o.jsx)(i.PreviewCardTrigger,{children:"Hover me for preview"}),(0,o.jsx)(i.PreviewCardPopup,{children:(0,o.jsxs)("div",{style:{padding:"1rem"},children:[(0,o.jsx)("p",{style:{fontWeight:600},children:"Preview Title"}),(0,o.jsx)("p",{children:"Some preview content here."})]})})]})};window.__dsStories={"preview-card":w};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"preview-card","name":"Default"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.dispatchEvent(new PointerEvent("pointerover", { bubbles: true, pointerType: "mouse" })); t.dispatchEvent(new MouseEvent("mouseover", { bubbles: true })); t.focus();
+  }, 150);
+})();
+</script>
+</body>
+</html>

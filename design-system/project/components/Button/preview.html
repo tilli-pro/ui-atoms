@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=1043 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Button — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var k=Object.create;var y=Object.defineProperty;var I=Object.getOwnPropertyDescriptor;var V=Object.getOwnPropertyNames;var D=Object.getPrototypeOf,W=Object.prototype.hasOwnProperty;var g=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(r){throw e=0,r}},B=(t,e)=>{for(var r in e)y(t,r,{get:e[r],enumerable:!0})},R=(t,e,r,s)=>{if(e&&typeof e=="object"||typeof e=="function")for(let i of V(e))!W.call(t,i)&&i!==r&&y(t,i,{get:()=>e[i],enumerable:!(s=I(e,i))||s.enumerable});return t};var l=(t,e,r)=>(r=t!=null?k(D(t)):{},R(e||!t||!t.__esModule?y(r,"default",{value:t,enumerable:!0}):r,t));var h=g((K,v)=>{v.exports=window.UiAtoms});var d=g(c=>{var S=window.React;c.Fragment=S.Fragment;c.jsx=c.jsxs=c.jsxDEV=function(t,e,r){return S.createElement(t,r===void 0?e:Object.assign({},e,{key:r}))}});var u={};B(u,{AllVariants:()=>A,Brand:()=>T,Default:()=>j,Destructive:()=>F,Disabled:()=>G,DisabledVariants:()=>Z,Ghost:()=>N,IconSizes:()=>C,Link:()=>_,Loading:()=>H,Outline:()=>L,Secondary:()=>P,WithLeftIcon:()=>U,WithRightIcon:()=>q,default:()=>O});var p=l(h(),1);function f(t){var e=function(){return t?t.apply(this,arguments):void 0};return e.mockName=function(){return e},e}var n=l(d(),1);function w({component:t,variantProp:e,variants:r,sizeProp:s,sizes:i,props:x={}}){return i&&s?(0,n.jsxs)("div",{style:{display:"flex",flexDirection:"column",gap:"1.5rem"},children:[(0,n.jsxs)("div",{style:{display:"flex",gap:"1rem",alignItems:"center"},children:[(0,n.jsx)("div",{style:{width:"140px",fontWeight:600,fontSize:"0.75rem",color:"#666"}}),i.map(o=>(0,n.jsx)("div",{style:{flex:1,textAlign:"center",fontWeight:600,fontSize:"0.75rem",color:"#666"},children:o},o))]}),r.map(o=>(0,n.jsxs)("div",{style:{display:"flex",gap:"1rem",alignItems:"center"},children:[(0,n.jsx)("div",{style:{width:"140px",fontWeight:600,fontSize:"0.75rem",color:"#666"},children:o}),i.map(m=>(0,n.jsx)("div",{style:{flex:1,display:"flex",justifyContent:"center"},children:(0,n.jsx)(t,{...x,[e]:o,[s]:m})},m))]},o))]}):(0,n.jsx)("div",{style:{display:"flex",flexWrap:"wrap",gap:"1rem",alignItems:"center"},children:r.map(o=>(0,n.jsxs)("div",{style:{display:"flex",flexDirection:"column",alignItems:"center",gap:"0.5rem"},children:[(0,n.jsx)(t,{...x,[e]:o}),(0,n.jsx)("span",{style:{fontSize:"0.75rem",color:"#666"},children:o})]},o))})}var a=l(d(),1),b=["default","brand","outline","secondary","destructive","destructive-outline","ghost","link"],z=["xs","sm","default","lg","xl"],E=["icon-xs","icon-sm","icon","icon-lg","icon-xl"],M={title:"Components/Button",component:p.Button,parameters:{layout:"centered"},tags:["autodocs"],args:{onClick:f()},argTypes:{variant:{control:"select",options:["default","outline","secondary","destructive","destructive-outline","ghost","link"]},size:{control:"select",options:["xs","sm","default","lg","xl"]},disabled:{control:"boolean"},children:{control:"text"}}},O=M,j={args:{children:"Button",variant:"default",size:"default",disabled:!1}},A={render:()=>(0,a.jsx)(w,{component:p.Button,props:{children:"Button",onClick:f()},sizeProp:"size",sizes:z,variantProp:"variant",variants:b})},C={render:()=>(0,a.jsx)("div",{style:{display:"flex",gap:"1rem",alignItems:"center"},children:E.map(t=>(0,a.jsxs)("div",{style:{display:"flex",flexDirection:"column",alignItems:"center",gap:"0.5rem"},children:[(0,a.jsx)(p.Button,{size:t,children:"✕"}),(0,a.jsx)("span",{style:{fontSize:"0.75rem",color:"#666"},children:t})]},t))})},L={args:{variant:"outline",children:"Outline"}},P={args:{variant:"secondary",children:"Secondary"}},T={parameters:{docs:{description:{story:"The one brand-coloured action in a view. It fills with `--brand`, not `--primary`, so every other control stays neutral."}}},args:{variant:"brand",children:"Pay now"}},F={args:{variant:"destructive",children:"Destructive"}},N={args:{variant:"ghost",children:"Ghost"}},_={args:{variant:"link",children:"Link"}},G={args:{children:"Disabled",disabled:!0}},Z={render:()=>(0,a.jsx)("div",{style:{display:"flex",gap:"0.5rem",flexWrap:"wrap"},children:b.map(t=>(0,a.jsx)(p.Button,{disabled:!0,variant:t,children:t},t))})},U={args:{children:"★ With Icon",variant:"default"}},q={args:{children:"With Icon →",variant:"default"}},H={args:{children:"Loading…",loading:!0,variant:"default"}};window.__dsStories={button:u};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"button","name":"Default"},{"file":"button","name":"AllVariants"},{"file":"button","name":"IconSizes"},{"file":"button","name":"Outline"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" height=480 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Menu — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var k=Object.create;var s=Object.defineProperty;var S=Object.getOwnPropertyDescriptor;var C=Object.getOwnPropertyNames;var G=Object.getPrototypeOf,D=Object.prototype.hasOwnProperty;var M=(r,n)=>()=>{try{return n||r((n={exports:{}}).exports,n),n.exports}catch(o){throw n=0,o}},R=(r,n)=>{for(var o in n)s(r,o,{get:n[o],enumerable:!0})},A=(r,n,o,b)=>{if(n&&typeof n=="object"||typeof n=="function")for(let a of C(n))!D.call(r,a)&&a!==o&&s(r,a,{get:()=>n[a],enumerable:!(b=S(n,a))||b.enumerable});return r};var c=(r,n,o)=>(o=r!=null?k(G(r)):{},A(n||!r||!r.__esModule?s(o,"default",{value:r,enumerable:!0}):o,r));var v=M((V,f)=>{f.exports=window.UiAtoms});var x=M((W,w)=>{w.exports=window.UiAtoms});var l=M(i=>{var g=window.React;i.Fragment=g.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(r,n,o){return g.createElement(r,o===void 0?n:Object.assign({},n,{key:o}))}});var h={};R(h,{Default:()=>E,Interactive:()=>F,Nested:()=>j,WithCheckboxItems:()=>B,WithRadioItems:()=>O,WithSwitchItems:()=>L,default:()=>T});var u=c(v(),1),e=c(x(),1);var p=function(){throw new Error("play functions do not run here")},m={},I=function(){return{}},y=function(){},d={};var t=c(l(),1),P={title:"Components/Menu",component:e.Menu,parameters:{layout:"centered"},tags:["autodocs"]},T=P,E={render:()=>(0,t.jsxs)(e.Menu,{children:[(0,t.jsx)(e.MenuTrigger,{render:(0,t.jsx)(u.Button,{variant:"outline"}),children:"Open Menu"}),(0,t.jsxs)(e.MenuPopup,{children:[(0,t.jsxs)(e.MenuGroup,{children:[(0,t.jsx)(e.MenuGroupLabel,{children:"Actions"}),(0,t.jsx)(e.MenuItem,{children:"Edit"}),(0,t.jsx)(e.MenuItem,{children:"Duplicate"})]}),(0,t.jsx)(e.MenuSeparator,{}),(0,t.jsx)(e.MenuItem,{variant:"destructive",children:"Delete"})]})]})},B={render:()=>(0,t.jsxs)(e.Menu,{children:[(0,t.jsx)(e.MenuTrigger,{render:(0,t.jsx)(u.Button,{variant:"outline"}),children:"View Options"}),(0,t.jsx)(e.MenuPopup,{children:(0,t.jsxs)(e.MenuGroup,{children:[(0,t.jsx)(e.MenuGroupLabel,{children:"Columns"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!0,children:"Invoice ID"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!0,children:"Status"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!1,children:"Payment Method"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!0,children:"Amount"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!1,children:"Due Date"})]})})]})},L={parameters:{docs:{description:{story:'`variant="switch"` on a checkbox item swaps the tick for a switch-shaped indicator.'}}},render:()=>(0,t.jsxs)(e.Menu,{children:[(0,t.jsx)(e.MenuTrigger,{render:(0,t.jsx)(u.Button,{variant:"outline"}),children:"Display"}),(0,t.jsx)(e.MenuPopup,{children:(0,t.jsxs)(e.MenuGroup,{children:[(0,t.jsx)(e.MenuGroupLabel,{children:"Table"}),(0,t.jsx)(e.MenuCheckboxItem,{defaultChecked:!0,variant:"switch",children:"Compact rows"}),(0,t.jsx)(e.MenuCheckboxItem,{variant:"switch",children:"Show totals"}),(0,t.jsx)(e.MenuCheckboxItem,{disabled:!0,variant:"switch",children:"Group by status"})]})})]})},O={render:()=>(0,t.jsxs)(e.Menu,{children:[(0,t.jsx)(e.MenuTrigger,{render:(0,t.jsx)(u.Button,{variant:"outline"}),children:"Sort By"}),(0,t.jsx)(e.MenuPopup,{children:(0,t.jsxs)(e.MenuGroup,{children:[(0,t.jsx)(e.MenuGroupLabel,{children:"Sort Order"}),(0,t.jsxs)(e.MenuRadioGroup,{value:"date-desc",children:[(0,t.jsx)(e.MenuRadioItem,{value:"date-desc",children:"Date (newest first)"}),(0,t.jsx)(e.MenuRadioItem,{value:"date-asc",children:"Date (oldest first)"}),(0,t.jsx)(e.MenuRadioItem,{value:"amount-desc",children:"Amount (highest first)"}),(0,t.jsx)(e.MenuRadioItem,{value:"amount-asc",children:"Amount (lowest first)"})]})]})})]})},j={render:()=>(0,t.jsxs)(e.Menu,{children:[(0,t.jsx)(e.MenuTrigger,{render:(0,t.jsx)(u.Button,{variant:"outline"}),children:"Account"}),(0,t.jsxs)(e.MenuPopup,{children:[(0,t.jsxs)(e.MenuGroup,{children:[(0,t.jsx)(e.MenuGroupLabel,{children:"My Account"}),(0,t.jsx)(e.MenuItem,{children:"Profile"}),(0,t.jsx)(e.MenuItem,{children:"Billing"})]}),(0,t.jsxs)(e.MenuSub,{children:[(0,t.jsx)(e.MenuSubTrigger,{children:"Notifications"}),(0,t.jsx)(e.MenuSubPopup,{children:(0,t.jsxs)(e.MenuGroup,{children:[(0,t.jsx)(e.MenuGroupLabel,{children:"Notify me via"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!0,children:"Email"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!1,children:"SMS"}),(0,t.jsx)(e.MenuCheckboxItem,{checked:!0,children:"Push"})]})})]}),(0,t.jsx)(e.MenuSeparator,{}),(0,t.jsx)(e.MenuItem,{variant:"destructive",children:"Sign Out"})]})]})},F={render:()=>(0,t.jsxs)(e.Menu,{children:[(0,t.jsx)(e.MenuTrigger,{render:(0,t.jsx)(u.Button,{variant:"outline"}),children:"Actions"}),(0,t.jsxs)(e.MenuPopup,{children:[(0,t.jsx)(e.MenuItem,{children:"Rename"}),(0,t.jsx)(e.MenuItem,{children:"Delete"})]})]}),play:async({canvasElement:r})=>{await m.click(I(r).getByRole("button",{name:"Actions"})),await y(async()=>p(await d.findByRole("menuitem",{name:"Delete"})).toBeVisible()),await m.keyboard("{ArrowDown}{ArrowDown}"),await p(d.getByRole("menuitem",{name:"Delete"})).toHaveFocus()}};window.__dsStories={menu:h};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"menu","name":"Default"},{"file":"menu","name":"WithCheckboxItems"},{"file":"menu","name":"WithSwitchItems"},{"file":"menu","name":"WithRadioItems"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  setTimeout(function () {
+    var t = root.querySelector('[data-slot$="-trigger"], [data-slot="button"]');
+    if (!t) return;
+    t.click();
+  }, 150);
+})();
+</script>
+</body>
+</html>

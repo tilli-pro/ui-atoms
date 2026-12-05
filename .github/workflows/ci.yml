@@ -57,6 +57,9 @@ jobs:
       # and compared with the committed record under scripts/base-diff/divergences/.
       - run: pnpm base-diff --check
       - run: pnpm build
+      # design-system/ is generated from the source (and the emitted .d.ts, hence after
+      # the build) and committed; fails when it no longer matches a fresh run.
+      - run: pnpm design-system --check
       - run: pnpm typecheck
       - run: pnpm lint
       - run: pnpm test

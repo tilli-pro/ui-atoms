@@ -36,6 +36,15 @@ catalogs:
     '@daypicker/react':
       specifier: 10.0.2
       version: 10.0.2
+    '@fontsource-variable/dm-sans':
+      specifier: 5.3.0
+      version: 5.3.0
+    '@fontsource-variable/sora':
+      specifier: 5.3.0
+      version: 5.3.0
+    '@fontsource/dm-mono':
+      specifier: 5.3.0
+      version: 5.3.0
     '@headless-tree/core':
       specifier: 1.8.0
       version: 1.8.0
@@ -55,6 +64,9 @@ catalogs:
       specifier: 10.6.8
       version: 10.6.8
     '@tailwindcss/node':
+      specifier: 4.3.5
+      version: 4.3.5
+    '@tailwindcss/oxide':
       specifier: 4.3.5
       version: 4.3.5
     '@tailwindcss/vite':
@@ -96,6 +108,9 @@ catalogs:
     embla-carousel-react:
       specifier: 8.6.0
       version: 8.6.0
+    esbuild:
+      specifier: 0.28.2
+      version: 0.28.2
     fast-is-equal:
       specifier: 1.4.0
       version: 1.4.0
@@ -194,12 +209,33 @@ importers:
       '@commitlint/config-conventional':
         specifier: 'catalog:'
         version: 21.2.4
+      '@fontsource-variable/dm-sans':
+        specifier: 'catalog:'
+        version: 5.3.0
+      '@fontsource-variable/sora':
+        specifier: 'catalog:'
+        version: 5.3.0
+      '@fontsource/dm-mono':
+        specifier: 'catalog:'
+        version: 5.3.0
+      '@tailwindcss/node':
+        specifier: 'catalog:'
+        version: 4.3.5
+      '@tailwindcss/oxide':
+        specifier: 'catalog:'
+        version: 4.3.5
       '@tilli-pro/biome':
         specifier: 'catalog:'
         version: 0.10.0
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.6
+      esbuild:
+        specifier: 'catalog:'
+        version: 0.28.2
+      jsdom:
+        specifier: 'catalog:'
+        version: 31.0.1
       lefthook:
         specifier: 'catalog:'
         version: 2.2.2
@@ -1119,6 +1155,15 @@ packages:
 
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
+
+  '@fontsource-variable/dm-sans@5.3.0':
+    resolution: {integrity: sha512-BpUG5bqePiDFMBM4ZtLSlPdAIOM990uB1dlXzIf4aw21yQR7BmykedLXXXMqGWsR18aMLOsbWccwJNh3ztTQaA==}
+
+  '@fontsource-variable/sora@5.3.0':
+    resolution: {integrity: sha512-h8kHta4Z8SkfUGeI82TUy1n3rbrKpBRGwuk4t4qCwto5oEHxlbOFD2yGP+Df5fbmTXwKGn+o667vYp0E4K8Whw==}
+
+  '@fontsource/dm-mono@5.3.0':
+    resolution: {integrity: sha512-OINjI8C1S/wpchhQxl7njZdMn4+hnDCpQ4YtvvOpKNARo+0J8O1x1IcrChxNjHOhfVv1by8C/FQoy3hXK+C1Ug==}
 
   '@headless-tree/core@1.8.0':
     resolution: {integrity: sha512-mTTTzA94KzIYbJ2605IIcAZiJ075qe4FiPHop72KKC/XXe7gv7CBGY/WIB7k8CmlDnJEZulp8nm6pmGXLenu5A==}
@@ -4378,6 +4423,12 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
 
   '@floating-ui/utils@0.2.12': {}
+
+  '@fontsource-variable/dm-sans@5.3.0': {}
+
+  '@fontsource-variable/sora@5.3.0': {}
+
+  '@fontsource/dm-mono@5.3.0': {}
 
   '@headless-tree/core@1.8.0': {}
 

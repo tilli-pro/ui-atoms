@@ -1,0 +1,38 @@
+<!-- @dsCard group="Components" height=344 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>CheckboxGroup — preview</title></head>
+<body>
+<div id="root" class="ds-preview"></div>
+<script>
+(()=>{var A=Object.create;var u=Object.defineProperty;var R=Object.getOwnPropertyDescriptor;var L=Object.getOwnPropertyNames;var M=Object.getPrototypeOf,O=Object.prototype.hasOwnProperty;var l=(t,e)=>()=>{try{return e||t((e={exports:{}}).exports,e),e.exports}catch(a){throw e=0,a}},D=(t,e)=>{for(var a in e)u(t,a,{get:e[a],enumerable:!0})},F=(t,e,a,x)=>{if(e&&typeof e=="object"||typeof e=="function")for(let s of L(e))!O.call(t,s)&&s!==a&&u(t,s,{get:()=>e[s],enumerable:!(x=R(e,s))||x.enumerable});return t};var r=(t,e,a)=>(a=t!=null?A(M(t)):{},F(e||!t||!t.__esModule?u(a,"default",{value:t,enumerable:!0}):a,t));var h=l((z,b)=>{b.exports=window.React});var y=l((I,v)=>{v.exports=window.UiAtoms});var k=l((J,w)=>{w.exports=window.UiAtoms});var g=l((K,S)=>{S.exports=window.UiAtoms});var p=l(i=>{var G=window.React;i.Fragment=G.Fragment;i.jsx=i.jsxs=i.jsxDEV=function(t,e,a){return G.createElement(t,a===void 0?e:Object.assign({},e,{key:a}))}});var f={};D(f,{Controlled:()=>W,Default:()=>B,Disabled:()=>H,WithParent:()=>_,default:()=>U});var V=r(h(),1),m=r(y(),1),n=r(k(),1),d=r(g(),1);var C=function(){throw new Error("play functions do not run here")},N={},E=function(){return{}};var o=r(p(),1),P={title:"Components/CheckboxGroup",component:n.CheckboxGroup,parameters:{layout:"centered"},tags:["autodocs"]},U=P,j=[{label:"Email",value:"email"},{label:"SMS",value:"sms"},{label:"Push",value:"push"}];function c({disabled:t=!1}){return j.map(({label:e,value:a})=>(0,o.jsxs)(d.Label,{children:[(0,o.jsx)(m.Checkbox,{disabled:t,value:a}),e]},a))}var B={render:()=>(0,o.jsx)(n.CheckboxGroup,{"aria-label":"Notification channels",defaultValue:["email"],children:(0,o.jsx)(c,{})})},H={render:()=>(0,o.jsx)(n.CheckboxGroup,{"aria-label":"Notification channels",defaultValue:["email"],disabled:!0,children:(0,o.jsx)(c,{disabled:!0})})},_={parameters:{docs:{description:{story:"Pass `allValues` to the group and mark one checkbox `parent`: it checks or clears every option, and shows the indeterminate state when only some are selected."}}},render:()=>(0,o.jsxs)(n.CheckboxGroup,{allValues:j.map(t=>t.value),"aria-label":"Notification channels",defaultValue:["email"],children:[(0,o.jsxs)(d.Label,{children:[(0,o.jsx)(m.Checkbox,{parent:!0}),"All channels"]}),(0,o.jsx)("div",{className:"flex flex-col items-start gap-3 ps-6",children:(0,o.jsx)(c,{})})]})};function T(){let[t,e]=(0,V.useState)(["email"]);return(0,o.jsxs)("div",{className:"flex flex-col gap-3",children:[(0,o.jsx)(n.CheckboxGroup,{"aria-label":"Notification channels",onValueChange:e,value:t,children:(0,o.jsx)(c,{})}),(0,o.jsxs)("p",{className:"text-muted-foreground text-sm",role:"status",children:["Selected: ",t.length>0?t.join(", "):"none"]})]})}var W={render:()=>(0,o.jsx)(T,{}),play:async({canvasElement:t})=>{let e=E(t);await N.click(e.getByRole("checkbox",{name:"SMS"})),await C(e.getByRole("status")).toHaveTextContent("Selected: email, sms")}};window.__dsStories={"checkbox-group":f};})();
+(function () {
+  var R = window.React, h = R.createElement, S = window.__dsStories;
+  var Boundary = (function (Base) {
+    function B(p) { Base.call(this, p); this.state = { error: null }; }
+    B.prototype = Object.create(Base.prototype); B.prototype.constructor = B;
+    B.getDerivedStateFromError = function (error) { return { error: error }; };
+    B.prototype.render = function () { return this.state.error ? h("p", { className: "ds-preview-error" }, String(this.state.error.message || this.state.error)) : this.props.children; };
+    return B;
+  })(R.Component);
+  function story(file, name) {
+    var mod = S[file], meta = mod["default"] || {}, s = mod[name];
+    var args = Object.assign({}, meta.args || {}, s.args || {});
+    var ctx = { args: args, parameters: Object.assign({}, meta.parameters || {}, s.parameters || {}), globals: {}, name: name };
+    var render = s.render || meta.render;
+    var base = function () { return render ? render(args, ctx) : h(meta.component, args); };
+    var decorators = (s.decorators || []).concat(meta.decorators || []);
+    return decorators.reduce(function (Inner, d) { return function () { return d(function () { return h(Inner); }, ctx); }; }, base);
+  }
+  var list = [{"file":"checkbox-group","name":"Default"},{"file":"checkbox-group","name":"Disabled"},{"file":"checkbox-group","name":"WithParent"}];
+  var root = document.getElementById("root");
+  ReactDOM.createRoot(root).render(h(R.Fragment, null, list.map(function (x) {
+    return h("section", { key: x.file + x.name, className: "ds-preview-story" },
+      h("p", { className: "ds-preview-label" }, x.name),
+      h(Boundary, null, h(story(x.file, x.name))));
+  })));
+  
+})();
+</script>
+</body>
+</html>
