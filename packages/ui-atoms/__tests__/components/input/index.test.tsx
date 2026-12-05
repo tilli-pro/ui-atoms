@@ -20,7 +20,8 @@ describe("Input", () => {
     const wrapper = input.parentElement as HTMLElement;
     expectSlot(wrapper, "input-control");
     expect(wrapper).toHaveAttribute("data-size", "sm");
-    expect(wrapper.className).toContain("rounded-lg border border-input");
+    // Class by class: the order inside the string is the linter's, not the test's.
+    expect(wrapper).toHaveClass("rounded-lg", "border", "border-input");
   });
   it("type=file gets the base's file rule — an inline branch on props.type, not a variant", () => {
     render(<Input aria-label="f" type="file" />);

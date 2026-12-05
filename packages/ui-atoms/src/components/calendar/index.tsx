@@ -309,6 +309,8 @@ function CalendarDayPicker({
   );
 
   const defaultComponents = {
+    // biome-ignore lint/correctness/noComponentHookFactories: coss base shape; the chevron closes over nothing and holds no state.
+    // biome-ignore lint/correctness/noNestedComponentDefinitions: as above.
     Chevron: ({
       className: chevronClassName,
       orientation,

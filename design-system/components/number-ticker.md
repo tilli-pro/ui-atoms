@@ -52,7 +52,7 @@ Takes `NumberTickerProps`: everything `ComponentPropsWithoutRef<"span">` accepts
 Static markup (rendered from this story):
 
 ```html
-<span class="inline-block text-black tabular-nums tracking-wider dark:text-white">0</span>
+<span class="inline-block tracking-wider text-black tabular-nums dark:text-white">0</span>
 ```
 
 ### WithDecimals
@@ -65,7 +65,7 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<span class="inline-block text-black tabular-nums tracking-wider dark:text-white">0</span>
+<span class="inline-block tracking-wider text-black tabular-nums dark:text-white">0</span>
 ```
 
 ### CountDown
@@ -78,7 +78,7 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<span class="inline-block text-black tabular-nums tracking-wider dark:text-white">100</span>
+<span class="inline-block tracking-wider text-black tabular-nums dark:text-white">100</span>
 ```
 
 ### LargeNumber
@@ -91,7 +91,7 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<span class="inline-block text-black tabular-nums tracking-wider dark:text-white">0</span>
+<span class="inline-block tracking-wider text-black tabular-nums dark:text-white">0</span>
 ```
 
 ### Percentage
@@ -104,5 +104,5 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<span class="inline-block text-black tabular-nums tracking-wider dark:text-white">0</span>
+<span class="inline-block tracking-wider text-black tabular-nums dark:text-white">0</span>
 ```

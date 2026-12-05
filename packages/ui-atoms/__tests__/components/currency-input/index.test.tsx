@@ -1,3 +1,4 @@
+// biome-ignore-all lint/correctness/noComponentHookFactories: a test declares its fixture component inside the test that uses it.
 import { execFileSync } from "node:child_process";
 import { resolve } from "node:path";
 import { useState } from "react";

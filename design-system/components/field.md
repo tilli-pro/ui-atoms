@@ -85,7 +85,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground data-disabled:opacity-64 sm:text-sm/4
+base: text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium data-disabled:opacity-64 sm:text-sm/4
 ```
 
 </details>
@@ -130,7 +130,7 @@ base: flex flex-col items-start gap-2
 Static markup (rendered from this story):
 
 ```html
-<div data-slot="field" class="flex flex-col items-start gap-2" style="width: 300px;"><label id="ds-id-1" for="ds-id-2" data-slot="field-label" class="inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground data-disabled:opacity-64 sm:text-sm/4">Email</label><input placeholder="name@example.com" style="width: 100%; padding: 0.5rem; border: 1px solid var(--border); border-radius: 0.375rem;" id="ds-id-2" type="email" aria-labelledby="ds-id-1" aria-describedby="ds-id-3"><p id="ds-id-3" data-slot="field-description" class="text-muted-foreground text-xs">We'll never share your email.</p></div>
+<div data-slot="field" class="flex flex-col items-start gap-2" style="width: 300px;"><label id="ds-id-1" for="ds-id-2" data-slot="field-label" class="text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium data-disabled:opacity-64 sm:text-sm/4">Email</label><input placeholder="name@example.com" style="width: 100%; padding: 0.5rem; border: 1px solid var(--border); border-radius: 0.375rem;" id="ds-id-2" type="email" aria-labelledby="ds-id-1" aria-describedby="ds-id-3"><p id="ds-id-3" data-slot="field-description" class="text-muted-foreground text-xs">We'll never share your email.</p></div>
 ```
 
 ### WithError
@@ -160,7 +160,7 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<div data-invalid="" data-slot="field" class="flex flex-col items-start gap-2" style="width: 300px;" data-filled=""><label data-invalid="" id="ds-id-1" for="ds-id-2" data-slot="field-label" class="inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground data-disabled:opacity-64 sm:text-sm/4" data-filled="">Email</label><input style="width: 100%; padding: 0.5rem; border: 1px solid var(--destructive); border-radius: 0.375rem;" data-invalid="" id="ds-id-2" aria-invalid="true" type="email" value="invalid" data-filled="" aria-labelledby="ds-id-1"></div>
+<div data-invalid="" data-slot="field" class="flex flex-col items-start gap-2" style="width: 300px;" data-filled=""><label data-invalid="" id="ds-id-1" for="ds-id-2" data-slot="field-label" class="text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium data-disabled:opacity-64 sm:text-sm/4" data-filled="">Email</label><input style="width: 100%; padding: 0.5rem; border: 1px solid var(--destructive); border-radius: 0.375rem;" data-invalid="" id="ds-id-2" aria-invalid="true" type="email" value="invalid" data-filled="" aria-labelledby="ds-id-1"></div>
 ```
 
 ## Maintainers' notes (the source header, verbatim)

@@ -44,9 +44,9 @@ describe("package names (npm scope @tilli.dev)", () => {
     expect(hits).toBe("");
   });
 
-  it("keeps the shared lint config under its own scope", () => {
+  it("depends on the shared lint config", () => {
     expect(manifest("package.json").devDependencies).toHaveProperty(
-      "@tilli-pro/biome",
+      "@tilli.dev/biome",
     );
   });
 });

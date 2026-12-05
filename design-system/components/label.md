@@ -34,7 +34,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground sm:text-sm/4
+base: text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium sm:text-sm/4
 ```
 
 </details>
@@ -51,7 +51,7 @@ base: inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground s
 Static markup (rendered from this story):
 
 ```html
-<label data-slot="label" class="inline-flex items-center gap-2 font-medium text-base/4.5 text-foreground sm:text-sm/4">Form Label</label>
+<label data-slot="label" class="text-foreground inline-flex items-center gap-2 text-base/4.5 font-medium sm:text-sm/4">Form Label</label>
 ```
 
 ## Maintainers' notes (the source header, verbatim)

@@ -62,7 +62,7 @@ base: flex-row items-center space-x-2 px-2 py-1.5 sm:space-x-4 sm:px-3 sm:py-2
 <details><summary>Class sets</summary>
 
 ```text
-base: text-[0.8rem] font-medium text-destructive text-center
+base: text-destructive text-center text-[0.8rem] font-medium
 variant=card: text-primary
 size=sm: text-sm
 size=md: text-base
@@ -85,7 +85,7 @@ size=lg: text-lg
 Static markup (rendered from this story):
 
 ```html
-<div style="width: 300px;"><p class="text-[0.8rem] font-medium text-destructive text-center" data-slot="form-root-error">Something went wrong. Please try again.</p></div>
+<div style="width: 300px;"><p class="text-destructive text-center text-[0.8rem] font-medium" data-slot="form-root-error">Something went wrong. Please try again.</p></div>
 ```
 
 ### LongError
@@ -100,5 +100,5 @@ Static markup (rendered from this story):
 Static markup (rendered from this story):
 
 ```html
-<div style="width: 300px;"><p class="text-[0.8rem] font-medium text-destructive text-center" data-slot="form-root-error">We were unable to process your request at this time. This may be due to a network issue or a temporary server problem. Please check your connection and try again. If the problem persists, contact support at support@example.com.</p></div>
+<div style="width: 300px;"><p class="text-destructive text-center text-[0.8rem] font-medium" data-slot="form-root-error">We were unable to process your request at this time. This may be due to a network issue or a temporary server problem. Please check your connection and try again. If the problem persists, contact support at support@example.com.</p></div>
 ```

@@ -10,7 +10,7 @@
     "explained": 0,
     "exports": 3,
     "moved": 0,
-    "text": "+3 -6"
+    "text": "+5 -8"
   },
   "exports": {
     "removed": ["CursorGrowIcon", "NumberFieldContext", "NumberFieldPrimitive"]
@@ -66,8 +66,8 @@
     }
   },
   "text": {
-    "added": 3,
-    "removed": 6,
-    "digest": "sha256:eb88067ccc7a71ce"
+    "added": 5,
+    "removed": 8,
+    "digest": "sha256:b6ba5acb4c56754a"
   }
 }

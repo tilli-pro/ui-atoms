@@ -39,7 +39,7 @@ function recipeRoute(recipe: Recipe, load: RecipeLoader): RouteObject {
       assertRecipeModule(mod, recipe.slug);
       const RecipeComponent = mod.default;
       return {
-        Component: () => (
+        element: (
           <>
             <title>{`${recipe.title} · ui-atoms recipes`}</title>
             <RecipeComponent />

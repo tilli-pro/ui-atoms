@@ -11,7 +11,7 @@
     "explained": 0,
     "exports": 0,
     "moved": 0,
-    "text": "+3 -5"
+    "text": "+5 -7"
   },
   "slots": {
     "breadcrumb-separator": {
@@ -20,8 +20,8 @@
     }
   },
   "text": {
-    "added": 3,
-    "removed": 5,
-    "digest": "sha256:90d1506e0531e781"
+    "added": 5,
+    "removed": 7,
+    "digest": "sha256:f00417525dbe9ec2"
   }
 }

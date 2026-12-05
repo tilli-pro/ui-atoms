@@ -60,7 +60,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: relative flex size-(--cell-size) items-center justify-center rounded-lg text-foreground text-sm not-in-data-selected:hover:bg-accent disabled:pointer-events-none disabled:opacity-64 [&_svg:not([class*='opacity-'])]:opacity-80 [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0
+base: text-foreground not-in-data-selected:hover:bg-accent relative flex size-(--cell-size) items-center justify-center rounded-lg text-sm disabled:pointer-events-none disabled:opacity-64 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='opacity-'])]:opacity-80 [&_svg:not([class*='size-'])]:size-4
 ```
 
 </details>
@@ -71,7 +71,7 @@ No variant axes: one class set.
 <details><summary>Class sets</summary>
 
 ```text
-base: flex w-0 min-w-full flex-row items-center gap-3 *:data-[slot=field-label]:whitespace-nowrap *:data-[slot=field-label]:text-xs
+base: flex w-0 min-w-full flex-row items-center gap-3 *:data-[slot=field-label]:text-xs *:data-[slot=field-label]:whitespace-nowrap
 ```
 
 </details>
@@ -152,8 +152,8 @@ Static markup: 48114 characters, in [the recipe page](../recipes/calendar.html#c
 <details><summary>Helpers and imports used by `calendar.stories.tsx`</summary>
 
 ```tsx
-import { fr } from "@daypicker/react/locale";
 import { Calendar } from "@tilli.dev/ui-atoms/calendar";
+import { fr } from "@daypicker/react/locale";
 
 const JANUARY = new Date(2026, 0, 15);
 

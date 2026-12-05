@@ -176,7 +176,7 @@ function ComposerDemo({
           </ComposerActionGroup>
         </ComposerActions>
       </Composer>
-      <p className="min-h-5 text-muted-foreground text-sm" role="status">
+      <p className="text-muted-foreground min-h-5 text-sm" role="status">
         {notice}
       </p>
     </div>

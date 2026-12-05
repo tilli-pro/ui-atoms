@@ -10,7 +10,7 @@
     "explained": 0,
     "exports": 1,
     "moved": 0,
-    "text": "+1 -2"
+    "text": "+2 -3"
   },
   "exports": {
     "removed": ["ToolbarPrimitive"]
@@ -22,8 +22,8 @@
     }
   },
   "text": {
-    "added": 1,
-    "removed": 2,
-    "digest": "sha256:e3b3be702b4515f3"
+    "added": 2,
+    "removed": 3,
+    "digest": "sha256:75d01900f659397b"
   }
 }

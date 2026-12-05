@@ -12,7 +12,7 @@
     "explained": 27,
     "exports": 2,
     "moved": 0,
-    "text": "+37 -32"
+    "text": "+44 -39"
   },
   "exports": {
     "added": ["ButtonPrimitive"]
@@ -66,8 +66,8 @@
     }
   },
   "text": {
-    "added": 37,
-    "removed": 32,
-    "digest": "sha256:aeb54c74ac01f5b5"
+    "added": 44,
+    "removed": 39,
+    "digest": "sha256:3a139f5794d3710b"
   }
 }

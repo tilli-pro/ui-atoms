@@ -10,14 +10,14 @@
     "explained": 0,
     "exports": 1,
     "moved": 0,
-    "text": "+9 -7"
+    "text": "+15 -13"
   },
   "types": {
     "added": ["ScrollAreaProps"]
   },
   "text": {
-    "added": 9,
-    "removed": 7,
-    "digest": "sha256:68743297c695fce4"
+    "added": 15,
+    "removed": 13,
+    "digest": "sha256:51e94cb851b247a3"
   }
 }

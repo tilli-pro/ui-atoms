@@ -9,9 +9,11 @@ export type ChatMessageTextProps = Omit<ComponentProps<"p">, "children"> & {
   mentions?: readonly string[];
 };
 
+const NO_MENTIONS: readonly string[] = [];
+
 export function ChatMessageText({
   text,
-  mentions = [],
+  mentions = NO_MENTIONS,
   className,
   ...props
 }: ChatMessageTextProps): ReactElement {

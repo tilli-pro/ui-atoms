@@ -6,15 +6,21 @@
   "disposition": "take-upstream-wholesale",
   "shape": "wholesale",
   "summary": {
-    "unexplained": 0,
+    "unexplained": 2,
     "explained": 0,
     "exports": 0,
     "moved": 0,
-    "text": "+0 -0"
+    "text": "+4 -2"
+  },
+  "slots": {
+    "@ChatMessageText > p": {
+      "added": ["wrap-break-word"],
+      "removed": ["break-words"]
+    }
   },
   "text": {
-    "added": 0,
-    "removed": 0,
-    "digest": "sha256:e3b0c44298fc1c14"
+    "added": 4,
+    "removed": 2,
+    "digest": "sha256:801ab3c5defe001a"
   }
 }

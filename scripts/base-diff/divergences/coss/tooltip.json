@@ -11,7 +11,7 @@
     "explained": 0,
     "exports": 6,
     "moved": 0,
-    "text": "+30 -22"
+    "text": "+31 -23"
   },
   "exports": {
     "added": ["TooltipPopupPrimitive", "tooltipPopupVariants"],
@@ -21,8 +21,8 @@
     "added": ["TooltipPopupPrimitiveProps", "TooltipPopupProps"]
   },
   "text": {
-    "added": 30,
-    "removed": 22,
-    "digest": "sha256:15b8f697d30ff259"
+    "added": 31,
+    "removed": 23,
+    "digest": "sha256:e3b6af66cd6d7fd2"
   }
 }

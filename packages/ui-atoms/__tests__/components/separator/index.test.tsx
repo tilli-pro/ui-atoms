@@ -30,6 +30,8 @@ describe("Separator", () => {
       (container.querySelector('[data-slot="separator"]') as HTMLElement)
         .className,
     ).toBe("");
-    expect(separatorVariants()).toContain("shrink-0 bg-border");
+    expect(separatorVariants().split(" ")).toEqual(
+      expect.arrayContaining(["shrink-0", "bg-border"]),
+    );
   });
 });

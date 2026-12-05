@@ -165,7 +165,6 @@ function SelectTriggerPrimitive({
       return;
     }
     const el = elementRef.current;
-    // biome-ignore lint/suspicious/noUnnecessaryConditions: elementRef.current is genuinely HTMLButtonElement | null at runtime — assigned by mergeRefs' ref callback, which biome's narrowing doesn't trace through.
     if (el && !el.hasAttribute("aria-labelledby")) {
       el.setAttribute("aria-labelledby", generatedId);
     }
