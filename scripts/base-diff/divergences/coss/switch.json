@@ -1,0 +1,39 @@
+{
+  "id": "switch",
+  "source": "coss",
+  "base": ".coss-base/switch.tsx",
+  "ours": "packages/ui-atoms/src/components/switch/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 0,
+    "explained": 3,
+    "exports": 4,
+    "moved": 0,
+    "text": "+34 -16"
+  },
+  "exports": {
+    "added": ["switchThumbVariants", "switchVariants"]
+  },
+  "types": {
+    "added": ["SwitchPrimitiveProps", "SwitchProps"]
+  },
+  "slots": {
+    "switch": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[--thumb-size:--spacing(4)]"],
+        "removed": [
+          "[--thumb-size:--spacing(5)]",
+          "sm:[--thumb-size:--spacing(4)]"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 34,
+    "removed": 16,
+    "digest": "sha256:7b1becd503ebcacf"
+  }
+}

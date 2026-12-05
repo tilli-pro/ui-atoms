@@ -1,0 +1,95 @@
+{
+  "id": "resizable",
+  "source": "shadcn",
+  "base": ".shadcn-base/resizable.tsx",
+  "ours": "packages/ui-atoms/src/components/resizable/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["RSZ-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 36,
+    "explained": 0,
+    "exports": 14,
+    "moved": 0,
+    "text": "+90 -23"
+  },
+  "exports": {
+    "added": [
+      "ResizableHandleGrip",
+      "ResizableHandleGripPrimitive",
+      "ResizableHandlePrimitive",
+      "ResizablePanelGroupPrimitive",
+      "resizableHandleGripVariants",
+      "resizableHandleVariants",
+      "resizablePanelGroupVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "ResizableHandleGripPrimitiveProps",
+      "ResizableHandleGripProps",
+      "ResizableHandlePrimitiveProps",
+      "ResizableHandleProps",
+      "ResizablePanelGroupPrimitiveProps",
+      "ResizablePanelGroupProps",
+      "ResizablePanelProps"
+    ]
+  },
+  "slots": {
+    "resizable-handle": {
+      "added": [
+        "[&[aria-orientation=horizontal]>[data-slot=resizable-handle-grip]]:rotate-90",
+        "data-[separator=active]:bg-ring",
+        "data-[separator=disabled]:opacity-64",
+        "data-[separator=hover]:bg-ring/64",
+        "focus-visible:bg-ring",
+        "focus-visible:ring-[3px]",
+        "focus-visible:ring-ring/24",
+        "outline-none",
+        "transition-colors"
+      ],
+      "removed": [
+        "[&[aria-orientation=horizontal]>div]:rotate-90",
+        "focus-visible:outline-hidden",
+        "focus-visible:ring-1",
+        "focus-visible:ring-ring",
+        "ring-offset-background"
+      ]
+    },
+    "resizable-handle > div": {
+      "removed": [
+        "bg-border",
+        "flex",
+        "h-6",
+        "rounded-lg",
+        "shrink-0",
+        "w-1",
+        "z-10"
+      ]
+    },
+    "resizable-handle-grip": {
+      "added": [
+        "[&_svg:not([class*='size-'])]:size-2.5",
+        "[&_svg]:pointer-events-none",
+        "[&_svg]:shrink-0",
+        "bg-popover",
+        "border",
+        "flex",
+        "h-4",
+        "items-center",
+        "justify-center",
+        "not-dark:bg-clip-padding",
+        "rounded-sm",
+        "shadow-xs/5",
+        "text-muted-foreground",
+        "w-3",
+        "z-10"
+      ]
+    }
+  },
+  "text": {
+    "added": 90,
+    "removed": 23,
+    "digest": "sha256:1222df99a7b6c89c"
+  }
+}

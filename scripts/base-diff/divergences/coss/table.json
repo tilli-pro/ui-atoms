@@ -1,0 +1,64 @@
+{
+  "id": "table",
+  "source": "coss",
+  "base": ".coss-base/table.tsx",
+  "ours": "packages/ui-atoms/src/components/table/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["TBL-2"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 32,
+    "moved": 1,
+    "text": "+153 -67"
+  },
+  "exports": {
+    "added": [
+      "TableBodyPrimitive",
+      "TableCaptionPrimitive",
+      "TableCellPrimitive",
+      "TableFooterPrimitive",
+      "TableHeadPrimitive",
+      "TableHeaderPrimitive",
+      "TablePrimitive",
+      "TableRowPrimitive",
+      "tableBodyVariants",
+      "tableCaptionVariants",
+      "tableCellVariants",
+      "tableContainerVariants",
+      "tableFooterVariants",
+      "tableHeadVariants",
+      "tableHeaderVariants",
+      "tableRowVariants",
+      "tableVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "TableBodyPrimitiveProps",
+      "TableBodyProps",
+      "TableCaptionPrimitiveProps",
+      "TableCaptionProps",
+      "TableCellPrimitiveProps",
+      "TableCellProps",
+      "TableFooterPrimitiveProps",
+      "TableFooterProps",
+      "TableHeadPrimitiveProps",
+      "TableHeadProps",
+      "TableHeaderPrimitiveProps",
+      "TableHeaderProps",
+      "TablePrimitiveProps",
+      "TableRowPrimitiveProps",
+      "TableRowProps"
+    ]
+  },
+  "moved": {
+    "table-container": "table > {}"
+  },
+  "text": {
+    "added": 153,
+    "removed": 67,
+    "digest": "sha256:76ccc9d596859db4"
+  }
+}

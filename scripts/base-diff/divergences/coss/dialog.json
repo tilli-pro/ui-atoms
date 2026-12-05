@@ -1,0 +1,62 @@
+{
+  "id": "dialog",
+  "source": "coss",
+  "base": ".coss-base/dialog.tsx",
+  "ours": "packages/ui-atoms/src/components/dialog/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["DLG-4"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 35,
+    "moved": 0,
+    "text": "+209 -90"
+  },
+  "exports": {
+    "added": [
+      "DialogBackdropPrimitive",
+      "DialogDescriptionPrimitive",
+      "DialogFooterPrimitive",
+      "DialogHeaderPrimitive",
+      "DialogPanelPrimitive",
+      "DialogPopupPrimitive",
+      "DialogTitlePrimitive",
+      "DialogViewportPrimitive",
+      "dialogBackdropVariants",
+      "dialogDescriptionVariants",
+      "dialogFooterVariants",
+      "dialogHeaderVariants",
+      "dialogPanelVariants",
+      "dialogPopupVariants",
+      "dialogTitleVariants",
+      "dialogViewportVariants"
+    ],
+    "removed": ["DialogContent", "DialogOverlay", "DialogPrimitive"]
+  },
+  "types": {
+    "added": [
+      "DialogBackdropPrimitiveProps",
+      "DialogBackdropProps",
+      "DialogDescriptionPrimitiveProps",
+      "DialogDescriptionProps",
+      "DialogFooterPrimitiveProps",
+      "DialogFooterProps",
+      "DialogHeaderPrimitiveProps",
+      "DialogHeaderProps",
+      "DialogPanelPrimitiveProps",
+      "DialogPanelProps",
+      "DialogPopupPrimitiveProps",
+      "DialogPopupProps",
+      "DialogTitlePrimitiveProps",
+      "DialogTitleProps",
+      "DialogViewportPrimitiveProps",
+      "DialogViewportProps"
+    ]
+  },
+  "text": {
+    "added": 209,
+    "removed": 90,
+    "digest": "sha256:4fd022df97b95be2"
+  }
+}

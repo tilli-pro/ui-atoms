@@ -1,0 +1,29 @@
+{
+  "id": "checkbox-group",
+  "source": "coss",
+  "base": ".coss-base/checkbox-group.tsx",
+  "ours": "packages/ui-atoms/src/components/checkbox-group/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 3,
+    "moved": 1,
+    "text": "+15 -4"
+  },
+  "exports": {
+    "added": ["checkboxGroupVariants"]
+  },
+  "types": {
+    "added": ["CheckboxGroupPrimitiveProps", "CheckboxGroupProps"]
+  },
+  "moved": {
+    "@CheckboxGroup > CheckboxGroup": "@CheckboxGroupPrimitive > CheckboxGroup"
+  },
+  "text": {
+    "added": 15,
+    "removed": 4,
+    "digest": "sha256:6afd918ac2a20ac4"
+  }
+}

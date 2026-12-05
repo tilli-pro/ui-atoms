@@ -1,0 +1,20 @@
+{
+  "id": "hooks/use-composer-editor",
+  "source": "coss",
+  "base": ".coss-base/hooks/use-composer-editor.ts",
+  "ours": "packages/ui-atoms/src/hooks/use-composer-editor.ts",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+10 -8"
+  },
+  "text": {
+    "added": 10,
+    "removed": 8,
+    "digest": "sha256:0dc5a91f1eb31162"
+  }
+}

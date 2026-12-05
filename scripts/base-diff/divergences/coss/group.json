@@ -1,0 +1,37 @@
+{
+  "id": "group",
+  "source": "coss",
+  "base": ".coss-base/group.tsx",
+  "ours": "packages/ui-atoms/src/components/group/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 9,
+    "moved": 0,
+    "text": "+53 -36"
+  },
+  "exports": {
+    "added": [
+      "GroupPrimitive",
+      "GroupTextPrimitive",
+      "groupSeparatorVariants",
+      "groupTextVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "GroupPrimitiveProps",
+      "GroupProps",
+      "GroupSeparatorProps",
+      "GroupTextPrimitiveProps",
+      "GroupTextProps"
+    ]
+  },
+  "text": {
+    "added": 53,
+    "removed": 36,
+    "digest": "sha256:dd07010b87526340"
+  }
+}

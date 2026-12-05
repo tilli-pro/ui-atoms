@@ -1,0 +1,26 @@
+{
+  "id": "separator",
+  "source": "coss",
+  "base": ".coss-base/separator.tsx",
+  "ours": "packages/ui-atoms/src/components/separator/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 3,
+    "moved": 0,
+    "text": "+21 -8"
+  },
+  "exports": {
+    "added": ["separatorVariants"]
+  },
+  "types": {
+    "added": ["SeparatorPrimitiveProps", "SeparatorProps"]
+  },
+  "text": {
+    "added": 21,
+    "removed": 8,
+    "digest": "sha256:52534bb60753cbd7"
+  }
+}

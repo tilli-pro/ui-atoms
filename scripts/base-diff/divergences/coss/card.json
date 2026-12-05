@@ -1,0 +1,87 @@
+{
+  "id": "card",
+  "source": "coss",
+  "base": ".coss-base/card.tsx",
+  "ours": "packages/ui-atoms/src/components/card/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["CRD-3"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 1,
+    "explained": 0,
+    "exports": 53,
+    "moved": 0,
+    "text": "+279 -110"
+  },
+  "exports": {
+    "added": [
+      "CardActionPrimitive",
+      "CardContentPrimitive",
+      "CardDescriptionPrimitive",
+      "CardFooterPrimitive",
+      "CardFrameActionPrimitive",
+      "CardFrameDescriptionPrimitive",
+      "CardFrameFooterPrimitive",
+      "CardFrameHeaderPrimitive",
+      "CardFramePrimitive",
+      "CardFrameTitlePrimitive",
+      "CardHeaderPrimitive",
+      "CardPanelPrimitive",
+      "CardPrimitive",
+      "CardTitlePrimitive",
+      "cardActionVariants",
+      "cardDescriptionVariants",
+      "cardFooterVariants",
+      "cardFrameActionVariants",
+      "cardFrameDescriptionVariants",
+      "cardFrameFooterVariants",
+      "cardFrameHeaderVariants",
+      "cardFrameTitleVariants",
+      "cardFrameVariants",
+      "cardHeaderVariants",
+      "cardPanelVariants",
+      "cardTitleVariants",
+      "cardVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "CardActionPrimitiveProps",
+      "CardActionProps",
+      "CardDescriptionPrimitiveProps",
+      "CardDescriptionProps",
+      "CardFooterPrimitiveProps",
+      "CardFooterProps",
+      "CardFrameActionPrimitiveProps",
+      "CardFrameActionProps",
+      "CardFrameDescriptionPrimitiveProps",
+      "CardFrameDescriptionProps",
+      "CardFrameFooterPrimitiveProps",
+      "CardFrameFooterProps",
+      "CardFrameHeaderPrimitiveProps",
+      "CardFrameHeaderProps",
+      "CardFramePrimitiveProps",
+      "CardFrameProps",
+      "CardFrameTitlePrimitiveProps",
+      "CardFrameTitleProps",
+      "CardHeaderPrimitiveProps",
+      "CardHeaderProps",
+      "CardPanelPrimitiveProps",
+      "CardPanelProps",
+      "CardPrimitiveProps",
+      "CardProps",
+      "CardTitlePrimitiveProps",
+      "CardTitleProps"
+    ]
+  },
+  "slots": {
+    "card-frame-header": {
+      "removed": ["flex"]
+    }
+  },
+  "text": {
+    "added": 279,
+    "removed": 110,
+    "digest": "sha256:2d422b2f2bc0fecb"
+  }
+}

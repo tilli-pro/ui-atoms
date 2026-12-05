@@ -1,0 +1,66 @@
+{
+  "id": "segmented-control",
+  "source": "coss",
+  "base": ".coss-base/segmented-control.tsx",
+  "ours": "packages/ui-atoms/src/components/segmented-control/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 6,
+    "explained": 11,
+    "exports": 9,
+    "moved": 0,
+    "text": "+98 -39"
+  },
+  "exports": {
+    "added": [
+      "SegmentedControlItemPrimitive",
+      "SegmentedControlPrimitive",
+      "segmentedControlIndicatorVariants",
+      "segmentedControlItemVariants",
+      "segmentedControlVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "SegmentedControlItemPrimitiveProps",
+      "SegmentedControlItemProps",
+      "SegmentedControlPrimitiveProps",
+      "SegmentedControlProps"
+    ]
+  },
+  "slots": {
+    "segmented-control-indicator": {
+      "removed": ["dark:bg-input"]
+    },
+    "segmented-control-item": {
+      "added": ["text-muted-foreground"],
+      "removed": [
+        "dark:aria-[current=page]:bg-input",
+        "dark:data-checked:bg-input",
+        "dark:data-pressed:bg-input",
+        "text-muted-foreground/72"
+      ],
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "h-6.5", "text-sm"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "h-9.5",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:h-6.5",
+          "sm:h-7.5",
+          "sm:h-8.5",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 98,
+    "removed": 39,
+    "digest": "sha256:8d145f58886b7e36"
+  }
+}

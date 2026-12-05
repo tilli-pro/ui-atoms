@@ -1,0 +1,38 @@
+{
+  "id": "otp-field",
+  "source": "coss",
+  "base": ".coss-base/otp-field.tsx",
+  "ours": "packages/ui-atoms/src/components/otp-field/index.tsx",
+  "disposition": "adopt",
+  "reapply": ["OTP-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 9,
+    "moved": 0,
+    "text": "+53 -31"
+  },
+  "exports": {
+    "added": [
+      "OTPFieldInputPrimitive",
+      "otpFieldInputVariants",
+      "otpFieldSeparatorVariants",
+      "otpFieldVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "OTPFieldInputPrimitiveProps",
+      "OTPFieldInputProps",
+      "OTPFieldPrimitiveProps",
+      "OTPFieldProps",
+      "OTPFieldSeparatorProps"
+    ]
+  },
+  "text": {
+    "added": 53,
+    "removed": 31,
+    "digest": "sha256:9b1b4e6c0bcca317"
+  }
+}

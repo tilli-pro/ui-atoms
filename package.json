@@ -18,6 +18,7 @@
     "content-scan": "tsx scripts/content-scan.ts",
     "fetch-coss": "tsx scripts/coss/fetch-coss.ts",
     "fetch-shadcn": "tsx scripts/shadcn/fetch-shadcn.ts",
+    "base-diff": "tsx scripts/base-diff/base-diff.ts",
     "gen-exports": "tsx scripts/gen-exports.ts",
     "check-provisional": "tsx scripts/check-provisional.ts",
     "changeset": "changeset",
@@ -27,6 +28,8 @@
     "prepare": "lefthook install"
   },
   "devDependencies": {
+    "@babel/parser": "catalog:",
+    "@babel/types": "catalog:",
     "@biomejs/biome": "catalog:",
     "@changesets/cli": "catalog:",
     "@commitlint/cli": "catalog:",

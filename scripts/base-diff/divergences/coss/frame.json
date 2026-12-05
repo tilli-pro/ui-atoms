@@ -1,0 +1,65 @@
+{
+  "id": "frame",
+  "source": "coss",
+  "base": ".coss-base/frame.tsx",
+  "ours": "packages/ui-atoms/src/components/frame/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 11,
+    "explained": 0,
+    "exports": 24,
+    "moved": 0,
+    "text": "+91 -36"
+  },
+  "exports": {
+    "added": [
+      "FrameDescriptionPrimitive",
+      "FrameFooterPrimitive",
+      "FrameHeaderPrimitive",
+      "FramePanelPrimitive",
+      "FramePrimitive",
+      "FrameTitlePrimitive",
+      "frameDescriptionVariants",
+      "frameFooterVariants",
+      "frameHeaderVariants",
+      "framePanelVariants",
+      "frameTitleVariants",
+      "frameVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "FrameDescriptionPrimitiveProps",
+      "FrameDescriptionProps",
+      "FrameFooterPrimitiveProps",
+      "FrameFooterProps",
+      "FrameHeaderPrimitiveProps",
+      "FrameHeaderProps",
+      "FramePanelPrimitiveProps",
+      "FramePanelProps",
+      "FramePrimitiveProps",
+      "FrameProps",
+      "FrameTitlePrimitiveProps",
+      "FrameTitleProps"
+    ]
+  },
+  "slots": {
+    "frame-panel": {
+      "added": [
+        "has-[table]:before:hidden",
+        "not-has-[table]:bg-background",
+        "not-has-[table]:border",
+        "not-has-[table]:p-5",
+        "not-has-[table]:rounded-xl",
+        "not-has-[table]:shadow-xs/5"
+      ],
+      "removed": ["bg-background", "border", "p-5", "rounded-xl", "shadow-xs/5"]
+    }
+  },
+  "text": {
+    "added": 91,
+    "removed": 36,
+    "digest": "sha256:e1769e6ce8adc843"
+  }
+}

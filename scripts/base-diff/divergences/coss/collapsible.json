@@ -1,0 +1,28 @@
+{
+  "id": "collapsible",
+  "source": "coss",
+  "base": ".coss-base/collapsible.tsx",
+  "ours": "packages/ui-atoms/src/components/collapsible/index.tsx",
+  "disposition": "keep-ours",
+  "shape": "house",
+  "summary": {
+    "unexplained": 1,
+    "explained": 0,
+    "exports": 1,
+    "moved": 0,
+    "text": "+1 -2"
+  },
+  "exports": {
+    "removed": ["CollapsiblePrimitive"]
+  },
+  "slots": {
+    "collapsible-trigger": {
+      "added": ["cursor-pointer"]
+    }
+  },
+  "text": {
+    "added": 1,
+    "removed": 2,
+    "digest": "sha256:b928411d38a3f7b1"
+  }
+}

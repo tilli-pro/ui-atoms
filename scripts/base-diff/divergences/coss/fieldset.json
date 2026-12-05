@@ -1,0 +1,44 @@
+{
+  "id": "fieldset",
+  "source": "coss",
+  "base": ".coss-base/fieldset.tsx",
+  "ours": "packages/ui-atoms/src/components/fieldset/index.tsx",
+  "disposition": "keep-ours",
+  "reapply": ["FST-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 6,
+    "explained": 0,
+    "exports": 7,
+    "moved": 0,
+    "text": "+40 -9"
+  },
+  "exports": {
+    "added": [
+      "FieldsetLegendPrimitive",
+      "fieldsetLegendVariants",
+      "fieldsetVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "FieldsetLegendPrimitiveProps",
+      "FieldsetLegendProps",
+      "FieldsetPrimitiveProps",
+      "FieldsetProps"
+    ]
+  },
+  "slots": {
+    "fieldset": {
+      "added": ["flex", "flex-col", "gap-6", "min-w-0", "w-full"]
+    },
+    "fieldset-legend": {
+      "removed": ["text-foreground"]
+    }
+  },
+  "text": {
+    "added": 40,
+    "removed": 9,
+    "digest": "sha256:162104eb143d2aba"
+  }
+}

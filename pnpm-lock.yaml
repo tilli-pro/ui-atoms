@@ -9,6 +9,12 @@ catalogs:
     '@arethetypeswrong/cli':
       specifier: 0.18.5
       version: 0.18.5
+    '@babel/parser':
+      specifier: 7.29.15
+      version: 7.29.15
+    '@babel/types':
+      specifier: 7.29.15
+      version: 7.29.15
     '@base-ui/react':
       specifier: 1.9.0
       version: 1.9.0
@@ -170,6 +176,12 @@ importers:
 
   .:
     devDependencies:
+      '@babel/parser':
+        specifier: 'catalog:'
+        version: 7.29.15
+      '@babel/types':
+        specifier: 'catalog:'
+        version: 7.29.15
       '@biomejs/biome':
         specifier: 'catalog:'
         version: 2.5.6

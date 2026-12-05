@@ -1,0 +1,81 @@
+{
+  "id": "context-menu",
+  "source": "coss",
+  "base": ".coss-base/context-menu.tsx",
+  "ours": "packages/ui-atoms/src/components/context-menu/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "reapply": ["CTX-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 5,
+    "explained": 0,
+    "exports": 41,
+    "moved": 0,
+    "text": "+287 -151"
+  },
+  "exports": {
+    "added": [
+      "ContextMenuCheckboxItemPrimitive",
+      "ContextMenuGroupLabelPrimitive",
+      "ContextMenuItemPrimitive",
+      "ContextMenuLinkItemPrimitive",
+      "ContextMenuPopupPrimitive",
+      "ContextMenuRadioItemPrimitive",
+      "ContextMenuSeparatorPrimitive",
+      "ContextMenuShortcutPrimitive",
+      "ContextMenuSubTriggerPrimitive",
+      "contextMenuCheckboxItemVariants",
+      "contextMenuGroupLabelVariants",
+      "contextMenuItemVariants",
+      "contextMenuPopupVariants",
+      "contextMenuRadioItemVariants",
+      "contextMenuSeparatorVariants",
+      "contextMenuShortcutVariants",
+      "contextMenuSubTriggerVariants"
+    ],
+    "removed": ["ContextMenuPrimitive"]
+  },
+  "types": {
+    "added": [
+      "ContextMenuCheckboxItemPrimitiveProps",
+      "ContextMenuCheckboxItemProps",
+      "ContextMenuGroupLabelPrimitiveProps",
+      "ContextMenuGroupLabelProps",
+      "ContextMenuGroupProps",
+      "ContextMenuItemPrimitiveProps",
+      "ContextMenuItemProps",
+      "ContextMenuLinkItemPrimitiveProps",
+      "ContextMenuLinkItemProps",
+      "ContextMenuPopupPrimitiveProps",
+      "ContextMenuPopupProps",
+      "ContextMenuRadioGroupProps",
+      "ContextMenuRadioItemPrimitiveProps",
+      "ContextMenuRadioItemProps",
+      "ContextMenuSeparatorPrimitiveProps",
+      "ContextMenuSeparatorProps",
+      "ContextMenuShortcutPrimitiveProps",
+      "ContextMenuShortcutProps",
+      "ContextMenuSubPopupProps",
+      "ContextMenuSubProps",
+      "ContextMenuSubTriggerPrimitiveProps",
+      "ContextMenuSubTriggerProps",
+      "ContextMenuTriggerProps"
+    ]
+  },
+  "slots": {
+    "context-menu-popup": {
+      "added": [
+        "data-ending-style:opacity-0",
+        "data-ending-style:scale-98",
+        "data-starting-style:opacity-0",
+        "data-starting-style:scale-98",
+        "transition-[scale,opacity]"
+      ]
+    }
+  },
+  "text": {
+    "added": 287,
+    "removed": 151,
+    "digest": "sha256:529acd4060a37abc"
+  }
+}

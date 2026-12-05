@@ -1,0 +1,52 @@
+{
+  "id": "carousel",
+  "source": "shadcn",
+  "base": ".shadcn-base/carousel.tsx",
+  "ours": "packages/ui-atoms/src/components/carousel/index.tsx",
+  "disposition": "keep-ours",
+  "reapply": ["CAR-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 14,
+    "explained": 0,
+    "exports": 1,
+    "moved": 0,
+    "text": "+9 -24"
+  },
+  "exports": {
+    "removed": ["useCarousel"]
+  },
+  "slots": {
+    "carousel-next": {
+      "added": ["-translate-y-1/2", "size-8", "top-1/2"],
+      "removed": ["inset-y-0", "my-auto", "touch-manipulation"],
+      "variants": {
+        "orientation=horizontal": {
+          "added": ["-translate-y-1/2", "top-1/2"],
+          "removed": ["inset-y-0", "my-auto"]
+        }
+      }
+    },
+    "carousel-next > IconPlaceholder": {
+      "removed": ["cn-rtl-flip"]
+    },
+    "carousel-previous": {
+      "added": ["-translate-y-1/2", "size-8", "top-1/2"],
+      "removed": ["inset-y-0", "my-auto", "touch-manipulation"],
+      "variants": {
+        "orientation=horizontal": {
+          "added": ["-translate-y-1/2", "top-1/2"],
+          "removed": ["inset-y-0", "my-auto"]
+        }
+      }
+    },
+    "carousel-previous > IconPlaceholder": {
+      "removed": ["cn-rtl-flip"]
+    }
+  },
+  "text": {
+    "added": 9,
+    "removed": 24,
+    "digest": "sha256:3c0008f7fda8d680"
+  }
+}

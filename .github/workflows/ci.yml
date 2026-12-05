@@ -53,6 +53,9 @@ jobs:
       # pull request until a full refresh (which itself needs a green pull request) lands.
       - run: pnpm fetch-coss --check --offline
       - run: pnpm fetch-shadcn --check --offline
+      # Each component's residual divergence from its pinned base, recomputed offline
+      # and compared with the committed record under scripts/base-diff/divergences/.
+      - run: pnpm base-diff --check
       - run: pnpm build
       - run: pnpm typecheck
       - run: pnpm lint

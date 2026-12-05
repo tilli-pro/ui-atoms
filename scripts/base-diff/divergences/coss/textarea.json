@@ -1,0 +1,31 @@
+{
+  "id": "textarea",
+  "source": "coss",
+  "base": ".coss-base/textarea.tsx",
+  "ours": "packages/ui-atoms/src/components/textarea/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 6,
+    "moved": 0,
+    "text": "+66 -28"
+  },
+  "exports": {
+    "added": [
+      "TextareaPrimitive",
+      "textareaControlVariants",
+      "textareaVariants"
+    ],
+    "removed": ["FieldPrimitive"]
+  },
+  "types": {
+    "added": ["TextareaPrimitiveProps", "TextareaSize"]
+  },
+  "text": {
+    "added": 66,
+    "removed": 28,
+    "digest": "sha256:ca7025e0ab7643ad"
+  }
+}

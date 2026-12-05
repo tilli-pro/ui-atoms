@@ -1,0 +1,64 @@
+{
+  "id": "tabs",
+  "source": "coss",
+  "base": ".coss-base/tabs.tsx",
+  "ours": "packages/ui-atoms/src/components/tabs/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["TAB-2"],
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 1,
+    "explained": 3,
+    "exports": 16,
+    "moved": 0,
+    "text": "+122 -58"
+  },
+  "exports": {
+    "added": [
+      "TabsListPrimitive",
+      "TabsPanelPrimitive",
+      "TabsTabPrimitive",
+      "tabsIndicatorVariants",
+      "tabsListVariants",
+      "tabsPanelVariants",
+      "tabsTabVariants",
+      "tabsVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "TabsListPrimitiveProps",
+      "TabsListProps",
+      "TabsPanelPrimitiveProps",
+      "TabsPanelProps",
+      "TabsPrimitiveProps",
+      "TabsProps",
+      "TabsTabPrimitiveProps",
+      "TabsTabProps"
+    ]
+  },
+  "slots": {
+    "tabs-list": {
+      "removed": ["text-muted-foreground/72"],
+      "variants": {
+        "variant=default": {
+          "added": ["text-muted-foreground"],
+          "removed": ["text-muted-foreground/72"]
+        }
+      }
+    },
+    "tabs-tab": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["text-sm"],
+        "removed": ["sm:text-sm", "text-base"]
+      }
+    }
+  },
+  "text": {
+    "added": 122,
+    "removed": 58,
+    "digest": "sha256:96b6a3401295307c"
+  }
+}

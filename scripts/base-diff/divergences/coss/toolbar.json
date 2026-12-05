@@ -1,0 +1,29 @@
+{
+  "id": "toolbar",
+  "source": "coss",
+  "base": ".coss-base/toolbar.tsx",
+  "ours": "packages/ui-atoms/src/components/toolbar/index.tsx",
+  "disposition": "measure-first",
+  "shape": "house",
+  "summary": {
+    "unexplained": 2,
+    "explained": 0,
+    "exports": 1,
+    "moved": 0,
+    "text": "+1 -2"
+  },
+  "exports": {
+    "removed": ["ToolbarPrimitive"]
+  },
+  "slots": {
+    "toolbar": {
+      "added": ["bg-clip-padding"],
+      "removed": ["not-dark:bg-clip-padding"]
+    }
+  },
+  "text": {
+    "added": 1,
+    "removed": 2,
+    "digest": "sha256:e3b3be702b4515f3"
+  }
+}

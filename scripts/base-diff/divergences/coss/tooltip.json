@@ -1,0 +1,28 @@
+{
+  "id": "tooltip",
+  "source": "coss",
+  "base": ".coss-base/tooltip.tsx",
+  "ours": "packages/ui-atoms/src/components/tooltip/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["TIP-1", "TIP-3"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 6,
+    "moved": 0,
+    "text": "+30 -22"
+  },
+  "exports": {
+    "added": ["TooltipPopupPrimitive", "tooltipPopupVariants"],
+    "removed": ["TooltipContent", "TooltipPrimitive"]
+  },
+  "types": {
+    "added": ["TooltipPopupPrimitiveProps", "TooltipPopupProps"]
+  },
+  "text": {
+    "added": 30,
+    "removed": 22,
+    "digest": "sha256:15b8f697d30ff259"
+  }
+}

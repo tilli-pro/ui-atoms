@@ -1,0 +1,26 @@
+{
+  "id": "label",
+  "source": "coss",
+  "base": ".coss-base/label.tsx",
+  "ours": "packages/ui-atoms/src/components/label/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 4,
+    "moved": 0,
+    "text": "+18 -11"
+  },
+  "exports": {
+    "added": ["LabelPrimitive", "labelVariants"]
+  },
+  "types": {
+    "added": ["LabelPrimitiveProps", "LabelProps"]
+  },
+  "text": {
+    "added": 18,
+    "removed": 11,
+    "digest": "sha256:9d027fc9b18ee323"
+  }
+}

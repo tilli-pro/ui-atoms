@@ -1,0 +1,46 @@
+{
+  "id": "pagination",
+  "source": "coss",
+  "base": ".coss-base/pagination.tsx",
+  "ours": "packages/ui-atoms/src/components/pagination/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 18,
+    "moved": 0,
+    "text": "+109 -49"
+  },
+  "exports": {
+    "added": [
+      "PaginationContentPrimitive",
+      "PaginationEllipsisPrimitive",
+      "PaginationLinkPrimitive",
+      "PaginationPrimitive",
+      "paginationContentVariants",
+      "paginationEllipsisVariants",
+      "paginationStepVariants",
+      "paginationVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "PaginationContentPrimitiveProps",
+      "PaginationContentProps",
+      "PaginationEllipsisPrimitiveProps",
+      "PaginationEllipsisProps",
+      "PaginationItemProps",
+      "PaginationLinkPrimitiveProps",
+      "PaginationNextProps",
+      "PaginationPreviousProps",
+      "PaginationPrimitiveProps",
+      "PaginationProps"
+    ]
+  },
+  "text": {
+    "added": 109,
+    "removed": 49,
+    "digest": "sha256:cd2b9270d4e47972"
+  }
+}

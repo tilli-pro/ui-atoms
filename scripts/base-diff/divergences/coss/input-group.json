@@ -1,0 +1,40 @@
+{
+  "id": "input-group",
+  "source": "coss",
+  "base": ".coss-base/input-group.tsx",
+  "ours": "packages/ui-atoms/src/components/input-group/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 12,
+    "moved": 0,
+    "text": "+63 -30"
+  },
+  "exports": {
+    "added": [
+      "InputGroupAddonPrimitive",
+      "InputGroupPrimitive",
+      "inputGroupAddonVariants",
+      "inputGroupTextVariants",
+      "inputGroupVariants"
+    ]
+  },
+  "types": {
+    "added": [
+      "InputGroupAddonPrimitiveProps",
+      "InputGroupAddonProps",
+      "InputGroupInputProps",
+      "InputGroupPrimitiveProps",
+      "InputGroupProps",
+      "InputGroupTextProps",
+      "InputGroupTextareaProps"
+    ]
+  },
+  "text": {
+    "added": 63,
+    "removed": 30,
+    "digest": "sha256:663b40bffc5577b9"
+  }
+}

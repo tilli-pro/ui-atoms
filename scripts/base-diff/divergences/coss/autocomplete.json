@@ -1,0 +1,149 @@
+{
+  "id": "autocomplete",
+  "source": "coss",
+  "base": ".coss-base/autocomplete.tsx",
+  "ours": "packages/ui-atoms/src/components/autocomplete/index.tsx",
+  "disposition": "merge-selectively",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 4,
+    "explained": 30,
+    "exports": 47,
+    "moved": 0,
+    "text": "+306 -160"
+  },
+  "exports": {
+    "added": [
+      "AutocompleteClearPrimitive",
+      "AutocompleteEmptyPrimitive",
+      "AutocompleteGroupLabelPrimitive",
+      "AutocompleteGroupPrimitive",
+      "AutocompleteInputPrimitive",
+      "AutocompleteItemPrimitive",
+      "AutocompleteListPrimitive",
+      "AutocompletePopupPrimitive",
+      "AutocompleteSeparatorPrimitive",
+      "AutocompleteStatusPrimitive",
+      "autocompleteAffordanceVariants",
+      "autocompleteClearVariants",
+      "autocompleteEmptyVariants",
+      "autocompleteGroupLabelVariants",
+      "autocompleteGroupVariants",
+      "autocompleteInputGroupVariants",
+      "autocompleteInputVariants",
+      "autocompleteItemVariants",
+      "autocompleteListVariants",
+      "autocompletePopupFrameVariants",
+      "autocompleteSeparatorVariants",
+      "autocompleteStartAddonVariants",
+      "autocompleteStatusVariants"
+    ],
+    "removed": ["AutocompletePrimitive"]
+  },
+  "types": {
+    "added": [
+      "AutocompleteClearPrimitiveProps",
+      "AutocompleteClearProps",
+      "AutocompleteEmptyPrimitiveProps",
+      "AutocompleteEmptyProps",
+      "AutocompleteGroupLabelPrimitiveProps",
+      "AutocompleteGroupLabelProps",
+      "AutocompleteGroupPrimitiveProps",
+      "AutocompleteGroupProps",
+      "AutocompleteInputPrimitiveProps",
+      "AutocompleteInputProps",
+      "AutocompleteItemPrimitiveProps",
+      "AutocompleteItemProps",
+      "AutocompleteListPrimitiveProps",
+      "AutocompleteListProps",
+      "AutocompletePopupPrimitiveProps",
+      "AutocompletePopupProps",
+      "AutocompleteRowProps",
+      "AutocompleteSeparatorPrimitiveProps",
+      "AutocompleteSeparatorProps",
+      "AutocompleteSize",
+      "AutocompleteStatusPrimitiveProps",
+      "AutocompleteStatusProps",
+      "AutocompleteTriggerProps"
+    ]
+  },
+  "slots": {
+    "autocomplete-clear": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "size-7"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "size-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:size-7"
+        ]
+      }
+    },
+    "autocomplete-empty": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["text-sm"],
+        "removed": ["sm:text-sm", "text-base"]
+      }
+    },
+    "autocomplete-input": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": [
+          "*:data-[slot=autocomplete-input]:ps-[calc(--spacing(8)-1px)]",
+          "data-[size=sm]:*:data-[slot=autocomplete-input]:ps-[calc(--spacing(7)-1px)]"
+        ],
+        "removed": [
+          "*:data-[slot=autocomplete-input]:ps-[calc(--spacing(8.5)-1px)]",
+          "data-[size=sm]:*:data-[slot=autocomplete-input]:ps-[calc(--spacing(7.5)-1px)]",
+          "sm:*:data-[slot=autocomplete-input]:ps-[calc(--spacing(8)-1px)]",
+          "sm:data-[size=sm]:*:data-[slot=autocomplete-input]:ps-[calc(--spacing(7)-1px)]"
+        ]
+      }
+    },
+    "autocomplete-item": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["min-h-7", "text-sm"],
+        "removed": ["min-h-8", "sm:min-h-7", "sm:text-sm", "text-base"]
+      }
+    },
+    "autocomplete-positioner > span": {
+      "added": [
+        "has-data-ending-style:opacity-0",
+        "has-data-ending-style:scale-98",
+        "has-data-starting-style:opacity-0",
+        "has-data-starting-style:scale-98"
+      ]
+    },
+    "autocomplete-start-addon": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "sm:[&_svg:not([class*='size-'])]:size-4"
+        ]
+      }
+    },
+    "autocomplete-trigger": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": ["[&_svg:not([class*='size-'])]:size-4", "size-7"],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "size-8",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:size-7"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 306,
+    "removed": 160,
+    "digest": "sha256:a57759d097ce0eb3"
+  }
+}

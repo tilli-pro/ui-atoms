@@ -1,0 +1,51 @@
+{
+  "id": "toggle",
+  "source": "coss",
+  "base": ".coss-base/toggle.tsx",
+  "ours": "packages/ui-atoms/src/components/toggle/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "rules": ["size-ramp-holdback"],
+  "summary": {
+    "unexplained": 0,
+    "explained": 16,
+    "exports": 2,
+    "moved": 0,
+    "text": "+19 -18"
+  },
+  "types": {
+    "added": ["TogglePrimitiveProps", "ToggleProps"]
+  },
+  "slots": {
+    "toggle": {
+      "explained": {
+        "rule": "size-ramp-holdback",
+        "added": [
+          "[&_svg:not([class*='size-'])]:size-4",
+          "h-7",
+          "min-w-7",
+          "text-sm"
+        ],
+        "removed": [
+          "[&_svg:not([class*='size-'])]:size-4.5",
+          "h-10",
+          "min-w-10",
+          "sm:[&_svg:not([class*='size-'])]:size-4",
+          "sm:h-7",
+          "sm:h-8",
+          "sm:h-9",
+          "sm:min-w-7",
+          "sm:min-w-8",
+          "sm:min-w-9",
+          "sm:text-sm",
+          "text-base"
+        ]
+      }
+    }
+  },
+  "text": {
+    "added": 19,
+    "removed": 18,
+    "digest": "sha256:39b836955b949e68"
+  }
+}

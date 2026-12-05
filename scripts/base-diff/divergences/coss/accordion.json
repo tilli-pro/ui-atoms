@@ -1,0 +1,47 @@
+{
+  "id": "accordion",
+  "source": "coss",
+  "base": ".coss-base/accordion.tsx",
+  "ours": "packages/ui-atoms/src/components/accordion/index.tsx",
+  "disposition": "merge-selectively",
+  "reapply": ["ACC-2"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 15,
+    "moved": 1,
+    "text": "+79 -22"
+  },
+  "exports": {
+    "added": [
+      "AccordionItemPrimitive",
+      "AccordionPanelPrimitive",
+      "AccordionTriggerPrimitive",
+      "accordionItemVariants",
+      "accordionPanelVariants",
+      "accordionTriggerVariants"
+    ],
+    "removed": ["AccordionPrimitive"]
+  },
+  "types": {
+    "added": [
+      "AccordionHeadingLevel",
+      "AccordionItemPrimitiveProps",
+      "AccordionItemProps",
+      "AccordionPanelPrimitiveProps",
+      "AccordionPanelProps",
+      "AccordionProps",
+      "AccordionTriggerPrimitiveProps",
+      "AccordionTriggerProps"
+    ]
+  },
+  "moved": {
+    "@AccordionTrigger > Accordion.Header": "@AccordionTriggerPrimitive > Accordion.Header"
+  },
+  "text": {
+    "added": 79,
+    "removed": 22,
+    "digest": "sha256:29522b7634f870bf"
+  }
+}

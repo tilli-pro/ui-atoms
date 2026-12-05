@@ -1,0 +1,63 @@
+{
+  "id": "command",
+  "source": "coss",
+  "base": ".coss-base/command.tsx",
+  "ours": "packages/ui-atoms/src/components/command/index.tsx",
+  "disposition": "adopt",
+  "reapply": ["CMD-2"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 34,
+    "moved": 0,
+    "text": "+156 -109"
+  },
+  "exports": {
+    "added": [
+      "CommandDialogBackdropPrimitive",
+      "CommandDialogPopupPrimitive",
+      "CommandDialogViewportPrimitive",
+      "commandDialogBackdropVariants",
+      "commandDialogPopupVariants",
+      "commandDialogViewportVariants",
+      "commandEmptyVariants",
+      "commandFooterVariants",
+      "commandInputFrameVariants",
+      "commandInputVariants",
+      "commandItemVariants",
+      "commandListVariants",
+      "commandPanelVariants",
+      "commandSeparatorVariants",
+      "commandShortcutVariants"
+    ],
+    "removed": ["CommandDialogPrimitive"]
+  },
+  "types": {
+    "added": [
+      "CommandDialogBackdropPrimitiveProps",
+      "CommandDialogBackdropProps",
+      "CommandDialogPopupPrimitiveProps",
+      "CommandDialogPopupProps",
+      "CommandDialogTriggerProps",
+      "CommandDialogViewportPrimitiveProps",
+      "CommandDialogViewportProps",
+      "CommandEmptyProps",
+      "CommandFooterProps",
+      "CommandGroupLabelProps",
+      "CommandGroupProps",
+      "CommandInputProps",
+      "CommandItemProps",
+      "CommandListProps",
+      "CommandPanelProps",
+      "CommandProps",
+      "CommandSeparatorProps",
+      "CommandShortcutProps"
+    ]
+  },
+  "text": {
+    "added": 156,
+    "removed": 109,
+    "digest": "sha256:bd687032af244f5a"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "form",
+  "source": "coss",
+  "base": ".coss-base/form.tsx",
+  "ours": "packages/ui-atoms/src/components/form/index.tsx",
+  "disposition": "take-upstream-wholesale",
+  "reapply": ["FRM-1"],
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 3,
+    "moved": 0,
+    "text": "+15 -3"
+  },
+  "exports": {
+    "added": ["formVariants"]
+  },
+  "types": {
+    "added": ["FormPrimitiveProps", "FormProps"]
+  },
+  "text": {
+    "added": 15,
+    "removed": 3,
+    "digest": "sha256:34c282966f6b5793"
+  }
+}

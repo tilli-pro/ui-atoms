@@ -1,0 +1,36 @@
+{
+  "id": "skeleton",
+  "source": "coss",
+  "base": ".coss-base/skeleton.tsx",
+  "ours": "packages/ui-atoms/src/components/skeleton/index.tsx",
+  "disposition": "keep-ours",
+  "shape": "house",
+  "summary": {
+    "unexplained": 2,
+    "explained": 0,
+    "exports": 4,
+    "moved": 0,
+    "text": "+17 -8"
+  },
+  "exports": {
+    "added": ["SkeletonPrimitive", "skeletonVariants"]
+  },
+  "types": {
+    "added": ["SkeletonPrimitiveProps", "SkeletonProps"]
+  },
+  "slots": {
+    "skeleton": {
+      "added": [
+        "[background:linear-gradient(120deg,transparent_40%,var(--skeleton-highlight),transparent_60%)_var(--color-muted)_0_0_/_200%_100%_fixed]"
+      ],
+      "removed": [
+        "[background:linear-gradient(120deg,transparent_40%,var(--skeleton-highlight),transparent_60%)_var(--color-muted)_0_0/200%_100%_fixed]"
+      ]
+    }
+  },
+  "text": {
+    "added": 17,
+    "removed": 8,
+    "digest": "sha256:d8f6c952f29d45a7"
+  }
+}

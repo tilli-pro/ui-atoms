@@ -1,0 +1,44 @@
+{
+  "id": "popover",
+  "source": "coss",
+  "base": ".coss-base/popover.tsx",
+  "ours": "packages/ui-atoms/src/components/popover/index.tsx",
+  "disposition": "take-with-token-remap",
+  "shape": "house",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 16,
+    "moved": 0,
+    "text": "+109 -59"
+  },
+  "exports": {
+    "added": [
+      "PopoverDescriptionPrimitive",
+      "PopoverPopupPrimitive",
+      "PopoverTitlePrimitive",
+      "popoverDescriptionVariants",
+      "popoverPopupVariants",
+      "popoverTitleVariants",
+      "popoverViewportVariants"
+    ],
+    "removed": ["PopoverPrimitive"]
+  },
+  "types": {
+    "added": [
+      "PopoverCloseProps",
+      "PopoverDescriptionPrimitiveProps",
+      "PopoverDescriptionProps",
+      "PopoverPopupPrimitiveProps",
+      "PopoverPopupProps",
+      "PopoverTitlePrimitiveProps",
+      "PopoverTitleProps",
+      "PopoverTriggerProps"
+    ]
+  },
+  "text": {
+    "added": 109,
+    "removed": 59,
+    "digest": "sha256:55ba185f06c673e9"
+  }
+}

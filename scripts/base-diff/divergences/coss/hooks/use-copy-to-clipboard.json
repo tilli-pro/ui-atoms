@@ -1,0 +1,20 @@
+{
+  "id": "hooks/use-copy-to-clipboard",
+  "source": "coss",
+  "base": ".coss-base/hooks/use-copy-to-clipboard.ts",
+  "ours": "packages/ui-atoms/src/hooks/use-copy-to-clipboard.ts",
+  "disposition": "take-upstream-wholesale",
+  "shape": "wholesale",
+  "summary": {
+    "unexplained": 0,
+    "explained": 0,
+    "exports": 0,
+    "moved": 0,
+    "text": "+0 -0"
+  },
+  "text": {
+    "added": 0,
+    "removed": 0,
+    "digest": "sha256:e3b0c44298fc1c14"
+  }
+}
