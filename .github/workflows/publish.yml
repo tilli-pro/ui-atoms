@@ -46,8 +46,8 @@ jobs:
       # GitHub parks the workflows of a pull request created with the run's own GITHUB_TOKEN
       # as "action_required" until someone approves them. A pull request opened with a GitHub
       # App's installation token starts its checks by itself, and no person's token is
-      # stored: this one is minted per run, expires within the hour and, with no `owner` or
-      # `repositories`, covers this repository alone.
+      # stored: this one is minted per run, expires within the hour, covers this repository alone (no `owner`
+      # or `repositories`) and is narrowed to the two permissions listed below.
       - name: Release App token for the version pull request
         id: app-token
         if: env.HAS_RELEASE_APP == 'true'
@@ -55,6 +55,11 @@ jobs:
         with:
           client-id: ${{ secrets.TIBO_CI_APP_CLIENT_ID }}
           private-key: ${{ secrets.TIBO_CI_APP_PRIVATE_KEY }}
+          # Only what the step below does with it, not everything the installation may:
+          # push the version branch and the release tags, create releases, and open and
+          # update the version pull request.
+          permission-contents: write
+          permission-pull-requests: write
       - name: Version pull request or publish
         uses: changesets/action@v2.1.2
         with:
