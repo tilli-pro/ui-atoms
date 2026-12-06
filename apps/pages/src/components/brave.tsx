@@ -20,41 +20,46 @@ export const Brave: React.FC = () => {
         description: description,
         timeout: 2000,
         type: theme === "light" ? "warning" : "success",
+        priority: theme === "light" ? "high" : "low",
       });
     },
   );
 
   const onAttributeChange = React.useEffectEvent(
     (mutations: MutationRecord[]) => {
-      toastManager.add({
-        id: "mutation-observed",
-        title: "What changed?",
-        description: (
-          <code className="text-xs">
-            {JSON.stringify(
-              mutations
-                .filter((m) => m.attributeName)
-                .map((m) => [
-                  m.attributeName,
-                  `${m.oldValue} => ${m.target instanceof HTMLElement ? m.target.getAttribute(m.attributeName as string) : ""}`,
-                ]),
-            )}
-          </code>
-        ),
-        actionProps: {
-          children: "Undo",
-          onClick: () => {
-            mutations.forEach((m) => {
-              if (m.attributeName && m.oldValue !== null)
-                (m.target as HTMLElement)?.setAttribute(
-                  m.attributeName,
-                  m.oldValue,
-                );
-            });
+      if (
+        mutations.filter((m) => m.attributeName !== "data-theme").length > 0
+      ) {
+        toastManager.add({
+          id: "mutation-observed",
+          title: "What changed?",
+          description: (
+            <code className="text-xs">
+              {JSON.stringify(
+                mutations
+                  .filter((m) => m.attributeName)
+                  .map((m) => [
+                    m.attributeName,
+                    `${m.oldValue} => ${m.target instanceof HTMLElement ? m.target.getAttribute(m.attributeName as string) : ""}`,
+                  ]),
+              )}
+            </code>
+          ),
+          actionProps: {
+            children: "Undo",
+            onClick: () => {
+              mutations.forEach((m) => {
+                if (m.attributeName && m.oldValue !== null)
+                  (m.target as HTMLElement)?.setAttribute(
+                    m.attributeName,
+                    m.oldValue,
+                  );
+              });
+            },
           },
-        },
-        type: "info",
-      });
+          type: "info",
+        });
+      }
     },
   );
 
