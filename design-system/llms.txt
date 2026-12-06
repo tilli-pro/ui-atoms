@@ -1,6 +1,6 @@
 # tilli ui-atoms design system
 
-> React 19 + Tailwind CSS v4 components on Base UI (@tilli.dev/ui-atoms 1.4.0) with the tilli (default), neutral, nudge and beacon themes. Generated from the source of https://github.com/tilli-pro/ui-atoms; every file below is plain text.
+> React 19 + Tailwind CSS v4 components on Base UI (@tilli.dev/ui-atoms 1.4.1) with the tilli (default), neutral, nudge and beacon themes. Generated from the source of https://github.com/tilli-pro/ui-atoms; every file below is plain text.
 
 Start with the README, then the guidelines and a component's page before using it.
 
