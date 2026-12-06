@@ -3,7 +3,7 @@
 
 # tilli ui-atoms design system
 
-The design system of [`@tilli.dev/ui-atoms`](https://github.com/tilli-pro/ui-atoms) 1.4.0 and `@tilli.dev/themes` 1.1.0, generated from this repository's source by `pnpm design-system`: tokens from the theme stylesheets, components from their source and emitted types, examples from the Storybook stories. Public copy: https://tilli-pro.github.io/ui-atoms/design-system/ (plain-text index: [llms.txt](llms.txt)).
+The design system of [`@tilli.dev/ui-atoms`](https://github.com/tilli-pro/ui-atoms) 1.4.1 and `@tilli.dev/themes` 1.1.0, generated from this repository's source by `pnpm design-system`: tokens from the theme stylesheets, components from their source and emitted types, examples from the Storybook stories. Public copy: https://tilli-pro.github.io/ui-atoms/design-system/ (plain-text index: [llms.txt](llms.txt)).
 
 ## How Claude should use it
 
