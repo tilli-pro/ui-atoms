@@ -30,7 +30,7 @@ The design system of [`@tilli.dev/ui-atoms`](https://github.com/tilli-pro/ui-ato
 </html>
 ```
 
-Stylesheets: [`css/tilli.css`](css/tilli.css) (314 KB), [`css/neutral.css`](css/neutral.css) (313 KB), [`css/nudge.css`](css/nudge.css) (314 KB), [`css/beacon.css`](css/beacon.css) (328 KB). Each is that theme's own entry file compiled with every class the components and stories use. Switch with `data-theme="dark"` and `data-contrast="high"` on `<html>`. Fonts: the package ships none; the public site uses Sora, DM Sans and DM Mono from Google Fonts (see tokens.md).
+Stylesheets: [`css/tilli.css`](css/tilli.css) (313 KB), [`css/neutral.css`](css/neutral.css) (313 KB), [`css/nudge.css`](css/nudge.css) (313 KB), [`css/beacon.css`](css/beacon.css) (328 KB). Each is that theme's own entry file compiled with every class the components and stories use. Switch with `data-theme="dark"` and `data-contrast="high"` on `<html>`. Fonts: the package ships none; the public site uses Sora, DM Sans and DM Mono from Google Fonts (see tokens.md).
 
 ## React in one page: a starting point
 
