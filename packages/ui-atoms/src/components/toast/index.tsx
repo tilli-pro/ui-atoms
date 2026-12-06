@@ -19,10 +19,10 @@ import { buttonVariants } from "../button/index.js";
 // props types, the per-position exit direction and the
 // `data-behind:not-data-expanded:` fix all arrive with the base.
 //
-// TST-4 is half here and half in `src/styles.css`: `upsertReplayClassName()` is
-// the base's, but coss keeps the four `animate-toast-*` keyframes outside the
-// registry, so they are authored in our sheet. This is the one place the pinned
-// base is incomplete.
+// TST-4 is half here and half in `src/styles/core.css`: `upsertReplayClassName()`
+// is the base's, and the four `animate-toast-*` keyframes it names are not in
+// the component file: coss ships them as the registry item's `css`, so they are
+// copied into our sheet.
 
 const TOAST_ICONS = {
   error: CircleAlertIcon,
