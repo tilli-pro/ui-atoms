@@ -7,6 +7,9 @@
     "build": "vite build",
     "dev": "vite",
     "lint": "biome check .",
+    "serve:design-system": "http-server ../../design-system -p 6008 -s",
+    "serve:playground": "http-server ../playground/dist -p 6009 -s",
+    "serve:storybook": "http-server ../storybook/storybook-static -p 6010 -s",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
@@ -23,6 +26,7 @@
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
+    "http-server": "catalog:",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:"

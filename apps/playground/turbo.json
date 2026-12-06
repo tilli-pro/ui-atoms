@@ -1,0 +1,6 @@
+{
+  "extends": ["//"],
+  "tasks": {
+    "serve": { "env": ["BASE_URL"], "dependsOn": ["build"] }
+  }
+}

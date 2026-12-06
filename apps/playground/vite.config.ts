@@ -43,13 +43,16 @@ function recipeParity(): Plugin {
   };
 }
 
-export default defineConfig({
+export default defineConfig(() => ({
   // Relative asset URLs: the build is served from a sub-path on GitHub Pages.
   base: "./",
   plugins: [react(), tailwindcss(), recipeParity()],
+  server: {
+    port: 5172,
+  },
   test: {
     environment: "jsdom",
     setupFiles: ["./__tests__/helpers/setup-tests.ts"],
     include: ["__tests__/**/*.test.{ts,tsx}"],
   },
-});
+}));

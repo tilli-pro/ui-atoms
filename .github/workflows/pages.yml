@@ -38,7 +38,7 @@ jobs:
         env:
           # apps/pages is built for the path the site is served under; the
           # Storybook and the playground builds are path-independent.
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          BASE_URL: ${{ steps.pages.outputs.base_path }}/
       - name: assemble site
         run: |
           mkdir -p _site

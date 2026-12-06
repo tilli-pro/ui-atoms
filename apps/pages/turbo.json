@@ -1,6 +1,23 @@
 {
   "extends": ["//"],
   "tasks": {
-    "build": { "env": ["BASE_PATH"] }
+    "build": { "env": ["BASE_URL"] },
+    "dev": {
+      "env": ["BASE_URL"],
+      "interactive": true,
+      "with": ["serve:playground", "serve:storybook", "serve:design-system"],
+      "cache": false
+    },
+    "serve:playground": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["playground#build"]
+    },
+    "serve:storybook": {
+      "cache": false,
+      "persistent": true,
+      "dependsOn": ["storybook#build"]
+    },
+    "serve:design-system": { "cache": false, "persistent": true }
   }
 }
