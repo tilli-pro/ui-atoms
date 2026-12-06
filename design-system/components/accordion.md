@@ -9,6 +9,25 @@
 
 `Accordion` is the `@tilli.dev/ui-atoms/accordion` entry: 4 styled parts built on Base UI's `accordion`.
 
+## Imports and options
+
+```tsx
+import {
+  Accordion,
+  AccordionItem,
+  AccordionPanel,
+  AccordionTrigger,
+} from "@tilli.dev/ui-atoms/accordion";
+
+// Unstyled parts, same entry: AccordionItemPrimitive, AccordionPanelPrimitive, AccordionTriggerPrimitive
+
+// accordionItemVariants (the classes of AccordionItem): one class set, no options
+
+// accordionPanelVariants (the classes of AccordionPanel): one class set, no options
+
+// accordionTriggerVariants (the classes of AccordionTrigger): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

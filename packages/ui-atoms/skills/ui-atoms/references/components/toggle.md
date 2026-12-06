@@ -7,6 +7,18 @@
 
 `Toggle` is the `@tilli.dev/ui-atoms/toggle` entry: 1 styled part built on Base UI's `toggle`.
 
+## Imports and options
+
+```tsx
+import { Toggle } from "@tilli.dev/ui-atoms/toggle";
+
+// Unstyled parts, same entry: TogglePrimitive
+
+// toggleVariants (the classes of Toggle)
+//   size: "default" | "lg" | "sm", default "default"
+//   variant: "default" | "outline", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

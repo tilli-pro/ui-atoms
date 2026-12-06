@@ -7,6 +7,16 @@
 
 `CheckboxGroup` is the `@tilli.dev/ui-atoms/checkbox-group` entry: 1 styled part built on Base UI's `checkbox-group`.
 
+## Imports and options
+
+```tsx
+import { CheckboxGroup } from "@tilli.dev/ui-atoms/checkbox-group";
+
+// Unstyled parts, same entry: CheckboxGroupPrimitive
+
+// checkboxGroupVariants (the classes of CheckboxGroup): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

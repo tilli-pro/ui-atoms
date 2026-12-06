@@ -9,6 +9,18 @@
 
 `Fieldset` is the `@tilli.dev/ui-atoms/fieldset` entry: 2 styled parts built on Base UI's `fieldset`.
 
+## Imports and options
+
+```tsx
+import { Fieldset, FieldsetLegend } from "@tilli.dev/ui-atoms/fieldset";
+
+// Unstyled parts, same entry: FieldsetPrimitive, FieldsetLegendPrimitive
+
+// fieldsetLegendVariants (the classes of FieldsetLegend): one class set, no options
+
+// fieldsetVariants (the classes of Fieldset): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

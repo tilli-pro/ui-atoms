@@ -11,6 +11,12 @@
 
 No upstream counterpart: ours is kept over upstream's (accessibility and radius-token fixes) (package README).
 
+## Imports and options
+
+```tsx
+import { Kbd, KbdGroup } from "@tilli.dev/ui-atoms/kbd";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

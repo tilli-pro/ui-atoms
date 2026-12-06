@@ -7,6 +7,23 @@
 
 `Composer` is the `@tilli.dev/ui-atoms/composer` entry: 10 styled parts built on Base UI's `button`, `popover`.
 
+## Imports and options
+
+```tsx
+import {
+  Composer,
+  ComposerActionGroup,
+  ComposerActions,
+  ComposerInput,
+  ComposerItem,
+  ComposerList,
+  ComposerPopup,
+  ComposerStatus,
+  ComposerSubmit,
+  ComposerToken,
+} from "@tilli.dev/ui-atoms/composer";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

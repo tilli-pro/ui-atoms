@@ -9,6 +9,18 @@
 
 `Switch` is the `@tilli.dev/ui-atoms/switch` entry: 1 styled part built on Base UI's `switch`.
 
+## Imports and options
+
+```tsx
+import { Switch } from "@tilli.dev/ui-atoms/switch";
+
+// Unstyled parts, same entry: SwitchPrimitive
+
+// switchThumbVariants: one class set, no options
+
+// switchVariants (the classes of Switch): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

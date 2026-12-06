@@ -9,6 +9,33 @@
 
 `Frame` is the `@tilli.dev/ui-atoms/frame` entry: 6 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Frame,
+  FrameDescription,
+  FrameFooter,
+  FrameHeader,
+  FramePanel,
+  FrameTitle,
+} from "@tilli.dev/ui-atoms/frame";
+
+// Unstyled parts, same entry: FramePrimitive, FrameDescriptionPrimitive, FrameFooterPrimitive, FrameHeaderPrimitive, FramePanelPrimitive, FrameTitlePrimitive
+
+// frameDescriptionVariants (the classes of FrameDescription): one class set, no options
+
+// frameFooterVariants (the classes of FrameFooter): one class set, no options
+
+// frameHeaderVariants (the classes of FrameHeader): one class set, no options
+
+// framePanelVariants (the classes of FramePanel): one class set, no options
+
+// frameTitleVariants (the classes of FrameTitle): one class set, no options
+
+// frameVariants (the classes of Frame): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -13,6 +13,20 @@
 
 No upstream counterpart: ours is kept over upstream's (accessibility and radius-token fixes) (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Breadcrumb,
+  BreadcrumbEllipsis,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@tilli.dev/ui-atoms/breadcrumb";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

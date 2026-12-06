@@ -7,6 +7,47 @@
 
 `Select` is the `@tilli.dev/ui-atoms/select` entry: 10 styled parts built on Base UI's `select`.
 
+## Imports and options
+
+```tsx
+import {
+  Select,
+  SelectButton,
+  SelectGroup,
+  SelectGroupLabel,
+  SelectItem,
+  SelectLabel,
+  SelectPopup,
+  SelectSeparator,
+  SelectTrigger,
+  SelectValue,
+} from "@tilli.dev/ui-atoms/select";
+
+// Unstyled parts, same entry: SelectPrimitive, SelectItemPrimitive, SelectPopupPrimitive, SelectTriggerPrimitive, SelectValuePrimitive
+
+// selectGroupLabelVariants (the classes of SelectGroupLabel): one class set, no options
+
+// selectItemVariants (the classes of SelectItem): one class set, no options
+
+// selectLabelVariants (the classes of SelectLabel): one class set, no options
+
+// selectListVariants: one class set, no options
+
+// selectPopupChromeVariants: one class set, no options
+
+// selectPopupVariants (the classes of SelectPopup): one class set, no options
+
+// selectScrollArrowVariants
+//   direction: "down" | "up"
+
+// selectSeparatorVariants (the classes of SelectSeparator): one class set, no options
+
+// selectTriggerVariants (the classes of SelectTrigger)
+//   size: "default" | "lg" | "sm", default "default"
+
+// selectValueVariants (the classes of SelectValue): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

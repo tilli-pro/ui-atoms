@@ -15,6 +15,18 @@ Needs the optional peer `embla-carousel-react` (package README).
 
 No upstream counterpart: no coss counterpart; built on `embla-carousel-react` (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@tilli.dev/ui-atoms/carousel";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

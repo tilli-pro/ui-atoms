@@ -7,6 +7,16 @@
 
 `Separator` is the `@tilli.dev/ui-atoms/separator` entry: 1 styled part built on Base UI's `separator`.
 
+## Imports and options
+
+```tsx
+import { Separator } from "@tilli.dev/ui-atoms/separator";
+
+// Unstyled parts, same entry: SeparatorPrimitive
+
+// separatorVariants (the classes of Separator): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -7,6 +7,31 @@
 
 `Avatar` is the `@tilli.dev/ui-atoms/avatar` entry: 5 styled parts built on Base UI's `avatar`.
 
+## Imports and options
+
+```tsx
+import {
+  Avatar,
+  AvatarFallback,
+  AvatarGroup,
+  AvatarGroupCount,
+  AvatarImage,
+} from "@tilli.dev/ui-atoms/avatar";
+
+// Unstyled parts, same entry: AvatarPrimitive, AvatarFallbackPrimitive, AvatarGroupPrimitive, AvatarImagePrimitive
+
+// avatarFallbackVariants (the classes of AvatarFallback): one class set, no options
+
+// avatarGroupCountVariants (the classes of AvatarGroupCount): one class set, no options
+
+// avatarGroupVariants (the classes of AvatarGroup)
+//   topmost: "first" | "last", default "first"
+
+// avatarImageVariants (the classes of AvatarImage): one class set, no options
+
+// avatarVariants (the classes of Avatar): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

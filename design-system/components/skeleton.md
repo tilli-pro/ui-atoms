@@ -9,6 +9,16 @@
 
 `Skeleton` is the `@tilli.dev/ui-atoms/skeleton` entry: 1 styled part.
 
+## Imports and options
+
+```tsx
+import { Skeleton } from "@tilli.dev/ui-atoms/skeleton";
+
+// Unstyled parts, same entry: SkeletonPrimitive
+
+// skeletonVariants (the classes of Skeleton): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

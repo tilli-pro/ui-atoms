@@ -9,6 +9,19 @@
 
 `Input` is the `@tilli.dev/ui-atoms/input` entry: 1 styled part built on Base UI's `input`.
 
+## Imports and options
+
+```tsx
+import { Input } from "@tilli.dev/ui-atoms/input";
+
+// Unstyled parts, same entry: InputPrimitive
+
+// inputControlVariants: one class set, no options
+
+// inputVariants (the classes of Input)
+//   size: "default" | "lg" | "sm", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

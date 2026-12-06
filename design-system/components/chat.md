@@ -13,6 +13,41 @@
 
 Needs the optional peer `motion` (package README).
 
+## Imports and options
+
+```tsx
+import {
+  ChatBubble,
+  ChatBubbleReactions,
+  ChatCollapsibleMessage,
+  ChatConversation,
+  ChatDatePill,
+  ChatDeliveryIndicator,
+  ChatEmptyState,
+  ChatJumpToLatestButton,
+  ChatLoadingState,
+  ChatMemberList,
+  ChatMemberSection,
+  ChatMessage,
+  ChatMessageActionToolbar,
+  ChatMessageAvatar,
+  ChatMessageBubble,
+  ChatMessageContent,
+  ChatMessageFooter,
+  ChatMessageHeader,
+  ChatMessageInfo,
+  ChatMessageLayout,
+  ChatMessageText,
+  ChatReactionChip,
+  ChatReactionPicker,
+  ChatReplyPreview,
+  ChatReplyReference,
+  ChatStatusBar,
+  ChatTypingIndicator,
+  ChatUnreadDivider,
+} from "@tilli.dev/ui-atoms/chat";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

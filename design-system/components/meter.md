@@ -13,6 +13,18 @@
 
 No upstream counterpart: ours is kept over upstream's (accessibility and radius-token fixes) (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Meter,
+  MeterIndicator,
+  MeterLabel,
+  MeterTrack,
+  MeterValue,
+} from "@tilli.dev/ui-atoms/meter";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

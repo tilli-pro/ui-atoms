@@ -21,6 +21,12 @@ Needs the optional peer `motion` (package README).
 
 No upstream counterpart: no coss counterpart (package README).
 
+## Imports and options
+
+```tsx
+import { SpinningText } from "@tilli.dev/ui-atoms/spinning-text";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -9,6 +9,27 @@
 
 `InputGroup` is the `@tilli.dev/ui-atoms/input-group` entry: 5 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  InputGroup,
+  InputGroupAddon,
+  InputGroupInput,
+  InputGroupText,
+  InputGroupTextarea,
+} from "@tilli.dev/ui-atoms/input-group";
+
+// Unstyled parts, same entry: InputGroupPrimitive, InputGroupAddonPrimitive
+
+// inputGroupAddonVariants (the classes of InputGroupAddon)
+//   align: "block-end" | "block-start" | "inline-end" | "inline-start", default "inline-start"
+
+// inputGroupTextVariants (the classes of InputGroupText): one class set, no options
+
+// inputGroupVariants (the classes of InputGroup): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

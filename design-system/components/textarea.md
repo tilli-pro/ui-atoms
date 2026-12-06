@@ -9,6 +9,19 @@
 
 `Textarea` is the `@tilli.dev/ui-atoms/textarea` entry: 1 styled part built on Base UI's `field`.
 
+## Imports and options
+
+```tsx
+import { Textarea } from "@tilli.dev/ui-atoms/textarea";
+
+// Unstyled parts, same entry: TextareaPrimitive
+
+// textareaControlVariants: one class set, no options
+
+// textareaVariants (the classes of Textarea)
+//   size: "default" | "lg" | "sm", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

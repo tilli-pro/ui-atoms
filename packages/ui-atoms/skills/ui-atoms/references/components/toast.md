@@ -7,6 +7,32 @@
 
 `Toast` is the `@tilli.dev/ui-atoms/toast` entry: 2 styled parts built on Base UI's `toast`.
 
+## Imports and options
+
+```tsx
+import { AnchoredToastProvider, ToastProvider } from "@tilli.dev/ui-atoms/toast";
+
+// anchoredToastContentVariants
+//   tooltipStyle: false | true, default false
+
+// anchoredToastPositionerVariants: one class set, no options
+
+// anchoredToastRootVariants
+//   tooltipStyle: false | true, default false
+
+// toastContentVariants: one class set, no options
+
+// toastDescriptionVariants: one class set, no options
+
+// toastIconVariants: one class set, no options
+
+// toastRootVariants: one class set, no options
+
+// toastTitleVariants: one class set, no options
+
+// toastViewportVariants: one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

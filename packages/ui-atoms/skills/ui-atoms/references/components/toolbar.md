@@ -7,6 +7,19 @@
 
 `Toolbar` is the `@tilli.dev/ui-atoms/toolbar` entry: 6 styled parts built on Base UI's `toolbar`.
 
+## Imports and options
+
+```tsx
+import {
+  Toolbar,
+  ToolbarButton,
+  ToolbarGroup,
+  ToolbarInput,
+  ToolbarLink,
+  ToolbarSeparator,
+} from "@tilli.dev/ui-atoms/toolbar";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

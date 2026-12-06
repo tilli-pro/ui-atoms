@@ -7,6 +7,18 @@
 
 `Button` is the `@tilli.dev/ui-atoms/button` entry: 1 styled part.
 
+## Imports and options
+
+```tsx
+import { Button } from "@tilli.dev/ui-atoms/button";
+
+// Unstyled parts, same entry: ButtonPrimitive
+
+// buttonVariants (the classes of Button)
+//   size: "default" | "icon" | "icon-lg" | "icon-sm" | "icon-xl" | "icon-xs" | "lg" | "sm" | "xl" | "xs", default "default"
+//   variant: "brand" | "default" | "destructive" | "destructive-outline" | "ghost" | "link" | "outline" | "secondary", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

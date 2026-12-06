@@ -13,6 +13,21 @@
 
 - A segmented control is a look, not a behaviour: the element passed to `render` supplies the semantics and the state. Radio group for one required value, toggle group for a filter that can be cleared, `<nav>` and links for navigation. Behaviour props go on the rendered element.
 
+## Imports and options
+
+```tsx
+import { SegmentedControl, SegmentedControlItem } from "@tilli.dev/ui-atoms/segmented-control";
+
+// Unstyled parts, same entry: SegmentedControlPrimitive, SegmentedControlItemPrimitive
+
+// segmentedControlIndicatorVariants: one class set, no options
+
+// segmentedControlItemVariants (the classes of SegmentedControlItem)
+//   size: "default" | "lg" | "sm", default "default"
+
+// segmentedControlVariants (the classes of SegmentedControl): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

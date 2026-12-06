@@ -7,6 +7,54 @@
 
 `Card` is the `@tilli.dev/ui-atoms/card` entry: 13 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Card,
+  CardAction,
+  CardDescription,
+  CardFooter,
+  CardFrame,
+  CardFrameAction,
+  CardFrameDescription,
+  CardFrameFooter,
+  CardFrameHeader,
+  CardFrameTitle,
+  CardHeader,
+  CardPanel,
+  CardTitle,
+} from "@tilli.dev/ui-atoms/card";
+
+// Unstyled parts, same entry: CardPrimitive, CardActionPrimitive, CardDescriptionPrimitive, CardFooterPrimitive, CardFramePrimitive, CardFrameActionPrimitive, CardFrameDescriptionPrimitive, CardFrameFooterPrimitive, CardFrameHeaderPrimitive, CardFrameTitlePrimitive, CardHeaderPrimitive, CardPanelPrimitive, CardTitlePrimitive
+
+// cardActionVariants (the classes of CardAction): one class set, no options
+
+// cardDescriptionVariants (the classes of CardDescription): one class set, no options
+
+// cardFooterVariants (the classes of CardFooter): one class set, no options
+
+// cardFrameActionVariants (the classes of CardFrameAction): one class set, no options
+
+// cardFrameDescriptionVariants (the classes of CardFrameDescription): one class set, no options
+
+// cardFrameFooterVariants (the classes of CardFrameFooter): one class set, no options
+
+// cardFrameHeaderVariants (the classes of CardFrameHeader): one class set, no options
+
+// cardFrameTitleVariants (the classes of CardFrameTitle): one class set, no options
+
+// cardFrameVariants (the classes of CardFrame): one class set, no options
+
+// cardHeaderVariants (the classes of CardHeader): one class set, no options
+
+// cardPanelVariants (the classes of CardPanel): one class set, no options
+
+// cardTitleVariants (the classes of CardTitle): one class set, no options
+
+// cardVariants (the classes of Card): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

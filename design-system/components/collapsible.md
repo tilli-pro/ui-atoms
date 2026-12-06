@@ -13,6 +13,12 @@
 
 No upstream counterpart: ours is kept over upstream's (accessibility and radius-token fixes) (package README).
 
+## Imports and options
+
+```tsx
+import { Collapsible, CollapsiblePanel, CollapsibleTrigger } from "@tilli.dev/ui-atoms/collapsible";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

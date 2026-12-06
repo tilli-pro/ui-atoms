@@ -9,6 +9,18 @@
 
 `Checkbox` is the `@tilli.dev/ui-atoms/checkbox` entry: 1 styled part built on Base UI's `checkbox`.
 
+## Imports and options
+
+```tsx
+import { Checkbox } from "@tilli.dev/ui-atoms/checkbox";
+
+// Unstyled parts, same entry: CheckboxPrimitive
+
+// checkboxIndicatorVariants: one class set, no options
+
+// checkboxVariants (the classes of Checkbox): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

@@ -17,6 +17,17 @@ Needs the optional peer `@headless-tree/core` (package README).
 
 No upstream counterpart: no coss counterpart (package README).
 
+## Imports and options
+
+```tsx
+import {
+  Tree,
+  TreeDragLine,
+  TreeItem,
+  TreeItemLabel,
+} from "@tilli.dev/ui-atoms/tree";
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

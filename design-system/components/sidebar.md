@@ -9,6 +9,41 @@
 
 `Sidebar` is the `@tilli.dev/ui-atoms/sidebar` entry: 24 styled parts.
 
+## Imports and options
+
+```tsx
+import {
+  Sidebar,
+  SidebarContent,
+  SidebarFooter,
+  SidebarGroup,
+  SidebarGroupAction,
+  SidebarGroupContent,
+  SidebarGroupLabel,
+  SidebarHeader,
+  SidebarInput,
+  SidebarInset,
+  SidebarMenu,
+  SidebarMenuAction,
+  SidebarMenuBadge,
+  SidebarMenuButton,
+  SidebarMenuItem,
+  SidebarMenuSkeleton,
+  SidebarMenuSub,
+  SidebarMenuSubButton,
+  SidebarMenuSubItem,
+  SidebarProvider,
+  SidebarRail,
+  SidebarSeparator,
+  SidebarTrigger,
+  SidebarTriggerMobile,
+} from "@tilli.dev/ui-atoms/sidebar";
+
+// sidebarMenuButtonVariants (the classes of SidebarMenuButton)
+//   size: "default" | "lg" | "sm", default "default"
+//   variant: "default" | "outline", default "default"
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

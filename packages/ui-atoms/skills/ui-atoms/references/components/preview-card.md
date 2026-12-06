@@ -7,6 +7,16 @@
 
 `PreviewCard` is the `@tilli.dev/ui-atoms/preview-card` entry: 3 styled parts built on Base UI's `preview-card`.
 
+## Imports and options
+
+```tsx
+import { PreviewCard, PreviewCardPopup, PreviewCardTrigger } from "@tilli.dev/ui-atoms/preview-card";
+
+// Unstyled parts, same entry: PreviewCardPopupPrimitive
+
+// previewCardPopupVariants (the classes of PreviewCardPopup): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |

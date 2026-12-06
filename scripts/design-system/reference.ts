@@ -137,6 +137,49 @@ function propsSection(c: Component): string {
   return out.join("\n");
 }
 
+/**
+ * The entry's imports and each variants object's options as one code block. Indexers that
+ * keep code blocks and drop tables (Context7) otherwise lose which parts exist, which
+ * primitive and variants object belong to each, and the allowed option values.
+ */
+function importsBlock(c: Component): string {
+  const lines: string[] = [];
+  const names = c.parts.map((p) => p.name);
+  if (names.length)
+    lines.push(
+      names.length <= 3
+        ? `import { ${names.join(", ")} } from "${c.subpath}";`
+        : `import {\n${names.map((n) => `  ${n},`).join("\n")}\n} from "${c.subpath}";`,
+    );
+  const unstyled = c.parts.flatMap((p) => (p.primitive ? [p.primitive] : []));
+  if (unstyled.length)
+    lines.push("", `// Unstyled parts, same entry: ${unstyled.join(", ")}`);
+  for (const e of c.exports) {
+    if (e.kind !== "variants" || !e.cva) continue;
+    const used = c.parts
+      .filter((p) => p.variants === e.name)
+      .map((p) => p.name);
+    const axes = Object.keys(e.cva.variants);
+    lines.push(
+      "",
+      `// ${e.name}${used.length ? ` (the classes of ${used.join(", ")})` : ""}${axes.length ? "" : ": one class set, no options"}`,
+    );
+    for (const key of axes) {
+      const options = Object.keys(e.cva.variants[key] ?? {});
+      const def = e.cva.defaultVariants[key];
+      // cva keys a boolean axis by the strings "true" and "false"; callers pass booleans.
+      const literal = (o: unknown) =>
+        o === "true" || o === "false" || typeof o === "boolean"
+          ? String(o)
+          : JSON.stringify(o);
+      lines.push(
+        `//   ${key}: ${options.map(literal).join(" | ")}${def === undefined ? "" : `, default ${literal(def)}`}`,
+      );
+    }
+  }
+  return lines.join("\n");
+}
+
 function partsTable(c: Component): string {
   const rows = [
     "| Part (styled) | Unstyled | Variants | Takes |",
@@ -250,6 +293,9 @@ export function componentPage(
       `No upstream counterpart: ${c.divergence} (package README).`,
       "",
     );
+  const imports = importsBlock(c);
+  if (imports)
+    out.push("## Imports and options", "", fence("tsx", imports), "");
   out.push("## Parts", "", partsTable(c), "");
   const extras = c.extras.filter((e) => e.kind !== "variants");
   if (extras.length)
@@ -386,6 +432,27 @@ export function tokensPage(
         `| ${code(`--${n}`)} | ${cell("light", false)} | ${cell("dark", false)} | ${cell("light", true)} | ${cell("dark", true)} |`,
       );
     }
+    // The same values as the source's `@utility` sets, for readers that keep code blocks
+    // and drop tables. The contrast sets hold only the tokens high contrast overrides.
+    const set = (name: string, values: Record<string, string>) =>
+      `@utility ${name} {\n${Object.entries(values)
+        .map(([n, v]) => {
+          const hex = hexOf(v);
+          return `  --${n}: ${v};${hex ? ` /* ${hex} */` : ""}`;
+        })
+        .join("\n")}\n}`;
+    out.push(
+      "",
+      "The same values as the token sets in the source (each also works as a class, to theme one subtree):",
+      "",
+      fence(
+        "css",
+        MODES.flatMap((mode) => [
+          set(`theme-${theme}-${mode}`, t.base[theme][mode]),
+          set(`theme-${theme}-contrast-${mode}`, t.contrast[theme][mode]),
+        ]).join("\n\n"),
+      ),
+    );
     out.push("");
   }
   out.push("## Text contrast (computed)", "");

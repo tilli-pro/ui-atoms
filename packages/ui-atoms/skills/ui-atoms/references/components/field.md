@@ -7,6 +7,32 @@
 
 `Field` is the `@tilli.dev/ui-atoms/field` entry: 7 styled parts built on Base UI's `field`.
 
+## Imports and options
+
+```tsx
+import {
+  Field,
+  FieldControl,
+  FieldDescription,
+  FieldError,
+  FieldItem,
+  FieldLabel,
+  FieldValidity,
+} from "@tilli.dev/ui-atoms/field";
+
+// Unstyled parts, same entry: FieldPrimitive, FieldDescriptionPrimitive, FieldErrorPrimitive, FieldItemPrimitive, FieldLabelPrimitive
+
+// fieldDescriptionVariants (the classes of FieldDescription): one class set, no options
+
+// fieldErrorVariants (the classes of FieldError): one class set, no options
+
+// fieldItemVariants (the classes of FieldItem): one class set, no options
+
+// fieldLabelVariants (the classes of FieldLabel): one class set, no options
+
+// fieldVariants (the classes of Field): one class set, no options
+```
+
 ## Parts
 
 | Part (styled) | Unstyled | Variants | Takes |
