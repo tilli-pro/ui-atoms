@@ -16,7 +16,6 @@ export default defineConfig({
   base: process.env.BASE_URL ?? "/",
   plugins: [react(), tailwindcss()],
   server: {
-    port: 5171,
     proxy: {
       "^/playground(/|$)": {
         target: "http://localhost:6009",

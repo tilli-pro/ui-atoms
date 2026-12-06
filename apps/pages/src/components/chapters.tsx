@@ -9,7 +9,7 @@ import {
 } from "@tilli.dev/ui-atoms/card";
 import { Book, ChefHat, Palette } from "lucide-react";
 import type { LucideIcon } from "lucide-react/types";
-import { motion } from "motion/react";
+import { motion, type Variants } from "motion/react";
 
 interface ChapterData {
   title: string;
@@ -79,12 +79,31 @@ const cards: ChapterData[] = [
 ];
 export const Chapters: React.FC = () => {
   return (
-    <motion.div className="grid w-full grid-cols-1 gap-4 md:max-w-2xl md:grid-cols-2 2xl:grid-cols-3">
+    <motion.div
+      className="grid w-full grid-cols-1 gap-4 md:max-w-2xl md:grid-cols-2 2xl:max-w-6xl 2xl:grid-cols-3"
+      variants={variants}
+      initial="hidden"
+      animate="visible"
+      exit="hidden"
+    >
       {cards.map((card) => (
-        <motion.div key={card.title}>
+        <motion.div key={card.title} variants={chapterVariants}>
           <Chapter {...card} />
         </motion.div>
       ))}
     </motion.div>
   );
+};
+
+const variants: Variants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { delayChildren: 0.8, staggerChildren: 0.2 },
+  },
+};
+
+const chapterVariants: Variants = {
+  hidden: { opacity: 0, translateY: 8 },
+  visible: { opacity: 1, translateY: 0 },
 };
