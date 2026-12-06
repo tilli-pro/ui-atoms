@@ -41,9 +41,9 @@
   },
   "lastChange": {
     "by": "tilli-pro/ui-atoms",
-    "at": "2026-12-05T23:55:21Z",
+    "at": "2026-12-06T00:21:36Z",
     "via": "pnpm design-system · GitHub tilli-pro/ui-atoms",
-    "note": "Generated from @tilli.dev/ui-atoms 1.3.0 and @tilli.dev/themes 1.1.0.",
-    "contentHash": "80aa69e6e0dd8f05"
+    "note": "Generated from @tilli.dev/ui-atoms 1.4.0 and @tilli.dev/themes 1.1.0.",
+    "contentHash": "77627e96cbf63232"
   }
 }
