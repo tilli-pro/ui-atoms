@@ -16,8 +16,46 @@ permissions:
   contents: read
 
 jobs:
-  verify:
+  # Which of the jobs below this change needs (scripts/ci-changes.ts). `verify`, `storybook`
+  # and `visual` are required checks, so they are skipped with a job-level `if` (a skipped
+  # job satisfies a required check; a workflow that never starts does not). A push to main
+  # and a manual run have no base to compare with and run everything.
+  changes:
     runs-on: ubuntu-latest
+    outputs:
+      stories: ${{ steps.classify.outputs.stories }}
+      visual: ${{ steps.classify.outputs.visual }}
+      pack: ${{ steps.classify.outputs.pack }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          # A pull request is checked out as its merge commit: the first parent is the base.
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version-file: .tool-versions
+      - id: classify
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = "pull_request" ]; then
+            git diff --name-only HEAD^1 HEAD > "$RUNNER_TEMP/changed.txt"
+            node scripts/ci-changes.ts < "$RUNNER_TEMP/changed.txt" | tee -a "$GITHUB_OUTPUT"
+          else
+            node scripts/ci-changes.ts --all | tee -a "$GITHUB_OUTPUT"
+          fi
+
+  verify:
+    needs: changes
+    # Always runs: its scans, lint and generated-copy checks read every tracked file.
+    # Only the packaging steps at the end depend on what changed.
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    env:
+      # Anything but an explicit "false" (a failed `changes` job included) runs the steps.
+      PACK: ${{ needs.changes.outputs.pack != 'false' }}
     steps:
       - uses: actions/checkout@v7.0.1
         with:
@@ -64,6 +102,7 @@ jobs:
       - run: pnpm lint
       - run: pnpm test
       - name: package lint (exports map / types)
+        if: env.PACK == 'true'
         run: |
           cd packages/ui-atoms
           pnpm exec publint --strict
@@ -71,8 +110,10 @@ jobs:
           # type declarations by design, which attw can only report as a failure.
           pnpm exec attw --pack . --profile esm-only --exclude-entrypoints styles.css styles/core.css
       - name: themes package lint (exports map)
+        if: env.PACK == 'true'
         run: pnpm --filter @tilli.dev/themes exec publint --strict
-      - run: scripts/pack-smoke.sh
+      - if: env.PACK == 'true'
+        run: scripts/pack-smoke.sh
 
   commitlint:
     if: github.event_name == 'pull_request'
@@ -96,6 +137,8 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
 
   storybook:
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.stories != 'false' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1
@@ -116,6 +159,8 @@ jobs:
       - run: pnpm --filter @tilli.dev/icons test
 
   visual:
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.visual != 'false' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7.0.1

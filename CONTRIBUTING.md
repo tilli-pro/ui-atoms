@@ -178,3 +178,9 @@ pre-push runs typecheck and tests. Unit tests live in the `__tests__/` folder at
 of the package they cover, mirroring its `src/` tree — never next to the source file.
 Visual changes include the updated Linux baselines from CI (see
 apps/storybook/visual/README.md).
+
+On a pull request, CI's `storybook` and `visual` jobs and the packaging steps of `verify`
+run only when the change can affect them; `scripts/ci-changes.ts` decides from the changed
+paths, and the rest of `verify` always runs. A skipped job counts as passed. The push to
+`main` after a merge runs everything, so add a path to that script when a new kind of file
+starts to matter to a job.
