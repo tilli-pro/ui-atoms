@@ -10,7 +10,6 @@ pre-commit:
       run: pnpm exec biome check --write --no-errors-on-unmatched {staged_files} && git add {staged_files}
 pre-push:
   commands:
-    typecheck:
-      run: pnpm typecheck
-    tests:
-      run: pnpm test
+    # Typecheck and tests for what the branch changes; see the script for the selection.
+    affected:
+      run: scripts/pre-push.sh
