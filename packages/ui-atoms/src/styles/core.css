@@ -107,14 +107,22 @@
    * per type is not decoration: swapping the class name is what restarts the
    * animation when the same toast is updated again. They animate `scale` and
    * `translate`, which compose with the stack's `transform`.
+   *
+   * One addition of ours: an error also flashes a `--destructive` outline, as a
+   * second animation in the same list (`toast-error-outline-*`, 0.5s). It has
+   * its own odd/even pair because an animation whose name does not change is
+   * not restarted.
    */
   --animate-toast-success-odd: toast-success-odd 0.32s
     cubic-bezier(0.5, 1, 0.89, 1);
   --animate-toast-success-even: toast-success-even 0.32s
     cubic-bezier(0.5, 1, 0.89, 1);
-  --animate-toast-error-odd: toast-error-odd 0.28s cubic-bezier(0.5, 1, 0.89, 1);
-  --animate-toast-error-even: toast-error-even 0.28s
-    cubic-bezier(0.5, 1, 0.89, 1);
+  --animate-toast-error-odd:
+    toast-error-odd 0.28s cubic-bezier(0.5, 1, 0.89, 1),
+    toast-error-outline-odd 0.5s ease-out;
+  --animate-toast-error-even:
+    toast-error-even 0.28s cubic-bezier(0.5, 1, 0.89, 1),
+    toast-error-outline-even 0.5s ease-out;
 
   @keyframes skeleton {
     to {
@@ -185,6 +193,36 @@
     }
     100% {
       translate: 0 0;
+    }
+  }
+
+  @keyframes toast-error-outline-odd {
+    0% {
+      outline: 2px solid var(--destructive);
+      outline-offset: 0;
+    }
+    70% {
+      outline: 2px solid var(--destructive);
+      outline-offset: 2px;
+    }
+    100% {
+      outline: 2px solid transparent;
+      outline-offset: 2px;
+    }
+  }
+
+  @keyframes toast-error-outline-even {
+    0% {
+      outline: 2px solid var(--destructive);
+      outline-offset: 0;
+    }
+    70% {
+      outline: 2px solid var(--destructive);
+      outline-offset: 2px;
+    }
+    100% {
+      outline: 2px solid transparent;
+      outline-offset: 2px;
     }
   }
 }
