@@ -174,7 +174,8 @@ CI runs use one Node version. Then `pnpm install`.
 Branch from `main`, conventional commits (`feat(button): …`), `pnpm lint:fix` before
 committing, PR with CI green. `pnpm install` installs the lefthook git hooks
 (`lefthook.yml`): commit-msg runs commitlint, pre-commit formats staged files with Biome,
-pre-push runs typecheck and tests. Unit tests live in the `__tests__/` folder at the root
+pre-push runs typecheck and tests for what the branch changes relative to `origin/main`
+(`scripts/pre-push.sh`; CI runs everything). Unit tests live in the `__tests__/` folder at the root
 of the package they cover, mirroring its `src/` tree — never next to the source file.
 Visual changes include the updated Linux baselines from CI (see
 apps/storybook/visual/README.md).
