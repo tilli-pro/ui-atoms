@@ -9,6 +9,7 @@
     "check-provisional": "tsx scripts/check-provisional.ts",
     "content-scan": "tsx scripts/content-scan.ts",
     "design-system": "tsx scripts/design-system/index.ts",
+    "figma:drift": "tsx scripts/figma-drift.ts",
     "dev": "turbo run dev",
     "fetch-coss": "tsx scripts/coss/fetch-coss.ts",
     "fetch-shadcn": "tsx scripts/shadcn/fetch-shadcn.ts",

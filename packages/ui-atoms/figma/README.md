@@ -18,7 +18,20 @@ the `figma` import, and outside `files` so the templates are not published to np
 ## Covered
 
 Button, Badge, Input, Textarea, Select, Field, Card, Table cell, Empty, Alert,
-Avatar, Spinner, Menu item, Dialog, Tooltip, Switch, Checkbox.
+Avatar, Spinner, Menu item, Dialog, Tooltip, Switch, Checkbox, plus the shells
+(`*-shell.figma.ts`): Card, Frame, Frame panel, Dialog, Alert dialog, Sheet,
+Popover, Menu, Select and Combobox popups, and Composer. A shell is the part's
+own chrome with a `Content` slot; screens use shells for composite parts, so a
+pulled-back screen reads as `<Card>…</Card>` rather than markup.
+
+## Drift check
+
+`snapshot.json` is an export of the Figma file's colour and radius variables, its
+component variant options and its component pages. `pnpm figma:drift` compares it
+with `design-system/tokens.json` and the component pages (tokens in all four
+modes, radius steps, coverage, variant options). Refresh the snapshot each time
+the Figma file is synced to a release; the Variables REST API that would let CI
+read Figma directly needs an Enterprise plan.
 
 Avatar and Spinner have no `size` prop in code, so the Figma `Size` variant is
 not emitted; size them with a class.
