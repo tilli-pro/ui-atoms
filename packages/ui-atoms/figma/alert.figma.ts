@@ -21,7 +21,7 @@ export default {
   ${showDescription ? figma.code`<AlertDescription>${description}</AlertDescription>` : ""}
 </Alert>`,
   imports: [
-    'import { Alert, AlertDescription, AlertTitle } from "@tilli.dev/ui-atoms"',
+    'import { Alert, AlertDescription, AlertTitle } from "@tilli.dev/ui-atoms/alert"',
   ],
   id: "alert",
   metadata: { nestable: true },

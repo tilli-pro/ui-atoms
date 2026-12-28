@@ -8,7 +8,7 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<Card>${content}</Card>`,
-  imports: ['import { Card } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Card } from "@tilli.dev/ui-atoms/card"'],
   id: "card-shell",
   metadata: { nestable: true },
 };

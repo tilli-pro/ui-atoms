@@ -23,7 +23,7 @@ const size = instance.getEnum("Size", {
 
 export default {
   example: figma.code`<Badge variant="${variant}" size="${size}">${label}</Badge>`,
-  imports: ['import { Badge } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Badge } from "@tilli.dev/ui-atoms/badge"'],
   id: "badge",
   metadata: { nestable: true },
 };

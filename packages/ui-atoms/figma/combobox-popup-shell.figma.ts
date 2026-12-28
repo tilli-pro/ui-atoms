@@ -8,7 +8,7 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<ComboboxPopup>${content}</ComboboxPopup>`,
-  imports: ['import { ComboboxPopup } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { ComboboxPopup } from "@tilli.dev/ui-atoms/combobox"'],
   id: "combobox-popup-shell",
   metadata: { nestable: true },
 };

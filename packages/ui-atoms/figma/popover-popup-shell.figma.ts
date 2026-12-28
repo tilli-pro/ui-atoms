@@ -8,7 +8,7 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<PopoverPopup>${content}</PopoverPopup>`,
-  imports: ['import { PopoverPopup } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { PopoverPopup } from "@tilli.dev/ui-atoms/popover"'],
   id: "popover-popup-shell",
   metadata: { nestable: true },
 };

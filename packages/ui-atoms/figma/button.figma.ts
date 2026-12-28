@@ -39,7 +39,7 @@ export default {
   example: figma.code`<Button variant="${variant}" size="${size}">
   ${leadingCode ? leadingCode : ""}${label}${trailingCode ? trailingCode : ""}
 </Button>`,
-  imports: ['import { Button } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Button } from "@tilli.dev/ui-atoms/button"'],
   id: "button",
   metadata: { nestable: true },
 };

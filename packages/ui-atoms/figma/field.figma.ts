@@ -20,7 +20,7 @@ export default {
   ${showMessage ? (state === "error" ? figma.code`<FieldError>${message}</FieldError>` : figma.code`<FieldDescription>${message}</FieldDescription>`) : ""}
 </Field>`,
   imports: [
-    'import { Field, FieldDescription, FieldError, FieldLabel } from "@tilli.dev/ui-atoms"',
+    'import { Field, FieldDescription, FieldError, FieldLabel } from "@tilli.dev/ui-atoms/field"',
   ],
   id: "field",
   metadata: { nestable: true },

@@ -8,7 +8,7 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<FramePanel>${content}</FramePanel>`,
-  imports: ['import { FramePanel } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { FramePanel } from "@tilli.dev/ui-atoms/frame"'],
   id: "frame-panel-shell",
   metadata: { nestable: true },
 };

@@ -9,7 +9,7 @@ const type = instance.getEnum("Type", { Header: "header", Body: "body" });
 
 export default {
   example: figma.code`${type === "header" ? figma.code`<TableHead>${text}</TableHead>` : figma.code`<TableCell>${text}</TableCell>`}`,
-  imports: ['import { TableCell, TableHead } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { TableCell, TableHead } from "@tilli.dev/ui-atoms/table"'],
   id: "table-cell",
   metadata: { nestable: true },
 };

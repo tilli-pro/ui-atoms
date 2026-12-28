@@ -12,7 +12,7 @@ export default {
   <TooltipPopup>${text}</TooltipPopup>
 </Tooltip>`,
   imports: [
-    'import { Tooltip, TooltipPopup, TooltipTrigger } from "@tilli.dev/ui-atoms"',
+    'import { Tooltip, TooltipPopup, TooltipTrigger } from "@tilli.dev/ui-atoms/tooltip"',
   ],
   id: "tooltip",
   metadata: { nestable: true },

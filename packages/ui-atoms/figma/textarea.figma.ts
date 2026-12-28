@@ -25,7 +25,7 @@ export default {
   ${state === "invalid" ? "aria-invalid" : ""}
   ${state === "disabled" ? "disabled" : ""}
 />`,
-  imports: ['import { Textarea } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Textarea } from "@tilli.dev/ui-atoms/textarea"'],
   id: "textarea",
   metadata: { nestable: true },
 };

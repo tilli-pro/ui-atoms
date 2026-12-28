@@ -2,8 +2,9 @@
 
 Parserless Code Connect templates (`*.figma.ts`) for the Figma file
 "ui-atoms — Beacon design system". Each file maps one Figma component set to
-its `@tilli.dev/ui-atoms` import, so Dev Mode and the Figma MCP
-`get_design_context` return ui-atoms code instead of generated markup.
+its `@tilli.dev/ui-atoms/<component>` import (the package has no root entry),
+so Dev Mode and the Figma MCP `get_design_context` return ui-atoms code instead
+of generated markup.
 
 The folder sits outside `src/` so the package typecheck and build never see
 the `figma` import, and outside `files` so the templates are not published to npm.

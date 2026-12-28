@@ -25,7 +25,7 @@ export default {
   ${state === "invalid" ? "aria-invalid" : ""}
   ${state === "disabled" ? "disabled" : ""}
 />`,
-  imports: ['import { Input } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Input } from "@tilli.dev/ui-atoms/input"'],
   id: "input",
   metadata: { nestable: true },
 };

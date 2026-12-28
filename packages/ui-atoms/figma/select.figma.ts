@@ -28,7 +28,7 @@ export default {
   </SelectPopup>
 </Select>`,
   imports: [
-    'import { Select, SelectItem, SelectPopup, SelectTrigger, SelectValue } from "@tilli.dev/ui-atoms"',
+    'import { Select, SelectItem, SelectPopup, SelectTrigger, SelectValue } from "@tilli.dev/ui-atoms/select"',
   ],
   id: "select",
   metadata: { nestable: true },

@@ -8,7 +8,7 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<Composer>${content}</Composer>`,
-  imports: ['import { Composer } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Composer } from "@tilli.dev/ui-atoms/composer"'],
   id: "composer-shell",
   metadata: { nestable: true },
 };

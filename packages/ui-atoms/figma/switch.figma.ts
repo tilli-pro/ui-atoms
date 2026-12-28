@@ -9,7 +9,7 @@ const disabled = instance.getEnum("Disabled", { true: true, false: false });
 
 export default {
   example: figma.code`<Switch ${checked ? "defaultChecked" : ""} ${disabled ? "disabled" : ""} />`,
-  imports: ['import { Switch } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Switch } from "@tilli.dev/ui-atoms/switch"'],
   id: "switch",
   metadata: { nestable: true },
 };

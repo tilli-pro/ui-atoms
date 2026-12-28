@@ -8,7 +8,9 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<AlertDialogPopup>${content}</AlertDialogPopup>`,
-  imports: ['import { AlertDialogPopup } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { AlertDialogPopup } from "@tilli.dev/ui-atoms/alert-dialog"',
+  ],
   id: "alert-dialog-popup-shell",
   metadata: { nestable: true },
 };

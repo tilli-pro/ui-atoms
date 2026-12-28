@@ -10,7 +10,9 @@ export default {
   example: figma.code`<Avatar>
   <AvatarFallback>${initials}</AvatarFallback>
 </Avatar>`,
-  imports: ['import { Avatar, AvatarFallback } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { Avatar, AvatarFallback } from "@tilli.dev/ui-atoms/avatar"',
+  ],
   id: "avatar",
   metadata: { nestable: true },
 };

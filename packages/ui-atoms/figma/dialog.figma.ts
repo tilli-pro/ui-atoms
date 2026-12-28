@@ -21,7 +21,7 @@ export default {
   </DialogPopup>
 </Dialog>`,
   imports: [
-    'import { Dialog, DialogDescription, DialogFooter, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@tilli.dev/ui-atoms"',
+    'import { Dialog, DialogDescription, DialogFooter, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@tilli.dev/ui-atoms/dialog"',
   ],
   id: "dialog",
   metadata: { nestable: true },

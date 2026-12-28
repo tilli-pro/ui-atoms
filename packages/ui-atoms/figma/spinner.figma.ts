@@ -7,7 +7,7 @@ const instance = figma.selectedInstance;
 
 export default {
   example: figma.code`<Spinner />`,
-  imports: ['import { Spinner } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Spinner } from "@tilli.dev/ui-atoms/spinner"'],
   id: "spinner",
   metadata: { nestable: true },
 };

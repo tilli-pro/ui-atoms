@@ -8,7 +8,7 @@ const content = instance.getSlot("Content");
 
 export default {
   example: figma.code`<SheetPopup>${content}</SheetPopup>`,
-  imports: ['import { SheetPopup } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { SheetPopup } from "@tilli.dev/ui-atoms/sheet"'],
   id: "sheet-popup-shell",
   metadata: { nestable: true },
 };

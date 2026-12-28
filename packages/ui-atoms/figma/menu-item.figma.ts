@@ -24,7 +24,9 @@ export default {
   ${iconCode ? iconCode : ""}${label}
   ${showShortcut ? figma.code`<MenuShortcut>${shortcut}</MenuShortcut>` : ""}
 </MenuItem>`,
-  imports: ['import { MenuItem, MenuShortcut } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { MenuItem, MenuShortcut } from "@tilli.dev/ui-atoms/menu"',
+  ],
   id: "menu-item",
   metadata: { nestable: true },
 };

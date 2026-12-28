@@ -22,7 +22,7 @@ export default {
   ${showActions ? figma.code`<EmptyContent />` : ""}
 </Empty>`,
   imports: [
-    'import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@tilli.dev/ui-atoms"',
+    'import { Empty, EmptyContent, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "@tilli.dev/ui-atoms/empty"',
   ],
   id: "empty",
   metadata: { nestable: true },

@@ -19,7 +19,7 @@ export default {
   ${state === "invalid" ? "aria-invalid" : ""}
   ${state === "disabled" ? "disabled" : ""}
 />`,
-  imports: ['import { Checkbox } from "@tilli.dev/ui-atoms"'],
+  imports: ['import { Checkbox } from "@tilli.dev/ui-atoms/checkbox"'],
   id: "checkbox",
   metadata: { nestable: true },
 };
