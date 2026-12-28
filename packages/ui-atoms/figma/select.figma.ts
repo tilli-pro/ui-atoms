@@ -5,9 +5,17 @@ import figma from "figma";
 
 const instance = figma.selectedInstance;
 const value = instance.getString("Value");
-const size = instance.getEnum("Size", { sm: "sm", default: "default", lg: "lg" });
+const size = instance.getEnum("Size", {
+  sm: "sm",
+  default: "default",
+  lg: "lg",
+});
 const state = instance.getEnum("State", {
-  Placeholder: "placeholder", Filled: "filled", Focus: "focus", Invalid: "invalid", Disabled: "disabled",
+  Placeholder: "placeholder",
+  Filled: "filled",
+  Focus: "focus",
+  Invalid: "invalid",
+  Disabled: "disabled",
 });
 
 export default {
@@ -19,7 +27,9 @@ export default {
     <SelectItem value="option">Option</SelectItem>
   </SelectPopup>
 </Select>`,
-  imports: ['import { Select, SelectItem, SelectPopup, SelectTrigger, SelectValue } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { Select, SelectItem, SelectPopup, SelectTrigger, SelectValue } from "@tilli.dev/ui-atoms"',
+  ],
   id: "select",
   metadata: { nestable: true },
 };

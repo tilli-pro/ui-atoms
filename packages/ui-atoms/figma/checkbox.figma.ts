@@ -5,8 +5,11 @@ import figma from "figma";
 
 const instance = figma.selectedInstance;
 const state = instance.getEnum("State", {
-  Unchecked: "unchecked", Checked: "checked", Indeterminate: "indeterminate",
-  Invalid: "invalid", Disabled: "disabled",
+  Unchecked: "unchecked",
+  Checked: "checked",
+  Indeterminate: "indeterminate",
+  Invalid: "invalid",
+  Disabled: "disabled",
 });
 
 export default {

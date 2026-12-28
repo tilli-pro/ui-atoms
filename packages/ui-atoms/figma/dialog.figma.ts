@@ -20,7 +20,9 @@ export default {
     ${showFooter ? figma.code`<DialogFooter />` : ""}
   </DialogPopup>
 </Dialog>`,
-  imports: ['import { Dialog, DialogDescription, DialogFooter, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { Dialog, DialogDescription, DialogFooter, DialogHeader, DialogPanel, DialogPopup, DialogTitle } from "@tilli.dev/ui-atoms"',
+  ],
   id: "dialog",
   metadata: { nestable: true },
 };

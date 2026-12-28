@@ -5,9 +5,17 @@ import figma from "figma";
 
 const instance = figma.selectedInstance;
 const text = instance.getString("Text");
-const size = instance.getEnum("Size", { sm: "sm", default: "default", lg: "lg" });
+const size = instance.getEnum("Size", {
+  sm: "sm",
+  default: "default",
+  lg: "lg",
+});
 const state = instance.getEnum("State", {
-  Default: "default", Filled: "filled", Focus: "focus", Invalid: "invalid", Disabled: "disabled",
+  Default: "default",
+  Filled: "filled",
+  Focus: "focus",
+  Invalid: "invalid",
+  Disabled: "disabled",
 });
 
 export default {

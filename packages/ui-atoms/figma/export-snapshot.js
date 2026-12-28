@@ -4,9 +4,23 @@
 // whose names match a cva prop (Variant, Size, Orientation, Side, Status); State-style variants
 // are Figma-only.
 export async function exportSnapshot(figma) {
-  const hex = (c) => `#${[c.r, c.g, c.b].map((x) => Math.round(x * 255).toString(16).padStart(2, "0")).join("")}${c.a !== undefined && c.a < 1 ? Math.round(c.a * 255).toString(16).padStart(2, "0") : ""}`;
+  const hex = (c) =>
+    `#${[c.r, c.g, c.b]
+      .map((x) =>
+        Math.round(x * 255)
+          .toString(16)
+          .padStart(2, "0"),
+      )
+      .join("")}${
+      c.a !== undefined && c.a < 1
+        ? Math.round(c.a * 255)
+            .toString(16)
+            .padStart(2, "0")
+        : ""
+    }`;
   const KEEP = new Set(["Variant", "Size", "Orientation", "Side", "Status"]);
-  const NOT_COMPONENT_PAGES = /^(Cover|Foundations|---|Icons|Enterprise|Network|Engage|Sales|Finance|Operations|Support|Settings|Presentation)/;
+  const NOT_COMPONENT_PAGES =
+    /^(Cover|Foundations|---|Icons|Enterprise|Network|Engage|Sales|Finance|Operations|Support|Settings|Presentation)/;
   const variables = {};
   for (const col of await figma.variables.getLocalVariableCollectionsAsync()) {
     if (col.name === "Spacing") continue;
@@ -40,5 +54,12 @@ export async function exportSnapshot(figma) {
       components[n.name] = { page: p.name, props };
     }
   }
-  return JSON.stringify({ file: figma.fileKey, takenAt: "", figmaVersion: "", variables, components, pages: pages.sort() });
+  return JSON.stringify({
+    file: figma.fileKey,
+    takenAt: "",
+    figmaVersion: "",
+    variables,
+    components,
+    pages: pages.sort(),
+  });
 }

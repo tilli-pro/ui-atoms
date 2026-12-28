@@ -7,11 +7,16 @@ const instance = figma.selectedInstance;
 const label = instance.getString("Label");
 const showShortcut = instance.getBoolean("Show shortcut");
 const shortcut = instance.getString("Shortcut");
-const icon = instance.getBoolean("Show icon") ? instance.getInstanceSwap("Icon") : null;
+const icon = instance.getBoolean("Show icon")
+  ? instance.getInstanceSwap("Icon")
+  : null;
 let iconCode;
 if (icon && icon.type === "INSTANCE") iconCode = icon.executeTemplate().example;
 const state = instance.getEnum("State", {
-  Default: "default", Highlighted: "highlighted", Destructive: "destructive", Disabled: "disabled",
+  Default: "default",
+  Highlighted: "highlighted",
+  Destructive: "destructive",
+  Disabled: "disabled",
 });
 
 export default {

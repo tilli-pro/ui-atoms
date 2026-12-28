@@ -8,7 +8,11 @@ const title = instance.getString("Title");
 const description = instance.getString("Description");
 const showDescription = instance.getBoolean("Show description");
 const variant = instance.getEnum("Variant", {
-  default: "default", error: "error", info: "info", success: "success", warning: "warning",
+  default: "default",
+  error: "error",
+  info: "info",
+  success: "success",
+  warning: "warning",
 });
 
 export default {
@@ -16,7 +20,9 @@ export default {
   <AlertTitle>${title}</AlertTitle>
   ${showDescription ? figma.code`<AlertDescription>${description}</AlertDescription>` : ""}
 </Alert>`,
-  imports: ['import { Alert, AlertDescription, AlertTitle } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { Alert, AlertDescription, AlertTitle } from "@tilli.dev/ui-atoms"',
+  ],
   id: "alert",
   metadata: { nestable: true },
 };

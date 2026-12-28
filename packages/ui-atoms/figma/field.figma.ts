@@ -10,7 +10,8 @@ const showMessage = instance.getBoolean("Show message");
 const state = instance.getEnum("State", { Default: "default", Error: "error" });
 const control = instance.findInstance("Input");
 let controlCode;
-if (control && control.type === "INSTANCE") controlCode = control.executeTemplate().example;
+if (control && control.type === "INSTANCE")
+  controlCode = control.executeTemplate().example;
 
 export default {
   example: figma.code`<Field ${state === "error" ? "invalid" : ""}>
@@ -18,7 +19,9 @@ export default {
   ${controlCode ? controlCode : ""}
   ${showMessage ? (state === "error" ? figma.code`<FieldError>${message}</FieldError>` : figma.code`<FieldDescription>${message}</FieldDescription>`) : ""}
 </Field>`,
-  imports: ['import { Field, FieldDescription, FieldError, FieldLabel } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { Field, FieldDescription, FieldError, FieldLabel } from "@tilli.dev/ui-atoms"',
+  ],
   id: "field",
   metadata: { nestable: true },
 };

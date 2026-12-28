@@ -5,7 +5,6 @@ import figma from "figma";
 
 const instance = figma.selectedInstance;
 
-
 export default {
   example: figma.code`<Spinner />`,
   imports: ['import { Spinner } from "@tilli.dev/ui-atoms"'],

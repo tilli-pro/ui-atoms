@@ -6,12 +6,21 @@ import figma from "figma";
 const instance = figma.selectedInstance;
 const label = instance.getString("Label");
 const variant = instance.getEnum("Variant", {
-  default: "default", brand: "brand", destructive: "destructive",
-  "destructive-outline": "destructive-outline", outline: "outline",
-  secondary: "secondary", ghost: "ghost", link: "link",
+  default: "default",
+  brand: "brand",
+  destructive: "destructive",
+  "destructive-outline": "destructive-outline",
+  outline: "outline",
+  secondary: "secondary",
+  ghost: "ghost",
+  link: "link",
 });
 const size = instance.getEnum("Size", {
-  xs: "xs", sm: "sm", default: "default", lg: "lg", xl: "xl",
+  xs: "xs",
+  sm: "sm",
+  default: "default",
+  lg: "lg",
+  xl: "xl",
 });
 const leading = instance.getBoolean("Leading icon")
   ? instance.getInstanceSwap("Leading icon swap")
@@ -20,9 +29,11 @@ const trailing = instance.getBoolean("Trailing icon")
   ? instance.getInstanceSwap("Trailing icon swap")
   : null;
 let leadingCode;
-if (leading && leading.type === "INSTANCE") leadingCode = leading.executeTemplate().example;
+if (leading && leading.type === "INSTANCE")
+  leadingCode = leading.executeTemplate().example;
 let trailingCode;
-if (trailing && trailing.type === "INSTANCE") trailingCode = trailing.executeTemplate().example;
+if (trailing && trailing.type === "INSTANCE")
+  trailingCode = trailing.executeTemplate().example;
 
 export default {
   example: figma.code`<Button variant="${variant}" size="${size}">

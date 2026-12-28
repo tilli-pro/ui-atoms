@@ -18,7 +18,7 @@
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { parseOklch, toHex } from "./design-system/color.ts";
+import { parseOklch, toHex } from "./design-system/color.js";
 
 const ROOT = join(import.meta.dirname, "..");
 const strict = process.argv.includes("--strict");
@@ -27,7 +27,10 @@ const asJson = process.argv.includes("--json");
 type Modes = Record<string, string>;
 interface Snapshot {
   figmaVersion: string;
-  variables: { Color: Record<string, Modes>; Radius: Record<string, { Value: number }> };
+  variables: {
+    Color: Record<string, Modes>;
+    Radius: Record<string, { Value: number }>;
+  };
   components: Record<string, { page: string; props: Record<string, string[]> }>;
   pages: string[];
 }
@@ -92,9 +95,12 @@ for (const [mode, values] of Object.entries(modes)) {
     }
     const [figmaName, figmaModes] = figma;
     const got = figmaModes[mode];
-    if (!got) errors.push(`token ${token}: Figma ${figmaName} has no ${mode} value`);
+    if (!got)
+      errors.push(`token ${token}: Figma ${figmaName} has no ${mode} value`);
     else if (!close(hex, got))
-      errors.push(`token ${token} (${mode}): code ${hex}, Figma ${figmaName} ${got}`);
+      errors.push(
+        `token ${token} (${mode}): code ${hex}, Figma ${figmaName} ${got}`,
+      );
   }
 }
 for (const [token, [figmaName]] of figmaByToken) {
@@ -114,7 +120,8 @@ for (const [step, { px }] of Object.entries(tokens.radius.steps)) {
 for (const [name, want] of Object.entries(radiusWant)) {
   const got = snap.variables.Radius[name]?.Value;
   if (got === undefined) errors.push(`radius ${name}: no Figma variable`);
-  else if (got !== want) errors.push(`radius ${name}: code ${want}px, Figma ${got}px`);
+  else if (got !== want)
+    errors.push(`radius ${name}: code ${want}px, Figma ${got}px`);
 }
 
 // ---------- coverage ----------
@@ -152,7 +159,8 @@ const codeOptions = (slug: string): Map<string, string[]> => {
   } catch {
     return out;
   }
-  const section = text.split("## Variants, sizes and class sets")[1]?.split(/\n## /)[0] ?? "";
+  const section =
+    text.split("## Variants, sizes and class sets")[1]?.split(/\n## /)[0] ?? "";
   for (const m of section.matchAll(/^- `([\w-]+)`: (.+)$/gm)) {
     const [, prop = "", list = ""] = m;
     const opts = [...list.matchAll(/`([^`]+)`/g)].map((x) => x[1] ?? "");
@@ -171,16 +179,26 @@ for (const [name, { props }] of Object.entries(snap.components)) {
     if (missing.length)
       warnings.push(`${name}.${prop}: Figma lacks ${missing.join(", ")}`);
     if (extra.length)
-      errors.push(`${name}.${prop}: Figma has ${extra.join(", ")}, which the code does not`);
+      errors.push(
+        `${name}.${prop}: Figma has ${extra.join(", ")}, which the code does not`,
+      );
   }
 }
 
 // ---------- report ----------
 const failed = errors.length > 0 || (strict && warnings.length > 0);
 if (asJson) {
-  console.log(JSON.stringify({ figmaVersion: snap.figmaVersion, errors, warnings }, null, 2));
+  console.log(
+    JSON.stringify(
+      { figmaVersion: snap.figmaVersion, errors, warnings },
+      null,
+      2,
+    ),
+  );
 } else {
-  console.log(`Figma drift check against snapshot of Figma version ${snap.figmaVersion}`);
+  console.log(
+    `Figma drift check against snapshot of Figma version ${snap.figmaVersion}`,
+  );
   for (const e of errors) console.log(`  error    ${e}`);
   for (const w of warnings) console.log(`  warning  ${w}`);
   console.log(

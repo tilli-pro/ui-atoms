@@ -20,7 +20,9 @@ export default {
   <CardPanel />
   ${showFooter ? figma.code`<CardFooter />` : ""}
 </Card>`,
-  imports: ['import { Card, CardAction, CardDescription, CardFooter, CardHeader, CardPanel, CardTitle } from "@tilli.dev/ui-atoms"'],
+  imports: [
+    'import { Card, CardAction, CardDescription, CardFooter, CardHeader, CardPanel, CardTitle } from "@tilli.dev/ui-atoms"',
+  ],
   id: "card",
   metadata: { nestable: true },
 };
