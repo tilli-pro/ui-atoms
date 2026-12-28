@@ -12,6 +12,7 @@
     "dev": "turbo run dev",
     "fetch-coss": "tsx scripts/coss/fetch-coss.ts",
     "fetch-shadcn": "tsx scripts/shadcn/fetch-shadcn.ts",
+    "figma:drift": "tsx scripts/figma-drift.ts",
     "gen-exports": "tsx scripts/gen-exports.ts",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",

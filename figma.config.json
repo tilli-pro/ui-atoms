@@ -1,0 +1,7 @@
+{
+  "codeConnect": {
+    "include": ["packages/ui-atoms/figma/**/*.figma.ts"],
+    "label": "React",
+    "language": "jsx"
+  }
+}

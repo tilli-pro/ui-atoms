@@ -12,6 +12,16 @@
   ],
   "overrides": [
     {
+      "includes": ["**/*.figma.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noDefaultExport": "off"
+          }
+        }
+      }
+    },
+    {
       "includes": [
         "packages/ui-atoms/src/**/*.tsx",
         "**/vite.config.ts",
